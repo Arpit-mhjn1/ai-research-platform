@@ -1,4 +1,4 @@
-# AI Research & Documental Intelligence Platform (Docly | AI Research)
+# AI Research & Documental Intelligence Platform (Docly | AI Research &)
 
 ![Platform Architecture](https://img.shields.io/badge/Architecture-Clean%20%2F%20Modular-blue.svg)
 ![Python Version](https://img.shields.io/badge/Python-3.11%2B-green.svg)
