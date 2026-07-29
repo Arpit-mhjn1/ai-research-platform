@@ -1,0 +1,93 @@
+# AI Research & Documental Intelligence Platform (CogniDoc Enterprise)
+
+![Platform Architecture](https://img.shields.io/badge/Architecture-Clean%20%2F%20Modular-blue.svg)
+![Python Version](https://img.shields.io/badge/Python-3.11%2B-green.svg)
+![Next.js Version](https://img.shields.io/badge/Next.js-15%20App%20Router-black.svg)
+![FastAPI Version](https://img.shields.io/badge/FastAPI-0.115%2B-teal.svg)
+![Database](https://img.shields.io/badge/PostgreSQL-pgvector-blue.svg)
+![Vector DB](https://img.shields.io/badge/Vector%20DB-Qdrant%20%2F%20pgvector-orange.svg)
+![License](https://img.shields.io/badge/License-Enterprise-purple.svg)
+
+## Overview
+
+**CogniDoc Enterprise** is a production-grade, highly scalable, and secure SaaS platform designed for AI-powered document analysis, multi-document synthesis, scientific citation generation, AI content detection, automated presentation design, and conversational RAG (Retrieval-Augmented Generation).
+
+Built with **Next.js 15**, **React 19**, **FastAPI (Python 3.11+)**, **PostgreSQL with `pgvector`**, **Qdrant**, **Celery + Redis**, and **Google Gemini 1.5 Pro/Flash**, the platform provides researchers, software engineers, and enterprise analysts with state-of-the-art document intelligence.
+
+---
+
+## Core Features
+
+1. **Conversational RAG & Interactive PDF Highlights**: Ask complex questions across PDFs, Word documents (.docx), and research papers. Answers stream in real-time with clickable page/paragraph citations that highlight directly inside the split-screen PDF viewer (`react-pdf`).
+2. **Multi-Document Comparison & Contradiction Analysis**: Compare two research papers or technical documents side-by-side using `Monaco Editor` and `react-diff-view`. Automatically generate comparative tables, highlight common topics, and uncover contradictory findings.
+3. **Automated Scientific Citation Generator**: Extract exact metadata (DOI, Authors, Journal, Year) using `SciSpacy` and `CrossRef API`. Export instantly in **APA, MLA, IEEE, BibTeX, and RIS** formats.
+4. **AI Presentation Generator & Preview**: Transform any document into a professional slide deck (`.pptx`) with structured agenda, key findings, charts, and tables. Preview slides dynamically using **Reveal.js**.
+5. **AI Content Detection & Linguistic Analysis**: Evaluate uploaded texts using HuggingFace PyTorch `RoBERTa` and `DeBERTa-v3` models. Calculate exact **Perplexity**, **Burstiness**, and **Human vs. AI Probability**.
+6. **Multi-Lingual Translation (100+ Languages)**: Translate complex research papers with **Meta NLLB-200** or **Gemini Translation**, strictly preserving technical equations, Markdown tables, and layout formatting.
+7. **Hybrid Semantic Search Engine**: Perform natural language queries (`"Find papers discussing transformers across all my uploads"`) across your entire corpus with hybrid dense/sparse vector retrieval (`pgvector` + `Qdrant`) and re-ranking.
+8. **Enterprise Dashboard & Admin Panel**: Monitor real-time system metrics, storage quota, API usage, translation logs, and user role management (`Admin`, `Researcher`, `User`).
+
+---
+
+## Architecture & Technology Stack
+
+```
++-----------------------------------------------------------------------------------+
+|                           FRONTEND (Next.js 15 / React 19)                        |
+|  Tailwind CSS | Shadcn/UI | Zustand | TanStack Query | React PDF | Reveal.js      |
++-----------------------------------------------------------------------------------+
+                                          |
+                                    HTTPS / REST / SSE
+                                          |
++-----------------------------------------------------------------------------------+
+|                        API GATEWAY & BACKEND (FastAPI Async)                      |
+|  OpenAPI / Swagger | JWT RBAC | Dependency Injection | SQLAlchemy 2.0 Async ORM   |
++-----------------------------------------------------------------------------------+
+        |                              |                                |
+        v                              v                                v
++---------------+             +-----------------+             +---------------------+
+| PostgreSQL 16 |             | Redis 7 & Celery|             | AWS S3 / MinIO S3   |
+| (pgvector)    |             | Async Workers   |             | Secure Object Store |
++---------------+             +-----------------+             +---------------------+
+                                       |
+        +------------------------------+------------------------------+
+        |                              |                              |
+        v                              v                              v
++---------------+             +-----------------+             +---------------------+
+| PyMuPDF /     |             | Qdrant Vector DB|             | Gemini 1.5 / GPT-4o |
+| Unstructured  |             | Hybrid Search   |             | LLM & Re-ranking    |
++---------------+             +-----------------+             +---------------------+
+```
+
+---
+
+## Quickstart & Local Development (Docker Compose)
+
+1. **Clone & Setup Environment Variables**:
+   ```bash
+   cp .env.example .env
+   ```
+2. **Launch the Complete Enterprise Stack**:
+   ```bash
+   docker-compose up --build -d
+   ```
+3. **Access Services**:
+   - **Frontend UI**: `http://localhost:3000`
+   - **Backend API & Swagger Docs**: `http://localhost:8000/docs`
+   - **MinIO S3 Console**: `http://localhost:9001` (Credentials: `minioadmin` / `minioadmin123`)
+   - **Qdrant Vector DB Dashboard**: `http://localhost:6333/dashboard`
+
+---
+
+## Folder Structure
+
+```
+ai-research-platform/
+├── backend/          # Python 3.11+ FastAPI Async backend, ORM models, API routes
+├── frontend/         # Next.js 15 App Router, React 19, TypeScript, Tailwind, Shadcn/UI
+├── workers/          # Celery asynchronous workers (parsing, embedding, AI detection, PPTX)
+├── database/         # Alembic async migration scripts and PostgreSQL initialization
+├── configs/          # Enterprise Gunicorn, Celery, and structured JSON logging configs
+├── k8s/              # Kubernetes production manifests (Deployment, Service, HPA, Ingress)
+└── tests/            # Unit, integration, and e2e test suites
+```

@@ -1,0 +1,43 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: cognidoc-ingress
+  namespace: cognidoc-prod
+  labels:
+    app.kubernetes.io/name: cognidoc-ingress
+    environment: production
+  annotations:
+    kubernetes.io/ingress.class: "nginx"
+    nginx.ingress.kubernetes.io/ssl-redirect: "true"
+    nginx.ingress.kubernetes.io/proxy-body-size: "64m"
+    nginx.ingress.kubernetes.io/proxy-read-timeout: "3600"
+    nginx.ingress.kubernetes.io/proxy-send-timeout: "3600"
+    # Support Server-Sent Events (SSE) word-by-word streaming across NGINX ingress
+    nginx.ingress.kubernetes.io/proxy-buffering: "off"
+    cert-manager.io/cluster-issuer: "letsencrypt-prod"
+spec:
+  tls:
+    - hosts:
+        - platform.cognidoc.ai
+        - api.cognidoc.ai
+      secretName: cognidoc-tls-cert
+  rules:
+    - host: platform.cognidoc.ai
+      http:
+        paths:
+          # Route backend API calls under /api/v1 to FastAPI ClusterIP service
+          - path: /api/v1
+            pathType: Prefix
+            backend:
+              service:
+                name: cognidoc-backend-service
+                port:
+                  number: 8000
+          # Route all other traffic to Next.js 15 Frontend service
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: cognidoc-frontend-service
+                port:
+                  number: 3000

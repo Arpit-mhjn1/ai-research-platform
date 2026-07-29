@@ -1,0 +1,43 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: cognidoc-config
+  namespace: cognidoc-prod
+  labels:
+    app.kubernetes.io/name: cognidoc-config
+    environment: production
+data:
+  APP_NAME: "AI Research & Documental Intelligence Platform"
+  APP_ENV: "production"
+  LOG_LEVEL: "INFO"
+  
+  # Database settings
+  POSTGRES_SERVER: "cognidoc-postgres-service"
+  POSTGRES_PORT: "5432"
+  POSTGRES_DB: "cognidoc_db"
+  POSTGRES_USER: "postgres"
+  
+  # Redis settings
+  REDIS_HOST: "cognidoc-redis-service"
+  REDIS_PORT: "6379"
+  CELERY_BROKER_URL: "redis://cognidoc-redis-service:6379/0"
+  CELERY_RESULT_BACKEND: "redis://cognidoc-redis-service:6379/1"
+  
+  # Qdrant settings
+  QDRANT_HOST: "cognidoc-qdrant-service"
+  QDRANT_PORT: "6333"
+  QDRANT_GRPC_PORT: "6334"
+  QDRANT_COLLECTION_NAME: "cognidoc_corpus_v1"
+  
+  # MinIO / S3 settings
+  S3_ENDPOINT_URL: "http://cognidoc-minio-service:9000"
+  S3_BUCKET_NAME: "cognidoc-documents"
+  S3_REGION: "us-east-1"
+  
+  # Security settings
+  ACCESS_TOKEN_EXPIRE_MINUTES: "1440"
+  REFRESH_TOKEN_EXPIRE_DAYS: "30"
+  ALGORITHM: "HS256"
+  
+  # Frontend settings
+  NEXT_PUBLIC_API_URL: "/api/v1"

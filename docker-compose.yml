@@ -1,0 +1,222 @@
+services:
+  # ============================================================================
+  # POSTGRESQL 16 WITH PGVECTOR EXTENSION
+  # ============================================================================
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: cognidoc-postgres
+    restart: always
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-cognidoc}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-cognidoc_secret_pass}
+      POSTGRES_DB: ${POSTGRES_DB:-cognidoc_db}
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./database/init_db.sql:/docker-entrypoint-initdb.d/init_db.sql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-cognidoc} -d ${POSTGRES_DB:-cognidoc_db}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - cognidoc-net
+
+  # ============================================================================
+  # REDIS 7 IN-MEMORY DATA STORE & CELERY BROKER
+  # ============================================================================
+  redis:
+    image: redis:7-alpine
+    container_name: cognidoc-redis
+    restart: always
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - cognidoc-net
+
+  # ============================================================================
+  # QDRANT VECTOR DATABASE (DENSE & HYBRID SEARCH)
+  # ============================================================================
+  qdrant:
+    image: qdrant/qdrant:latest
+    container_name: cognidoc-qdrant
+    restart: always
+    ports:
+      - "6333:6333" # REST API & Dashboard
+      - "6334:6334" # gRPC API
+    volumes:
+      - qdrant_data:/qdrant/storage
+    networks:
+      - cognidoc-net
+
+  # ============================================================================
+  # MINIO S3-COMPATIBLE OBJECT STORAGE
+  # ============================================================================
+  minio:
+    image: minio/minio:latest
+    container_name: cognidoc-minio
+    restart: always
+    command: server /data --console-address ":9001"
+    environment:
+      MINIO_ROOT_USER: ${AWS_ACCESS_KEY_ID:-minioadmin}
+      MINIO_ROOT_PASSWORD: ${AWS_SECRET_ACCESS_KEY:-minioadmin123}
+    ports:
+      - "9000:9000" # S3 API
+      - "9001:9001" # Web Console
+    volumes:
+      - minio_data:/data
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:9000/minio/health/live"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+    networks:
+      - cognidoc-net
+
+  # ============================================================================
+  # INIT CONTAINER TO CREATE DEFAULT MINIO BUCKET
+  # ============================================================================
+  createbuckets:
+    image: minio/mc:latest
+    container_name: cognidoc-minio-init
+    depends_on:
+      minio:
+        condition: service_healthy
+    entrypoint: >
+      /bin/sh -c "
+      /usr/bin/mc alias set cognidoc http://minio:9000 ${AWS_ACCESS_KEY_ID:-minioadmin} ${AWS_SECRET_ACCESS_KEY:-minioadmin123};
+      /usr/bin/mc mb cognidoc/${S3_BUCKET_NAME:-cognidoc-documents} --ignore-existing;
+      /usr/bin/mc policy set download cognidoc/${S3_BUCKET_NAME:-cognidoc-documents};
+      exit 0;
+      "
+    networks:
+      - cognidoc-net
+
+  # ============================================================================
+  # FASTAPI ASYNC BACKEND API SERVICE
+  # ============================================================================
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: cognidoc-backend
+    restart: always
+    env_file:
+      - .env
+    environment:
+      DATABASE_URL: postgresql+asyncpg://${POSTGRES_USER:-cognidoc}:${POSTGRES_PASSWORD:-cognidoc_secret_pass}@postgres:5432/${POSTGRES_DB:-cognidoc_db}
+      DATABASE_SYNC_URL: postgresql://${POSTGRES_USER:-cognidoc}:${POSTGRES_PASSWORD:-cognidoc_secret_pass}@postgres:5432/${POSTGRES_DB:-cognidoc_db}
+      REDIS_URL: redis://redis:6379/0
+      CELERY_BROKER_URL: redis://redis:6379/1
+      CELERY_RESULT_BACKEND: redis://redis:6379/2
+      QDRANT_HOST: qdrant
+      S3_ENDPOINT_URL: http://minio:9000
+    ports:
+      - "8000:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      minio:
+        condition: service_healthy
+      qdrant:
+        condition: service_started
+    volumes:
+      - ./backend:/app
+      - ./database:/app/database
+      - ./configs:/app/configs
+    command: gunicorn -c /app/configs/gunicorn_conf.py main:app
+    networks:
+      - cognidoc-net
+
+  # ============================================================================
+  # CELERY ASYNC WORKERS (PARSING, EMBEDDING, AI DETECTION, PPTX)
+  # ============================================================================
+  celery-worker:
+    build:
+      context: .
+      dockerfile: ./workers/Dockerfile
+    container_name: cognidoc-celery-worker
+    restart: always
+    env_file:
+      - .env
+    environment:
+      DATABASE_URL: postgresql+asyncpg://${POSTGRES_USER:-cognidoc}:${POSTGRES_PASSWORD:-cognidoc_secret_pass}@postgres:5432/${POSTGRES_DB:-cognidoc_db}
+      DATABASE_SYNC_URL: postgresql://${POSTGRES_USER:-cognidoc}:${POSTGRES_PASSWORD:-cognidoc_secret_pass}@postgres:5432/${POSTGRES_DB:-cognidoc_db}
+      CELERY_BROKER_URL: redis://redis:6379/1
+      CELERY_RESULT_BACKEND: redis://redis:6379/2
+      QDRANT_HOST: qdrant
+      S3_ENDPOINT_URL: http://minio:9000
+    depends_on:
+      - backend
+      - redis
+      - postgres
+    volumes:
+      - ./workers:/app/workers
+      - ./backend/app:/app/app
+      - ./configs:/app/configs
+    command: celery -A workers.celery_app worker --loglevel=info -Q document_parsing,vector_embeddings,llm_synthesis,ai_detection,translation,scientific_citations -c 4
+    networks:
+      - cognidoc-net
+
+  # ============================================================================
+  # CELERY BEAT SCHEDULER (RECURRING JOBS & CLEANUP)
+  # ============================================================================
+  celery-beat:
+    build:
+      context: .
+      dockerfile: ./workers/Dockerfile
+    container_name: cognidoc-celery-beat
+    restart: always
+    env_file:
+      - .env
+    environment:
+      CELERY_BROKER_URL: redis://redis:6379/1
+      CELERY_RESULT_BACKEND: redis://redis:6379/2
+    depends_on:
+      - celery-worker
+    volumes:
+      - ./workers:/app/workers
+      - ./configs:/app/configs
+    command: celery -A workers.celery_app beat --loglevel=info
+    networks:
+      - cognidoc-net
+
+  # ============================================================================
+  # NEXT.JS 15 APP ROUTER FRONTEND
+  # ============================================================================
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: cognidoc-frontend
+    restart: always
+    env_file:
+      - .env
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend
+    volumes:
+      - ./frontend/src:/app/src
+    networks:
+      - cognidoc-net
+
+volumes:
+  postgres_data:
+  redis_data:
+  qdrant_data:
+  minio_data:
+
+networks:
+  cognidoc-net:
+    driver: bridge

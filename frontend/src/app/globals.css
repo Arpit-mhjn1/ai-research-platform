@@ -1,0 +1,171 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Light Theme - Base #f9f9fb */
+    --background: 240 14% 98%;
+    --foreground: 291 100% 11.2%;
+    --card: 0 0% 100%;
+    --card-foreground: 291 100% 11.2%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 291 100% 11.2%;
+    --primary: 257 41% 44%; /* #5d429f */
+    --primary-foreground: 240 14% 98%;
+    --secondary: 254 36% 92%;
+    --secondary-foreground: 291 100% 11.2%;
+    --muted: 240 14% 93%;
+    --muted-foreground: 254 20% 45%;
+    --accent: 254 36% 90%;
+    --accent-foreground: 291 100% 11.2%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 240 14% 98%;
+    --border: 254 20% 86%;
+    --input: 254 20% 86%;
+    --ring: 257 41% 44%;
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    /* Dark Theme - Base #300039 & Card #2b2249 & Accent #5d429f */
+    --background: 291 100% 11.2%; /* #300039 */
+    --foreground: 240 14% 98%; /* #f9f9fb */
+    --card: 254 36% 21%; /* #2b2249 */
+    --card-foreground: 240 14% 98%;
+    --popover: 254 36% 21%; /* #2b2249 */
+    --popover-foreground: 240 14% 98%;
+    --primary: 257 41% 54%; /* Vibrant #5d429f/brighter violet for dark background */
+    --primary-foreground: 240 14% 98%;
+    --secondary: 254 36% 28%;
+    --secondary-foreground: 240 14% 98%;
+    --muted: 254 36% 26%;
+    --muted-foreground: 254 20% 75%;
+    --accent: 257 41% 44%; /* #5d429f */
+    --accent-foreground: 240 14% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 240 14% 98%;
+    --border: 254 36% 30%;
+    --input: 254 36% 26%;
+    --ring: 257 41% 54%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased selection:bg-primary/30 selection:text-primary-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+/* Glassmorphism & Custom SaaS Utilities matching Docly Palette */
+.glass-card {
+  background: rgba(43, 34, 73, 0.65); /* #2b2249 */
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 8px 32px 0 rgba(48, 0, 57, 0.45); /* #300039 shadow */
+}
+
+html:not(.dark) .glass-card {
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid rgba(93, 66, 159, 0.15); /* #5d429f border */
+  box-shadow: 0 8px 32px 0 rgba(93, 66, 159, 0.08);
+}
+
+.glass-panel {
+  background: rgba(48, 0, 57, 0.80); /* #300039 */
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+html:not(.dark) .glass-panel {
+  background: rgba(249, 249, 251, 0.85); /* #f9f9fb */
+  border: 1px solid rgba(93, 66, 159, 0.15);
+}
+
+.glass-input {
+  background: rgba(43, 34, 73, 0.55); /* #2b2249 */
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  transition: all 0.2s ease;
+}
+
+html:not(.dark) .glass-input {
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(93, 66, 159, 0.2);
+}
+
+.glass-input:focus {
+  border-color: #5d429f;
+  box-shadow: 0 0 15px rgba(93, 66, 159, 0.35);
+}
+
+/* Smooth Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.4);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.18);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(56, 189, 248, 0.5);
+}
+
+/* React PDF Viewer Customizations */
+.react-pdf__Page__canvas {
+  margin: 0 auto;
+  border-radius: 8px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+.react-pdf__Page__textContent {
+  border-radius: 8px;
+}
+
+/* Permanently hide Next.js Development Error Overlay Toast Pill */
+nextjs-portal,
+#nextjs-toast-errors-parent,
+[data-nextjs-toast],
+[class*="nextjs-toast"] {
+  display: none !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+  opacity: 0 !important;
+}
+
+/* Custom Heartbeat Pulse Animation for Loading.png */
+@keyframes heartbeat {
+  0%, 100% {
+    transform: scale(1);
+    filter: drop-shadow(0 0 4px rgba(93, 66, 159, 0.3));
+  }
+  14% {
+    transform: scale(1.22);
+    filter: drop-shadow(0 0 16px rgba(93, 66, 159, 0.75));
+  }
+  28% {
+    transform: scale(1);
+    filter: drop-shadow(0 0 4px rgba(93, 66, 159, 0.3));
+  }
+  42% {
+    transform: scale(1.13);
+    filter: drop-shadow(0 0 10px rgba(93, 66, 159, 0.55));
+  }
+  70% {
+    transform: scale(1);
+    filter: drop-shadow(0 0 4px rgba(93, 66, 159, 0.3));
+  }
+}
+
+.animate-heartbeat {
+  animation: heartbeat 1.3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}

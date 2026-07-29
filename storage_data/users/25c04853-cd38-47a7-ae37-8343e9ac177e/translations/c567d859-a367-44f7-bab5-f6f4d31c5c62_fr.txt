@@ -1,0 +1,2455 @@
+**[Traducido / Translated to FRENCH]**
+
+[Page 1] In  *(Translated to French)*
+COMPUTER SCIENCE AND ENGINEERING *(Translated to French)*
+
+[Page 1] Batch (2023-2027) *(Translated to French)*
+
+[Page 1] On  *(Translated to French)*
+"VARIOUS ART FORMS FOUND IN INDIA" *(Translated to French)*
+
+[Page 1] Submitted in the Partial fulfilment of the requirement for the Award of *(Translated to French)*
+
+[Page 1] Degree of Bachelor Of Technology *(Translated to French)*
+
+[Page 1] Autonomous status conferred by UGC under UGC act-1956, (2F), NAAC-A Grade *(Translated to French)*
+
+[Page 1] (Formerly Known as Amritsar College of Engineering & Technology I Amritsar *(Translated to French)*
+
+[Page 1] Pharmacy College) *(Translated to French)*
+
+[Page 1] AMRITSAR GROUP OF COLLEGES *(Translated to French)*
+
+[Page 1] ESSENCE OF INDIAN KNOWLEDGE TRADITION PROJECT REPORT *(Translated to French)*
+
+[Page 1] DEPARTMENT OF COMPUTER SCIENCE & ENGINEERING *(Translated to French)*
+
+[Page 1] Arpit Mahajan (2334146) *(Translated to French)*
+Arshdeep Kaur (2334147) *(Translated to French)*
+Devanshu Thakur (2334157) *(Translated to French)*
+
+[Page 1] SUBMIT BY: *(Translated to French)*
+SUBMIT TO: *(Translated to French)*
+Ms. Rashmeet Kaur *(Translated to French)*
+
+[Page 1] AMRITSAR GROUP OF COLLEGES, AMRITSAR *(Translated to French)*
+
+[Page 2] ACKNOWLEDGEMENT *(Translated to French)*
+
+[Page 2] A project is a golden opportunity for learning and self-development. We consider ourselves *(Translated to French)*
+fortunate and privileged to have such wonderful mentors guide us through the journey for the *(Translated to French)*
+completion of the project. *(Translated to French)*
+
+[Page 2] It would not have been possible to see through the undertaken project without the guidance of *(Translated to French)*
+Ms. Rashmeet Kaur. It was purely on the basis of their experience and knowledge that we able *(Translated to French)*
+to clear all the theoretical and technical hurdles during the development phases of this project *(Translated to French)*
+work. *(Translated to French)*
+
+[Page 2] Our sincere thanks to Dr. Sandeep Kad, Head Of Department and all the faculty members of *(Translated to French)*
+Computer Science and Engineering Department of Amritsar Group of Colleges, who despite *(Translated to French)*
+being extraordinarily busy took out his time to address us and guide us. *(Translated to French)*
+
+[Page 2] Lastly, we would like to thank our family members and friends, whose support helped us to *(Translated to French)*
+complete the project within the deadline. *(Translated to French)*
+
+[Page 3] DECLARATION *(Translated to French)*
+
+[Page 3] We hereby as a team declare that the project work entitled “Various Art Forms Found in India” *(Translated to French)*
+is an authentic record of our own work carried out as per the requirements of Indian *(Translated to French)*
+Knowledge System (IKS) for the award of degree of B.Tech (CoE), Amritsar Group of *(Translated to French)*
+Colleges, Amritsar, under the guidance of Ms. Rashmeet Kaur, Computer Science and *(Translated to French)*
+Engineering, Amritsar Group of Colleges, Amritsar. *(Translated to French)*
+
+[Page 3] Arpit Mahajan (2334146) *(Translated to French)*
+Arshdeep Kaur (2334147) *(Translated to French)*
+Devanshu Thakur (2334157) *(Translated to French)*
+
+[Page 4] ABSTRACT *(Translated to French)*
+
+[Page 4] Various Art Forms Found in India is a project report that describes the rich heritage of Indian *(Translated to French)*
+Art forms. Indian art is something that is preserved and passed from one generation to another *(Translated to French)*
+through centuries.  *(Translated to French)*
+Indian Art is timely discovered and therefore timely studied. Indian art is often referred with *(Translated to French)*
+culture and tradition and therefore is extremely significant. This project report gives us an *(Translated to French)*
+opportunity too look back in time and celebrate its beauty and greatness. *(Translated to French)*
+
+[Page 5] S. NO. *(Translated to French)*
+TOPIC *(Translated to French)*
+PG. NO. *(Translated to French)*
+
+[Page 5] 1. *(Translated to French)*
+Introduction *(Translated to French)*
+01 *(Translated to French)*
+
+[Page 5] 2. *(Translated to French)*
+Painting *(Translated to French)*
+04 *(Translated to French)*
+
+[Page 5] 3. *(Translated to French)*
+Statues *(Translated to French)*
+17 *(Translated to French)*
+
+[Page 5] 4. *(Translated to French)*
+Mural *(Translated to French)*
+20 *(Translated to French)*
+
+[Page 5] 5. *(Translated to French)*
+Indian Building & Monuments *(Translated to French)*
+25 *(Translated to French)*
+
+[Page 5] 6. *(Translated to French)*
+Indian Theater *(Translated to French)*
+30 *(Translated to French)*
+
+[Page 5] 7. *(Translated to French)*
+Indian Filmography *(Translated to French)*
+32 *(Translated to French)*
+
+[Page 5] 8. *(Translated to French)*
+Modern Art *(Translated to French)*
+36 *(Translated to French)*
+
+[Page 5] 9. *(Translated to French)*
+Indian Literature *(Translated to French)*
+39 *(Translated to French)*
+
+[Page 5] 10. *(Translated to French)*
+Indian Fashion *(Translated to French)*
+43 *(Translated to French)*
+
+[Page 5] 11. *(Translated to French)*
+Indian Music & Dance *(Translated to French)*
+46 *(Translated to French)*
+
+[Page 5] 12. *(Translated to French)*
+Figures *(Translated to French)*
+48 *(Translated to French)*
+
+[Page 5] 13. *(Translated to French)*
+Reference *(Translated to French)*
+64 *(Translated to French)*
+
+[Page 5] INDEX *(Translated to French)*
+
+[Page 6] INTRODUCTION *(Translated to French)*
+
+[Page 6] India is a place that is often associated with ‘art & culture’. India has described art in various *(Translated to French)*
+form in literature, audio and visuals. Indian ancient art are so pure and natural that it went *(Translated to French)*
+from century to century or as said in India ‘yugas to yugas’.  Indian art have kept our tradition *(Translated to French)*
+and history alive for our future generations to see. They are so much appealing in real life that *(Translated to French)*
+you may go anywhere in the world, you will find a hint of Indian art. *(Translated to French)*
+
+[Page 6] Paintings *(Translated to French)*
+
+[Page 6] Indian Paintings are so vast that every region, place or every corner of India have different form *(Translated to French)*
+of Indian paintings. Even from the beginning Indian paintings were considered as royal status *(Translated to French)*
+as Indian courts have hosted many artists and painters across the country and globe. From *(Translated to French)*
+north to south and east to west the paintings varies in colors, proportion or subjects etc. Indian *(Translated to French)*
+painting has a very long tradition and history in Indian art. The earliest Indian paintings were *(Translated to French)*
+of the the rock paintings of prehistoric times, such as the petroglyphs found in places like the *(Translated to French)*
+Bhimbetka rock shelters. Some of the Stone Age rock paintings found among the Bhimbetka *(Translated to French)*
+rock shelters are approximately 10,000 years old. Because of the climatic conditions in the *(Translated to French)*
+Indian Subcontinent, very few early examples survive today. [1] *(Translated to French)*
+
+[Page 6] Statues *(Translated to French)*
+
+[Page 6] Indian sculptures are indeed everyone's apple of eye. These sculptures are the proof of longest *(Translated to French)*
+existing civilization that is Indian Civilization or Indus Valley Civilization. Sculpture was the *(Translated to French)*
+favored medium of artistic expression on the Indian subcontinent. Indian sculptures are deeply *(Translated to French)*
+studied by scholars to study the lifestyle and habitat of the people during that era. Sculptures *(Translated to French)*
+are the type of art form that deeply describe the emotions, expression, poise and style. Hence are *(Translated to French)*
+deeply studied. The subject matter of Indian sculpture was almost invariably abstracted human *(Translated to French)*
+forms that were used to instruct people in the truths of the Hindu, Buddhist, or Jain religions . *(Translated to French)*
+As Hindus, Buddhists or Jain people not only study or admire these sculptures but also *(Translated to French)*
+worships in the form of idols. This means that Indians not only admire the art they had made *(Translated to French)*
+them a part of their lives. *(Translated to French)*
+
+[Page 6] [2] *(Translated to French)*
+
+[Page 6] 01 *(Translated to French)*
+
+[Page 6] Murals *(Translated to French)*
+
+[Page 6] Murals are one of the most eye catching work of art. Murals are the form of statues on the wall *(Translated to French)*
+but are flattened at the back and are attached to background, so they appear like, they are *(Translated to French)*
+coming out of the wall. Murals are primarily seen at ancient Hindu temples or at pilgrim sites. *(Translated to French)*
+Murals were the way to decorate the walls of temples or to describe a scene or story. Murals *(Translated to French)*
+have proven useful for scholars to study history and ancient period from time to time. Murals *(Translated to French)*
+have now taken a modern twist as now it is not limited to temples but to walls of home, hotels *(Translated to French)*
+and much more, a piece of statue with plain back is attached to a frame and then are hanged on *(Translated to French)*
+the walls and hence call them murals. *(Translated to French)*
+
+[Page 7] 02 *(Translated to French)*
+
+[Page 7] Indian Monuments & Buildings *(Translated to French)*
+
+[Page 7] Indian buildings primarily built in ancient period which includes, temples, monuments, royal *(Translated to French)*
+palaces etc. were mostly built to worship, as memorial, and to reside or to say in one word to *(Translated to French)*
+express. Therefore, these aren’t just four walls but a form of expression hence, are considered *(Translated to French)*
+art. These buildings could be said as largest art installation. Every building have a unique sense *(Translated to French)*
+of style, like it’s height, material, story etc. Some buildings have scientific significance too. A *(Translated to French)*
+primitive sense of building in India is now replaced by modern architecture but it is still seen at *(Translated to French)*
+buildings of Hindu Temples, Mosques and even Gurdwaras. *(Translated to French)*
+
+[Page 7] Indian Theatre *(Translated to French)*
+
+[Page 7] Indian theatre system is often considered as true form of Indian Art in terms of acting. Theatre *(Translated to French)*
+of India is one of the most ancient forms of theatre and it features a detailed textual, sculptural, *(Translated to French)*
+and dramatic effects which emerged in mid first millennium BC. Like in the areas of music and *(Translated to French)*
+dance, the Indian theatre is also defined by the dramatic performance based on the concept of *(Translated to French)*
+Nritya, which is a Sanskrit word for drama but encompasses dramatic narrative, virtuosic *(Translated to French)*
+dance, and music. Historically, Indian theatre has exerted influence beyond its borders, reaching *(Translated to French)*
+ancient China and other countries in the Far East.  It’s influence could be seen at every corner *(Translated to French)*
+of India such as ‘Ramleela’, ‘Krishnaleela’, and ‘Nukkar Naatak’ or Street Plays etc. *(Translated to French)*
+
+[Page 7] [3] *(Translated to French)*
+
+[Page 7] Indian Filmography *(Translated to French)*
+
+[Page 7] Indian films or Indian Cinema, primarily bollywood and regional cinemas are also considered *(Translated to French)*
+as art nowadays. Every actor, director, producer related to the film are now referred as an artist. *(Translated to French)*
+The cinema of India, consisting of motion pictures made by the Indian film industry, has had a *(Translated to French)*
+large effect on world cinema since the second half of the 20th century. Indian cinema is made up *(Translated to French)*
+of various film industries, each focused on producing films in a specific language, such as Hindi, *(Translated to French)*
+Telugu, Tamil, Malayalam, Kannada, Bengali, Marathi, Punjabi, Bhojpuri, Assamese and others. *(Translated to French)*
+Indian cinema is composed of multilingual and multi-ethnic film art. Indian cinema is a global *(Translated to French)*
+enterprise, and its films have attracted international attention and acclaim throughout South *(Translated to French)*
+Asia . *(Translated to French)*
+[4] *(Translated to French)*
+
+[Page 7] Modern Art *(Translated to French)*
+
+[Page 7] Modern Indian Art is basically new distinct type of art which differs from all the other primitive *(Translated to French)*
+and the other ancient type of art found in India. Modern Indian art typically shows the *(Translated to French)*
+influence of Western styles, but is often inspired by Indian themes and images. Major artists are *(Translated to French)*
+beginning to gain international recognition, initially among the Indian diaspora, but also among *(Translated to French)*
+non-Indian audiences. If we talk about modern art as whole it is nothing but depiction of *(Translated to French)*
+feelings in an unconventional way such as abstract, geometric structures, *(Translated to French)*
+
+[Page 7] [5] *(Translated to French)*
+
+[Page 8] 03 *(Translated to French)*
+
+[Page 8] Indian literature *(Translated to French)*
+
+[Page 8] Indian literature explores a wide range of themes, including mythology, philosophy, social *(Translated to French)*
+issues, and personal experiences, through various genres like epics, poetry, short stories, novels, *(Translated to French)*
+and plays. Indian literature is not only a form of art but also source of information. Like longest *(Translated to French)*
+written poem or mahakavya i.e., ‘Ramayana’ or ‘Mahabharata’. It spans from ancient texts like *(Translated to French)*
+the Vedas to contemporary works, encompassing religious, secular, epic, lyric, dramatic, and *(Translated to French)*
+didactic poetry, as well as narrative and scientific prose. Indian literature is important for *(Translated to French)*
+understanding the cultural identity, historical narratives, and societal values of the Indian *(Translated to French)*
+subcontinent. *(Translated to French)*
+
+[Page 8] Indian fashion *(Translated to French)*
+
+[Page 8] Indian fashion, with its rich history of textiles, intricate designs, and cultural significance, can be *(Translated to French)*
+considered a form of art, reflecting the diverse artistic traditions of the region. It encompasses a *(Translated to French)*
+wide variety of Indian embroidery, prints, handwork, embellishments, and styles of wearing *(Translated to French)*
+clothes. Indian fashion is deeply rooted in a rich artistic heritage, with various communities *(Translated to French)*
+using the art of weaving to create unique patterns and designs in garments like sarees and other *(Translated to French)*
+traditional attire. *(Translated to French)*
+
+[Page 8] Indian music & dance *(Translated to French)*
+
+[Page 8] Indian music has a long and diverse history. Indian music, encompassing both classical and folk *(Translated to French)*
+traditions, is undeniably a form of art, deeply rooted in India's rich cultural and spiritual *(Translated to French)*
+heritage, with roots in ancient Vedic traditions and evolving through various influences, *(Translated to French)*
+including Persian and Islamic cultures. Indian music is considered a performing art, often *(Translated to French)*
+performed with intervention of dance, with forms like Bharatnatyam, Kathak, and Kathakali, *(Translated to French)*
+encompassing various regional styles, genres, and elements, reflecting the country's rich cultural *(Translated to French)*
+tapestry, which are considered performing arts, using music as a crucial element. *(Translated to French)*
+
+[Page 9] PAINTINGS *(Translated to French)*
+
+[Page 9] Indian paintings are one of the most appreciated and under-rated form of art at the same time. *(Translated to French)*
+Initially, these paintings were made on palm leaf (Tar-Patra/Bhojpatra), a piece of cloth, a piece *(Translated to French)*
+of leather or ivory and later on handmade paper. To study Indian paintings it is divided into *(Translated to French)*
+following periods. *(Translated to French)*
+
+[Page 9] 1.Prehistoric Painting: *(Translated to French)*
+Paleolithic (400000 to 10000 B.C.) *(Translated to French)*
+Mesolithic (10000 B.C.  to 3000 B.C.) *(Translated to French)*
+Nesolithic (4500 B.C. to 300 B.C.)[6] *(Translated to French)*
+
+[Page 9] 2.Pre - Ajanta Period: *(Translated to French)*
+First to Fifth Century[6] *(Translated to French)*
+
+[Page 9] 3.Ajanta Period: *(Translated to French)*
+Approximately first century to sixth century A.D.[6] *(Translated to French)*
+
+[Page 9] 4.Medieval Period: *(Translated to French)*
+First half from 600 to 1100 A.D. *(Translated to French)*
+Second half from 1000 to 1500 A.D.[6] *(Translated to French)*
+
+[Page 9] 5.Miniature Painting: *(Translated to French)*
+11 to 16 Century *(Translated to French)*
+th *(Translated to French)*
+th *(Translated to French)*
+[6] *(Translated to French)*
+
+[Page 9] 6.Rajasthani School of Art: *(Translated to French)*
+16 to 19 Century *(Translated to French)*
+th *(Translated to French)*
+th *(Translated to French)*
+[6] *(Translated to French)*
+
+[Page 9] 7.Pahari School of Art: *(Translated to French)*
+17 to 19 Century *(Translated to French)*
+th *(Translated to French)*
+th *(Translated to French)*
+[6] *(Translated to French)*
+
+[Page 9] 8.Mughal School of Art: *(Translated to French)*
+1560 to 1850 A.D.[6] *(Translated to French)*
+
+[Page 9] 9.The Deccan School of Art: *(Translated to French)*
+1560 to 1800 A.D.[6] *(Translated to French)*
+
+[Page 9] 10.Bengal School of Art: *(Translated to French)*
+From beginning to mid 19 Century *(Translated to French)*
+th *(Translated to French)*
+[6] *(Translated to French)*
+
+[Page 9] 11.Modern Age: *(Translated to French)*
+19 Century onwards *(Translated to French)*
+th *(Translated to French)*
+[6] *(Translated to French)*
+
+[Page 9] 04 *(Translated to French)*
+
+[Page 10] 05 *(Translated to French)*
+
+[Page 10] SIX LIMBS OF INDIAN PAINTING *(Translated to French)*
+
+[Page 10] “Roopabhedah pramanani bhava-lavanya-yojanam | *(Translated to French)*
+Sadrishyam varnakabhangam iti chitram shadakam ||” *(Translated to French)*
+
+[Page 10] This Shloka enumerates the six limbs of Indian art or ‘Shadanga’ - Rupa-bheda (form and *(Translated to French)*
+proportion), Pramana (measurement), Bhava (expression), Lavanya-yojanam (gracefulness in *(Translated to French)*
+composition), Sadrisyam (similitude), and Varnika-bhanga (color differentiation). Here's a more *(Translated to French)*
+detailed breakdown of each limb: *(Translated to French)*
+
+[Page 10] Sage Vatsyayana listed the Shadangas or Six Limbs of Indian Painting in a shloka in his *(Translated to French)*
+Kamasutra, laying down main principals of art, the shloka is as follows: *(Translated to French)*
+
+[Page 10] Rupa - Bheda (form and proportion): *(Translated to French)*
+
+[Page 10] This refers to the artist's ability to accurately depict forms and maintain correct proportions in *(Translated to French)*
+their artwork. *(Translated to French)*
+
+[Page 10] Pramana (measurement): *(Translated to French)*
+
+[Page 10] This emphasizes the importance of accuracy and precision in measurement and structure within *(Translated to French)*
+the painting. *(Translated to French)*
+
+[Page 10] Bhava (expression): *(Translated to French)*
+
+[Page 10] This limb focuses on the artist's ability to convey emotions and expressions through their *(Translated to French)*
+artwork. *(Translated to French)*
+
+[Page 10] Lavanya - Yojanam (gracefulness in composition): *(Translated to French)*
+
+[Page 10] This refers to the artist's skill in creating a visually pleasing and harmonious composition, *(Translated to French)*
+emphasizing grace and beauty. *(Translated to French)*
+
+[Page 10] Sadrisyam (similitude): *(Translated to French)*
+
+[Page 10] This refers to the ability to depict subjects with a sense of realism and likeness, capturing their *(Translated to French)*
+essential features and characteristics. *(Translated to French)*
+
+[Page 10] Varnika - Bhanga (color differentiation): *(Translated to French)*
+
+[Page 10] This limb emphasizes the importance of using color effectively and meaningfully, creating a *(Translated to French)*
+visually appealing and impactful artwork. *(Translated to French)*
+
+[Page 11] 06 *(Translated to French)*
+
+[Page 11] PRE - HISTORIC PAINTING *(Translated to French)*
+
+[Page 11] The history of cave paintings in India or rock art range from drawings and paintings from *(Translated to French)*
+prehistoric times, beginning in the caves of Central India, typified by those at the Bhimbetka *(Translated to French)*
+rock shelters from around 10,000 BP, to elaborate frescoes at sites such as the rock-cut artificial *(Translated to French)*
+caves at Ajanta and Ellora, extending as late as 6 - 10  century CE. *(Translated to French)*
+th *(Translated to French)*
+th *(Translated to French)*
+
+[Page 11] Paleolithic - era: *(Translated to French)*
+
+[Page 11] 1.Haryana: *(Translated to French)*
+Archaeologists discovered cave paintings and tools in Mangar Bani hill forest in May 2021, *(Translated to French)*
+the cave paintings are estimated to be 10,000 years old. These are believed to be the largest *(Translated to French)*
+in the Indian subcontinent and possibly the world's oldest. It is likely the largest paleolithic *(Translated to French)*
+site in the Indian subcontinent and this is the first time cave paintings have been found in *(Translated to French)*
+Aravalli. [7] *(Translated to French)*
+
+[Page 11] 2.Karnataka: *(Translated to French)*
+Cave paintings are found in Hiregudda which is near Badami.[7] *(Translated to French)*
+
+[Page 11] 3.Madhya Pradesh (mainly Bhimbetka): *(Translated to French)*
+The Bhimbetka rock shelters are an archaeological site that spans several prehistoric *(Translated to French)*
+periods. It exhibits the earliest traces of human life on the Indian subcontinent and evidence *(Translated to French)*
+of Stone Age habitation starting at the site in Acheulian times. Some of the Bhimbetka rock *(Translated to French)*
+shelters feature prehistoric cave paintings of which the oldest date from 10,000 years BP, *(Translated to French)*
+corresponding to the Indian Mesolithic. The paintings show themes such as animals, and *(Translated to French)*
+early evidence of dancing and hunting. The Bhimbetka site has the oldest known rock art in *(Translated to French)*
+the Indian subcontinent, and is one of the largest prehistoric complexes.[7] *(Translated to French)*
+
+[Page 11] 4.Odisha: *(Translated to French)*
+Odisha has more than a hundred rock shelters with rock paintings and engravings. *(Translated to French)*
+Numerous geometric symbols, dots and lines are found along with animals, and human *(Translated to French)*
+paintings and dating from late Pleistocene onwards. Painted figures have been found *(Translated to French)*
+executed in monochrome, red and white or and shades of yellow color.[7] *(Translated to French)*
+
+[Page 11] The rock shelter of Gudahandi is located in the hillock and situated about 20 km from *(Translated to French)*
+Koksara in Kalahandi district. The rock art shelter exhibits both monochrome and bi- *(Translated to French)*
+chrome paintings of early historic period.[7] *(Translated to French)*
+
+[Page 11] The rock painting of the Yogimatha (10th millennium BCE) of Nuapada District is an *(Translated to French)*
+oldest script in India. The script 'Ga', and 'o' (tha) was discovered from Yogimatha rock *(Translated to French)*
+painting, this painting saw a person with four animals and write some alphabet. That *(Translated to French)*
+painting created a word Like "Gaitha" ('group' in English). This alphabet has similarity to *(Translated to French)*
+Dhauli and Jaugada Inscription's script of Ashok. It was the ancient form of Indian script, *(Translated to French)*
+and it is the first glimpse of possible origin of the Odia language and script.[7] *(Translated to French)*
+
+[Page 12] 07 *(Translated to French)*
+
+[Page 12] Mesolithic - era: *(Translated to French)*
+
+[Page 12] 1.Rajasthan:  *(Translated to French)*
+Bagor - Considered one of the largest Mesolithic sites in India, located on the Kothari river *(Translated to French)*
+in Rajasthan,  *(Translated to French)*
+Other sites are Tilwara, Ganeshwar[8] *(Translated to French)*
+
+[Page 12] 2.Gujarat:  *(Translated to French)*
+Langhnaj - A significant Mesolithic site in Gujarat, excavated stratigraphically. *(Translated to French)*
+Other sites are Akhaj, Valasana, Hirpura, Amrapur, Devnimori, Dhekvadlo, Tarsang.[8] *(Translated to French)*
+
+[Page 12] 3.Madhya Pradesh:  *(Translated to French)*
+Bhimbetka Rock Shelters - Known for rock art and evidence of human habitation spanning *(Translated to French)*
+the Paleolithic and Mesolithic periods. *(Translated to French)*
+Adamgarh - Located in Madhya Pradesh, it provides evidence of early animal *(Translated to French)*
+domestication.   *(Translated to French)*
+Other sites are Pachmarhi, Putli Karar, Baghor II, Baghor III, Ghagharia.[8] *(Translated to French)*
+
+[Page 12] 4.Uttar Pradesh:  *(Translated to French)*
+Sarai Nahar Rai, Mahadaha, Damdama, Chopani Mando, Baidha, Putpurihwa[8] *(Translated to French)*
+
+[Page 12] 5.Maharashtra:  *(Translated to French)*
+Patne, Pachad, Hatkhamba[8] *(Translated to French)*
+
+[Page 12] 6.Bihar:  *(Translated to French)*
+Paisra[8] *(Translated to French)*
+
+[Page 12] 7.West Bengal:  *(Translated to French)*
+Birbhanpur[8] *(Translated to French)*
+
+[Page 12] 8.Andhra Pradesh:  *(Translated to French)*
+Muchatla Chintamanu Gavi, Gauri Gundam[8] *(Translated to French)*
+
+[Page 12] 9.Karnataka:  *(Translated to French)*
+Sanganakallu - A prehistoric site in Karnataka known for its megaliths.[8] *(Translated to French)*
+
+[Page 12] 10.Kerala:  *(Translated to French)*
+Tenmalai [8] *(Translated to French)*
+
+[Page 12] 11.Microliths:  *(Translated to French)*
+Mesolithic people used small, stone tools called microliths, which were found at various *(Translated to French)*
+sites. [8] *(Translated to French)*
+
+[Page 12] Mesolithic sites in India are scattered across various regions, including the Deccan Plateau, *(Translated to French)*
+central India, and the Gangetic plains. Mesolithic sites in India are scattered across various *(Translated to French)*
+states, with notable examples including Bagor (Rajasthan), Bhimbetka and Adamgarh (Madhya *(Translated to French)*
+Pradesh), Langhnaj (Gujarat), and Sanganakallu (Karnataka), among others. Here's a more *(Translated to French)*
+detailed overview: [8] *(Translated to French)*
+
+[Page 13] 08 *(Translated to French)*
+
+[Page 13] Nesolithic - era: *(Translated to French)*
+
+[Page 13] 1.Mehrgarh (Balochistan, Pakistan):  *(Translated to French)*
+Considered one of the oldest Neolithic settlements in the Indian subcontinent, known for *(Translated to French)*
+early farming and storage practices.  *(Translated to French)*
+2.Burzahom (Kashmir):  *(Translated to French)*
+Famous for its pit dwellings and burial sites.  *(Translated to French)*
+3.Chirand (Bihar):  *(Translated to French)*
+Evidence of pottery and animal domestication has been found here.  *(Translated to French)*
+4.Koldihwa (Uttar Pradesh):  *(Translated to French)*
+Evidence of early rice cultivation has been found here.  *(Translated to French)*
+5.Mahagara (Uttar Pradesh):  *(Translated to French)*
+Another important site in the Belan valley. *(Translated to French)*
+
+[Page 13] Important Neolithic sites in India include Mehrgarh (Balochistan, Pakistan), Burzahom *(Translated to French)*
+(Kashmir), Chirand (Bihar), Koldihwa (Uttar Pradesh), and in South India, sites like *(Translated to French)*
+Brahmagiri, Hallur, Maski, and Paiyampalli. Here's a detailed overview: [8] *(Translated to French)*
+
+[Page 13] Northern India:[8] *(Translated to French)*
+
+[Page 13] Southern India:[8] *(Translated to French)*
+
+[Page 13] 1.Brahmagiri (Karnataka):  *(Translated to French)*
+A significant site in Karnataka with evidence of both Neolithic and Megalithic periods.  *(Translated to French)*
+2.Hallur (Karnataka):  *(Translated to French)*
+Another important site in Karnataka with evidence of Neolithic and Early Iron Age *(Translated to French)*
+occupation.  *(Translated to French)*
+3.Maski (Karnataka):  *(Translated to French)*
+A well-known Neolithic site located south of the Godavari River.  *(Translated to French)*
+4.Paiyampalli (Tamil Nadu):  *(Translated to French)*
+Evidence of early agricultural settlements has been found here.  *(Translated to French)*
+5.Sangankallu (Karnataka):  *(Translated to French)*
+Known for ash mounds and agricultural heritage.  *(Translated to French)*
+6.Utnur (Andhra Pradesh):  *(Translated to French)*
+An important site in the lower Deccan, known for its ash mound sites.  *(Translated to French)*
+7.Kodekal, Nagatjunikonda, Palavoy (Andhra Pradesh):  *(Translated to French)*
+Other important Neolithic sites in Andhra Pradesh.  *(Translated to French)*
+8.Tekkalkolta, Narsipur (Karnataka):  *(Translated to French)*
+Other important Neolithic sites in Karnataka. *(Translated to French)*
+
+[Page 14] 09 *(Translated to French)*
+
+[Page 14] AJANTA PERIOD: *(Translated to French)*
+
+[Page 14] 1.Location: *(Translated to French)*
+The Ajanta Caves are located in the Aurangabad district of Maharashtra, India.  *(Translated to French)*
+2.Time Period: *(Translated to French)*
+The paintings span from the second and first centuries BCE to the late fifth CE, with the *(Translated to French)*
+first period attributed to the Satavahana Dynasty and the second to the Vakataka king *(Translated to French)*
+Harisena.  *(Translated to French)*
+3.Themes: *(Translated to French)*
+The paintings primarily depict stories from the Buddha's life and previous incarnations, *(Translated to French)*
+known as the Jataka tales.  *(Translated to French)*
+4.Techniques: *(Translated to French)*
+The paintings are murals executed on the inner walls and ceilings of the caves.  *(Translated to French)*
+5.Style: *(Translated to French)*
+The paintings are characterized by their intricate details, spiritual depth, and aesthetic *(Translated to French)*
+beauty.  *(Translated to French)*
+6.Significance: *(Translated to French)*
+The Ajanta paintings are considered masterpieces of Buddhist religious art and have had a *(Translated to French)*
+considerable artistic influence. *(Translated to French)*
+7.UNESCO World Heritage Site: *(Translated to French)*
+The Ajanta Caves are a UNESCO World Heritage Site.  *(Translated to French)*
+8.Conservation Efforts: *(Translated to French)*
+The paintings have faced challenges due to time, vandalism, and conservation efforts, and *(Translated to French)*
+ongoing efforts are being made to preserve them.  *(Translated to French)*
+9.Examples of Paintings: *(Translated to French)*
+Bodhisattva Padmapani: A painting in cave number 1 depicting Buddha's earlier existence.  *(Translated to French)*
+Janaka the King and his Wife: A painting in cave number 1 depicting King Janaka and his *(Translated to French)*
+wife.  *(Translated to French)*
+The Persian Ambassador's Painting: A ceiling painting in cave number 1 depicting a Persian *(Translated to French)*
+diplomat.  *(Translated to French)*
+Dying Princess: A painting in cave number 17, also known as "Lovelorn Princess".  *(Translated to French)*
+10.Colors: *(Translated to French)*
+The colors used in the paintings are derived from natural resources, including red and *(Translated to French)*
+yellow ochre, crushed green malachite, and blue lapis lazuli. *(Translated to French)*
+
+[Page 14] The Ajanta paintings, located in the Ajanta Caves in Maharashtra, India, are renowned as some *(Translated to French)*
+of the earliest and most significant examples of cave painting in India, depicting stories from the *(Translated to French)*
+Buddha's life and previous incarnations, primarily the Jataka tales, and showcasing Buddhist *(Translated to French)*
+art and artistic mastery. Here's a detailed overview: *(Translated to French)*
+
+[Page 15] 1.Several painting are attributed to the middle of the IX century especially in the temples *(Translated to French)*
+excavated in Thirumalapuram and Sittannavasal. In the grotto of the first site there are *(Translated to French)*
+some representations of small secondary deities (gana), a mythical lion and others show *(Translated to French)*
+lotus foliage among duck. These works unfold with confidence in a sober range of colors: *(Translated to French)*
+white, indigo, black, and light blue. Also in Thirumalapuram on a column’s capital there’s a *(Translated to French)*
+group of bearded characters, girls, a drum player, and several gana dancers.[9] *(Translated to French)*
+
+[Page 15] 2.There are more important painting fragments in the Jain cavern of Sittannavasal where two *(Translated to French)*
+superimposed layers of frescoes were discovered as well as an inscription of about the year *(Translated to French)*
+850.[9] *(Translated to French)*
+
+[Page 15] 3.Here Pandyan-style are located on the ceiling, walls, and columns of the veranda. One of *(Translated to French)*
+them represents a couple whose busts appear abundantly jeweled, another represents two *(Translated to French)*
+female dancers, and a third includes a rather enigmatic composition in which there is a *(Translated to French)*
+stylized lotus lagoon inside which there are three men who have taken some flowers, fishes, *(Translated to French)*
+birds, and several quadrupeds including some elephants.[9] *(Translated to French)*
+
+[Page 15] 4.From the Chola period (XI century) there are other frescoes: the temples of Narthamalai, *(Translated to French)*
+Malayadipatti, and others contain vestiges of them. But in the vimana of Thanjavur is where *(Translated to French)*
+in 1930 (under a layer of frescoes of the XV century) the most important frescoes were *(Translated to French)*
+discovered.[9] *(Translated to French)*
+
+[Page 15] 5.They develop mainly on the western wall of the pradakshina patha that surrounds the cell of *(Translated to French)*
+the sanctuary: a guru meditating under the banyan tree attends the dance of two celestial *(Translated to French)*
+female dancers (apsaras) while the very dynamic divine orchestra paces their steps. Another *(Translated to French)*
+dancer, seen from behind with her face in profile and in a very surprising position, gives the *(Translated to French)*
+impression of an unbridled movement.[9] *(Translated to French)*
+
+[Page 15] 10 *(Translated to French)*
+
+[Page 15] MEDIEVAL PERIOD: *(Translated to French)*
+
+[Page 15] From the Medieval period there are very few painted works. However they are enough to show *(Translated to French)*
+that after the Pallava and the Rashtrakuta, the Pandyan and the Chola dynasties perpetuated in *(Translated to French)*
+the South the pictorial tradition of India. On the contrary, in the North of India there isn’t *(Translated to French)*
+known vestige of paintings from the medieval period.[9] *(Translated to French)*
+
+[Page 16] 1.The Pala School (8 to 12 Century).  *(Translated to French)*
+th *(Translated to French)*
+th *(Translated to French)*
+[6] *(Translated to French)*
+
+[Page 16] 2.The Western Indian School (10 to 16 Century) or Jain School of Art.  *(Translated to French)*
+th *(Translated to French)*
+th *(Translated to French)*
+[6] *(Translated to French)*
+
+[Page 16] 3.Other Isolated styles (1500 to 1550 A.D.). [6] *(Translated to French)*
+
+[Page 16] 4.The Mughal and Deccan School of Art (1560 to 1850 A.D.). [6] *(Translated to French)*
+
+[Page 16] 5.Rajput or Rajasthani and Pahari School of Art (16 to 19 Century A.D.).  *(Translated to French)*
+th *(Translated to French)*
+th *(Translated to French)*
+[6] *(Translated to French)*
+
+[Page 16] 11 *(Translated to French)*
+
+[Page 16] MINIATURE PAINTING: *(Translated to French)*
+
+[Page 16] Any painting done in small size, in any medium and on any standing surfaces is called miniature *(Translated to French)*
+painting. The miniature painting is mostly presented with minute details. It maybe portrait, an *(Translated to French)*
+illustration of a story or a scene from daily life. From medieval period onwards, we find a *(Translated to French)*
+strong tradition of miniature painting in different schools of painting.[6] *(Translated to French)*
+
+[Page 16] They are: *(Translated to French)*
+
+[Page 16] 1.Origins and Early Development: *(Translated to French)*
+The earliest examples can be traced to the 11th and 12th centuries, with illustrations in *(Translated to French)*
+Buddhist and Jain religious texts. *(Translated to French)*
+Early styles, like the Pala and Western Indian (Jain) schools, displayed distinct *(Translated to French)*
+characteristics.  *(Translated to French)*
+2.Mughal Influence: *(Translated to French)*
+The Mughal era (16th-19th centuries) marked a golden age for miniature painting. *(Translated to French)*
+Persian influences blended with Indian traditions, resulting in highly detailed and refined *(Translated to French)*
+works.  *(Translated to French)*
+Subjects included courtly life, historical events, and naturalistic depictions.  *(Translated to French)*
+3.Regional Styles: *(Translated to French)*
+Various regional schools developed, each with unique features: *(Translated to French)*
+
+[Page 16] Rajasthani: Known for vibrant colors and depictions of Hindu epics and love *(Translated to French)*
+stories.  *(Translated to French)*
+Pahari: Characterized by delicate lines and lyrical portrayals of nature and divine *(Translated to French)*
+subjects.  *(Translated to French)*
+Deccan: Blended Indian, Persian, and European styles.  *(Translated to French)*
+4.Characteristics: *(Translated to French)*
+Miniature paintings are small, highly detailed works of art.  *(Translated to French)*
+They often depict religious themes, court scenes, and literary narratives.  *(Translated to French)*
+Natural pigments, including minerals and precious stones, were used to create vibrant *(Translated to French)*
+colors.  *(Translated to French)*
+They were often made to illustrate manuscripts.  *(Translated to French)*
+Indian miniature painting is a testament to the country's artistic heritage, showcasing its *(Translated to French)*
+diverse cultural influences and artistic brilliance. *(Translated to French)*
+
+[Page 16] Here’s a breakdown: *(Translated to French)*
+
+[Page 17] 12 *(Translated to French)*
+
+[Page 17] RAJASTHAN SCHOOL OF ART *(Translated to French)*
+
+[Page 17] The Rajasthan School of Art encompasses a rich and diverse tradition of painting that *(Translated to French)*
+flourished in the princely states of Rajasthan, India. *(Translated to French)*
+Here's a brief overview:[6] *(Translated to French)*
+
+[Page 17] 1.Historical Context: *(Translated to French)*
+The development of Rajasthani painting was significantly influenced by the decline of the *(Translated to French)*
+Mughal Empire, as many artists migrated to the patronage of Rajput rulers.  *(Translated to French)*
+This led to the emergence of distinct regional styles, each reflecting the unique artistic *(Translated to French)*
+preferences of the respective courts.  *(Translated to French)*
+The Rajasthan School of Art itself as an institution, was established in 1857 AD, by *(Translated to French)*
+Maharaja Sawai Ram Singh II of Jaipur, initially known as 'Madarsa-e-Hunari'. Later it *(Translated to French)*
+was renamed Maharaja School of Arts.  *(Translated to French)*
+2.Key Characteristics: *(Translated to French)*
+Rajasthani painting is renowned for its vibrant colors, intricate details, and lyrical *(Translated to French)*
+depictions of religious and romantic themes.  *(Translated to French)*
+Common subjects include scenes from Hindu epics like the Ramayana and Mahabharata, as *(Translated to French)*
+well as depictions of Radha-Krishna love stories.  *(Translated to French)*
+3.Each region developed its own unique style, with notable schools including: *(Translated to French)*
+Mewar  *(Translated to French)*
+Bundi  *(Translated to French)*
+Kota  *(Translated to French)*
+Kishangarh  *(Translated to French)*
+Jaipur  *(Translated to French)*
+Bikaner  *(Translated to French)*
+4.Influence and Legacy: *(Translated to French)*
+The Rajasthani School of Art played a crucial role in the development of Indian miniature *(Translated to French)*
+painting.  *(Translated to French)*
+Its legacy continues to inspire artists and art enthusiasts worldwide. *(Translated to French)*
+The Rajasthan School of Art, the educational institution, continues to teach and preserve *(Translated to French)*
+these artistic traditions. *(Translated to French)*
+
+[Page 17] In essence, the Rajasthan School of Art represents a vibrant and enduring artistic heritage that *(Translated to French)*
+reflects the cultural richness of the region. *(Translated to French)*
+
+[Page 18] 13 *(Translated to French)*
+
+[Page 18] PAHARI SCHOOL OF ART *(Translated to French)*
+
+[Page 18] The Pahari School of Art refers to a style of Indian painting that flourished in the Himalayan *(Translated to French)*
+hill kingdoms of North India during the 17th to 19th centuries. *(Translated to French)*
+Here's a concise overview:[6] *(Translated to French)*
+
+[Page 18] 1.Geographical Scope: *(Translated to French)*
+It encompassed regions that are now part of Himachal Pradesh, Jammu and Kashmir, and *(Translated to French)*
+Uttarakhand.  *(Translated to French)*
+Key centers of this school included Basohli, Guler, Kangra, Chamba, and Mandi.  *(Translated to French)*
+2.Influences: *(Translated to French)*
+The Pahari school drew inspiration from Mughal painting, but it developed its own distinct *(Translated to French)*
+character. *(Translated to French)*
+It was heavily patronized by Rajput rulers, which influenced its themes and styles.  *(Translated to French)*
+3.Key Characteristics: *(Translated to French)*
+Pahari paintings are known for their delicate lines, vibrant colors, and lyrical depictions.  *(Translated to French)*
+Themes often revolved around Hindu mythology, particularly the love stories of Radha and *(Translated to French)*
+Krishna, as well as scenes from epics like the Ramayana and Mahabharata.  *(Translated to French)*
+4.Each region developed its own unique style, with notable variations: *(Translated to French)*
+Basohli: Characterized by bold colors and dramatic compositions.  *(Translated to French)*
+Kangra: Known for its refined lines, soft colors, and romantic themes.  *(Translated to French)*
+5.Legacy: *(Translated to French)*
+The Pahari School of Art is considered a significant contribution to Indian miniature *(Translated to French)*
+painting.  *(Translated to French)*
+Its influence can still be seen in contemporary Indian art. *(Translated to French)*
+
+[Page 18] In essence, the Pahari School of Art represents a beautiful and significant chapter in the history *(Translated to French)*
+of Indian painting, marked by its lyrical beauty and diverse regional styles. *(Translated to French)*
+
+[Page 19] 14 *(Translated to French)*
+
+[Page 19] MUGHAL SCHOOL OF ART *(Translated to French)*
+
+[Page 19] The Mughal School of Art, a distinctive style of South Asian painting, flourished during the *(Translated to French)*
+Mughal Empire from the 16th to 19th centuries. *(Translated to French)*
+Here's a concise overview:[6] *(Translated to French)*
+
+[Page 19] 1.Origins and Development: *(Translated to French)*
+It originated from a fusion of Persian miniature painting, brought by Humayun, and *(Translated to French)*
+indigenous Indian artistic traditions. *(Translated to French)*
+Under Akbar's patronage, the school reached its peak, with workshops (karkhanas) *(Translated to French)*
+employing numerous artists. *(Translated to French)*
+Subsequent emperors, like Jahangir and Shah Jahan, continued to support and influence its *(Translated to French)*
+development. *(Translated to French)*
+2.Key Characteristics: *(Translated to French)*
+Mughal paintings are known for their meticulous detail, naturalistic depictions, and vibrant *(Translated to French)*
+colors.  *(Translated to French)*
+They often featured court scenes, portraits, historical events, and illustrations of *(Translated to French)*
+manuscripts.  *(Translated to French)*
+Emphasis was placed on realism, with detailed portrayals of flora, fauna, and human *(Translated to French)*
+figures.  *(Translated to French)*
+The use of perspective and shading, influenced by European art, became increasingly *(Translated to French)*
+prevalent.  *(Translated to French)*
+3.Influences: *(Translated to French)*
+Persian miniature painting provided the foundation, while Indian artistic traditions *(Translated to French)*
+contributed to the unique style.  *(Translated to French)*
+European art, introduced through trade and diplomatic relations, also had an impact.  *(Translated to French)*
+4.Decline: *(Translated to French)*
+With the decline of the Mughal Empire, the school gradually lost its patronage and *(Translated to French)*
+influence.  *(Translated to French)*
+However, its legacy continued to influence later Indian art forms.  *(Translated to French)*
+5.Significance: *(Translated to French)*
+The Mughal school of art is a significant contribution to the world of art. It provides *(Translated to French)*
+valuable insight into the cultural, social, and political life of the Mughal era. *(Translated to French)*
+
+[Page 19] In summary, the Mughal School of Art represents a rich and influential artistic tradition that *(Translated to French)*
+blended Persian and Indian styles, leaving a lasting legacy on Indian art. *(Translated to French)*
+
+[Page 20] 15 *(Translated to French)*
+
+[Page 20] DECCAN SCHOOL OF ART *(Translated to French)*
+
+[Page 20] The Deccan School of Art refers to a distinct style of miniature painting that developed in the *(Translated to French)*
+Deccan Sultanates of South India between the 16th and 19th centuries. Here's a brief overview. *(Translated to French)*
+Here's a concise overview:[6] *(Translated to French)*
+
+[Page 20] 1.Historical Context: *(Translated to French)*
+Following the decline of the Bahmani Sultanate, several independent sultanates emerged in *(Translated to French)*
+the Deccan region, including Bijapur, Golconda, and Ahmednagar.  *(Translated to French)*
+These sultanates became important centers of art and culture, fostering the development of *(Translated to French)*
+a unique painting style.  *(Translated to French)*
+2.Key Characteristics: *(Translated to French)*
+Deccan paintings are known for their rich and vibrant colors, often using gold and other *(Translated to French)*
+precious pigments.  *(Translated to French)*
+They exhibit a blend of Persian, Indian, and even European influences, resulting in a *(Translated to French)*
+distinctive style.  *(Translated to French)*
+Themes often include portraits, musical gatherings, court scenes, and depictions of nature.  *(Translated to French)*
+A characteristic feature is the use of a rich and dark color palette, and a sense of opulence. *(Translated to French)*
+The female figures are often depicted with large eyes, and elaborate jewellery. *(Translated to French)*
+3.Regional Variations: *(Translated to French)*
+Each sultanate developed its own unique style, with variations in color, composition, and *(Translated to French)*
+subject matter.  *(Translated to French)*
+Bijapur paintings are known for their lyrical and romantic themes. *(Translated to French)*
+Golconda paintings often feature elaborate court scenes and portraits.  *(Translated to French)*
+Ahmednagar paintings show a more primitive and vibrant style.  *(Translated to French)*
+4.Influences: *(Translated to French)*
+Persian miniature painting played a significant role in the development of the Deccan style. *(Translated to French)*
+Indigenous Indian traditions and, later, European influences also contributed to its unique *(Translated to French)*
+character.  *(Translated to French)*
+5.Significance: *(Translated to French)*
+The Deccan School of Art is a significant contribution to Indian miniature painting, *(Translated to French)*
+showcasing a unique blend of artistic influences.  *(Translated to French)*
+It provides valuable insights into the cultural and artistic life of the Deccan Sultanates. *(Translated to French)*
+
+[Page 20] In short, the Deccan School of Art is a fascinating and important chapter in Indian art history, *(Translated to French)*
+marked by its vibrant colors, diverse influences, and unique regional variations. *(Translated to French)*
+
+[Page 21] 16 *(Translated to French)*
+
+[Page 21] BENGAL SCHOOL OF ART *(Translated to French)*
+
+[Page 21] The Bengal School of Art, also known as the Bengal Renaissance, was an influential art *(Translated to French)*
+movement that flourished in India during the British Raj in the early 20th century. Here’s a *(Translated to French)*
+brief overview  *(Translated to French)*
+[6] *(Translated to French)*
+
+[Page 21] 1.Historical Context: *(Translated to French)*
+It emerged as a reaction against the Western academic style of art being taught in Indian art *(Translated to French)*
+schools. *(Translated to French)*
+It sought to revive and promote indigenous Indian art traditions, particularly those of *(Translated to French)*
+ancient and medieval India. *(Translated to French)*
+It was closely associated with the Indian independence movement and the broader cultural *(Translated to French)*
+renaissance in Bengal. *(Translated to French)*
+2.Key Figures: *(Translated to French)*
+Abanindranath Tagore, a nephew of Rabindranath Tagore, is considered the principal *(Translated to French)*
+founder and leading figure of the Bengal School. *(Translated to French)*
+Other prominent artists included Nandalal Bose, Asit Kumar Haldar, and Kshitindranath *(Translated to French)*
+Majumdar. *(Translated to French)*
+3.Key Characteristics: *(Translated to French)*
+The Bengal School emphasized a return to Indian artistic traditions, particularly Mughal *(Translated to French)*
+miniatures, Rajput paintings, and Ajanta frescoes. *(Translated to French)*
+It favored a "swadeshi" (indigenous) style, rejecting the naturalism and realism of Western *(Translated to French)*
+art. *(Translated to French)*
+It promoted a more lyrical, decorative, and spiritual approach to art. *(Translated to French)*
+Wash painting technique, a type of watercolor, was a frequently used medium. *(Translated to French)*
+Themes often revolved around Indian mythology, historical narratives, and rural life. *(Translated to French)*
+4.Influence and Legacy: *(Translated to French)*
+The Bengal School played a crucial role in the revival of Indian art and the development of *(Translated to French)*
+a modern Indian artistic identity. *(Translated to French)*
+It had a significant impact on subsequent generations of Indian artists, even though later *(Translated to French)*
+artist moved away from the schools more sentemental and less varied styles. *(Translated to French)*
+It helped to foster a sense of national pride and cultural self-awareness during the Indian *(Translated to French)*
+independence movement. *(Translated to French)*
+
+[Page 21] In essence, the Bengal School of Art was a pivotal movement that aimed to reclaim India's *(Translated to French)*
+artistic heritage and establish a distinctively Indian modern art. *(Translated to French)*
+
+[Page 22] STATUES *(Translated to French)*
+
+[Page 22] Indian statues, spanning millennia, are a profound art form. *(Translated to French)*
+ They embody spiritual and *(Translated to French)*
+cultural narratives, from intricate temple sculptures to iconic bronze figures. *(Translated to French)*
+ Diverse materials *(Translated to French)*
+like stone, bronze, and wood capture deities, historical figures, and abstract forms, showcasing *(Translated to French)*
+exceptional craftsmanship and symbolic depth. Sculptures are the artistic expressions which *(Translated to French)*
+reflect cultural traits. Indian subcontinent has a rich tradition of sculptural art. The sculptural *(Translated to French)*
+remains in various forms which bear testimony to the masterly skills of craftsmen have survived *(Translated to French)*
+through the ages. This section deals with sculptural traditions in the subcontinent with focus on *(Translated to French)*
+this form of art in early India.  Early texts call images - pratima, sandrshi, prakriti or bimba, *(Translated to French)*
+which later came to denote arca, or religious objects of worship, the term comes only later. *(Translated to French)*
+
+[Page 22] [10] *(Translated to French)*
+
+[Page 22] [11] *(Translated to French)*
+
+[Page 22] Creation of images comes into prominence only with the popularization of bhakti as a religious *(Translated to French)*
+doctrine amongst all sects, be it Buddhism, Jainism, Shivaism or Vishnuism. The personal bond *(Translated to French)*
+between the devotee and the ishtadevata through the offering of obeisance, puja and archana *(Translated to French)*
+required a direct and identifiable object of worship. The third stream that inspired early *(Translated to French)*
+sculptures were the word images of deities found in Vedic hymns that were translated into *(Translated to French)*
+sculptures of various sectarian gods. [12][13][14][15][16] *(Translated to French)*
+
+[Page 22] 17 *(Translated to French)*
+
+[Page 22] Shilpasatric Normative Tradition[12][13][14][15][16] *(Translated to French)*
+
+[Page 22] Like the many shastric texts, the Shilpashastras lay down the exact prescriptions as well as *(Translated to French)*
+rituals, for the creation of sculptures and buildings. These regulations range from the “state of *(Translated to French)*
+being” of the sculptor to the selection of stone or other media, the preparation of the surface to *(Translated to French)*
+the technique of sculpting and characteristics of the icon itself. The texts also give exact *(Translated to French)*
+measurements and proportions of each image, which is known as iconometry which along with *(Translated to French)*
+iconography lays downs rules for making an icon. *(Translated to French)*
+The Pratimalakshna of Naganjit was one such text that had a lasting impact on later treatises *(Translated to French)*
+such as the Brihatsmahita of Varahmira and of Utpala. Other texts like the *(Translated to French)*
+Vishvakarmavatarashastra, the Aprajitaprichha, the Samgrnaustradhara of King Bhoja, *(Translated to French)*
+Abhilashitarthacintamani of king Somesvaradeva of the Chalukayas, Manasara, Manasollasa, *(Translated to French)*
+Mayamata and Shilparatna of Shrikumara are some of the specialized texts that fall under the *(Translated to French)*
+category of the Shilpashastras. These were largely written between the sixth to the thirteenth *(Translated to French)*
+centuries.  *(Translated to French)*
+The information contained within these is largely taken from religious texts such as the *(Translated to French)*
+Samhitas, Agamas and Tantras along with Puranas such as Agni Purana and Vayu Purana. The *(Translated to French)*
+most important texts on iconography is an upapurana called the Vishnudharmottarapurana *(Translated to French)*
+that was composed in Kashmir somewhere during the late seventh century. This text gives *(Translated to French)*
+detailed descriptions of the form, attributes, colour of most of the significant deities of north *(Translated to French)*
+India. Similar texts belonging to both north and south India continued to be composed during *(Translated to French)*
+the medieval period and have made an enormous contribution to our study and understanding *(Translated to French)*
+of traditional Indian art and architecture. However, this is not to suggest that Indian artists *(Translated to French)*
+were bound only by the formal prescription given in the texts and could not innovate or adapt *(Translated to French)*
+these to their individual genius or regional practices of which we have countless examples. *(Translated to French)*
+
+[Page 23] 18 *(Translated to French)*
+
+[Page 23] Classicism –Narrative and Sculptural [12][13][14][15][16] *(Translated to French)*
+
+[Page 23] Free standing sculptures of local deities such as the Manibhadra Yaksha were commissioned by *(Translated to French)*
+individual merchants such as Kunika from the third century onwards. These local spirits, called *(Translated to French)*
+yakshas and yakshis in inscriptions as well as texts, were guardian deities of cities, city gates, *(Translated to French)*
+orchards, trees and waters. They were associated with fertility and prosperity and the ability to *(Translated to French)*
+fulfill the earthly aspirations of the devotee. Some of the earliest examples are the Didarganj *(Translated to French)*
+Yakshi and the Parkham Yaksha though of course other such larger-than-life size figures are *(Translated to French)*
+found all over north India during this period. In terms of art, there is a remarkable uniformity *(Translated to French)*
+of idiom and style in the conception and execution of these huge sculptures from all over India, *(Translated to French)*
+indicating a kind of pan Indian religious belief system as well as mobility of ideas and of lay *(Translated to French)*
+people. *(Translated to French)*
+Contemporary to the production of these images, the imperial art of the Mauryas also *(Translated to French)*
+flourished that centered on the production of polished columns and animal capitals. However *(Translated to French)*
+this was a short lived experiment because post Mauryan art that followed the Mauryan *(Translated to French)*
+experiment was largely corporate and narrative in character. The period between 2nd centrury *(Translated to French)*
+B.C and 3rd century A.D. is marked by the construction of structural stupas at Bharhut, *(Translated to French)*
+Bodhgaya, Kausambi and Sanchi, alongwith rock cut chaityas and bodhi grihas and viharas at *(Translated to French)*
+Karle, Kanheri, Bhaja, Bhedsa, Pitalkhora and Ghatokachha caves. *(Translated to French)*
+The earliest surviving example of narrative art comes from Bharhut, near Satna in Madhya *(Translated to French)*
+Pradesh. Only the great railing or the vedika running around the stupa and the gateways or *(Translated to French)*
+toranas constructed on all four cardinal points survive from this site now. Sanchi is a better *(Translated to French)*
+preserved monument that showcases early narrative Buddhist art. Built over many centuries, the *(Translated to French)*
+main structure of the stupa, the vedika and torana may be dated between 50 B.C. to A.D.150. *(Translated to French)*
+The early stupas are first examples of sculpture in hard stone while the earlier tradition was to *(Translated to French)*
+carve in softer surface of wood and ivory and this was the prototype for stone carving, thus the *(Translated to French)*
+relief is shallow and rather flat with little three dimensionality. In the narratives the main *(Translated to French)*
+character of the story is generally placed in the centre of the panel with subsidiary figures on *(Translated to French)*
+either side. The human figures are placed in a frontal pose, and profile is very rare.  *(Translated to French)*
+At Sanchi nature has been depicted not in a truly realistic manner but to suggest its recognizable *(Translated to French)*
+aspects. Thus water, especially the river, is depicted through horizontal waves, with aquatic *(Translated to French)*
+animals emphasizing the water environment. Trees are shown with large leaves and fruit and *(Translated to French)*
+with short trunks, generally surrounding by a platform.  *(Translated to French)*
+The developments at Sanchi and elsewhere gave rise to three important schools of art in India *(Translated to French)*
+that flourished in north and the Deccan from the beginning of the Christian era to the fourth *(Translated to French)*
+century A.D.: in and around Mathura, north-western region of Gandhara and near the Krishna *(Translated to French)*
+river at Amaravati. The developments in sculpture in these regions laid the foundation of *(Translated to French)*
+classicism and iconographic canons in the India. *(Translated to French)*
+
+[Page 24] 19 *(Translated to French)*
+
+[Page 24] Schools of Art in Ancient India - Mathura School of Art [12][13][14][15][16] *(Translated to French)*
+
+[Page 24] Mathura art reflects the urban and sophisticated tastes of the inhabitants, patrons and sculptors *(Translated to French)*
+of the region who adapted the older forms of Bharhut-Sanchi and foreign artistic influences of *(Translated to French)*
+Bactro-Gandharan art to create a widely spread and influential art style.  *(Translated to French)*
+Mathura and the surrounding region have a long history though continuous political history *(Translated to French)*
+can be traced from the 6th century B.C. onwards when this became the capital of the Surasena *(Translated to French)*
+janapada. Later, it came under the control of the Magadhan kingdom under the Nandas and *(Translated to French)*
+Mauryas from whom it passed on to the Sungas under whom it was a prosperous city as *(Translated to French)*
+recorded by Patanjali in the 2nd century B.C. It continued to be under the suzerainty of local *(Translated to French)*
+chiefdoms such as the Mitras and Dattas whose coins have been discovered form the region. It *(Translated to French)*
+is in the middle of the 1st century B.C. that Mathura came under the rule of Saka-Kshaptrapas *(Translated to French)*
+whose rulers such as Rajula and his son Sodasha issued the inscriptions of importance. It is *(Translated to French)*
+under the Kushanas, especially under Kanishka that Mathura became the eastern capital and *(Translated to French)*
+emerged as a major centre of art activity. The Kushanas ruled this region till about A.D. 250 *(Translated to French)*
+after which there is a hiatus or gap here till the rise of the Gupta in the 4th century B.C. though *(Translated to French)*
+art activity continued in the transitional period. This period saw an expanding urbanization and *(Translated to French)*
+the rise of long- distance trade. This led to an increased contact within larger areas of the *(Translated to French)*
+Kushana Empire. The art of this period also has a pronounced urbanized sensibility as the *(Translated to French)*
+tastes and desires of the lay city dwellers transform.  *(Translated to French)*
+By 2nd Century B.C. Mathura was both an important urban center as well a as a center for *(Translated to French)*
+various faiths such as Buddhism, Jainism, Shivaism, Vishnuism and Naga Cults. The Bhagvata *(Translated to French)*
+cult of Vishnu spread here in 1st-2nd century A.D. (Kushana Period). In the early period large *(Translated to French)*
+Yaksha and Yakshi images were carved.   *(Translated to French)*
+The art of Mathura is characterized by the use of mottled red Sikri sandstone that is found in *(Translated to French)*
+the area around it. Majority of sculptures have been recovered from sites in and around the city *(Translated to French)*
+from various Buddhist, Jaina and other sectarian building. The important Buddhist sites include *(Translated to French)*
+Katra Keshavadeva, Jamalpur, Chaubara, Bhutesvara, Palikhera, Maholi and Govindgarh, *(Translated to French)*
+while the most famous Jaina site is at Kanakali Tila. *(Translated to French)*
+The sculptures from the Mathura School have remarkable stylistic unity. The figures have oval *(Translated to French)*
+or round-ish faces with open eyes, thick lips and sharp nose with a fleshy full-bodied figure are *(Translated to French)*
+shown in several postures. Most of the female figures are delineated in a voluptuous manner *(Translated to French)*
+with heavy round breasts, narrow waist and broad hips. The male figures are shown with slight *(Translated to French)*
+V-shaped torsos. The figures are generally shown wearing a diaphanous (almost transparent), *(Translated to French)*
+clinging dhoti, while a scarf like uttariya emerges from behind one shoulder over one forearm. *(Translated to French)*
+The divine figures are shown with one hand upraised in abhaya mudra and the other is placed *(Translated to French)*
+on the waist near the knot of waist band, with a canopy like halo atop and behind the head. *(Translated to French)*
+Plants, leaves, birds and animals were rendered in a realistic manner. *(Translated to French)*
+
+[Page 25] 20 *(Translated to French)*
+
+[Page 25] Gandhara School of Art [12][13][14][15][16] *(Translated to French)*
+
+[Page 25] Gandhara art represents the art that developed and spread in the northwestern part of India *(Translated to French)*
+from the 1st Century B.C. to the 4th Century A.D. The major centers of art activity of this *(Translated to French)*
+school were in the kingdoms in this region such as Bactria, Kapisha, Swat and Gandhara. The *(Translated to French)*
+main material used in the Gandhara School is metal such as the gold used in the Kanishka *(Translated to French)*
+reliquary from Shah ji ki Dheri. Stone wherever used is usually blue or grey schist and slate. *(Translated to French)*
+Style has naturalism in body form, drapery, and pictorial scale. The bodies are made in the *(Translated to French)*
+classical tradition with its emphasis on perfection of the human form. Therefore, they are *(Translated to French)*
+usually shown as youthful and strong. The male figures are shown with musculature and with a *(Translated to French)*
+squarish torso. The rendering of drapery with sharp flowing folds is like those seen on a Roman *(Translated to French)*
+toga and is a distinctive feature of Gandharan art as are wavy curled hair and sharp features. *(Translated to French)*
+Gandharan style was an amalgam of Hellenistic- Roman, Iranian and indigenous art. Several *(Translated to French)*
+compositional traits were adapted from Roman mortuary art, while the divine attributes and *(Translated to French)*
+decorative elements were taken from Hellenistic (Greek) and Iranian roots. *(Translated to French)*
+Attendant deities other than Buddha and Boddhisattva were also created, such as Kubera - *(Translated to French)*
+Panchika and Hariti. The former is shown as a slightly corpulent royal personage while the *(Translated to French)*
+latter is shown with children all around her. Bacchanalian scenes showing grape vine and wine *(Translated to French)*
+drinking individuals are distinctly classical in their rendering.  *(Translated to French)*
+Most of the sculptures from this period are Buddhist, though some Hellenistic sculptures also *(Translated to French)*
+survive. Standing Buddha images are most characteristic feature of the style. These figures have *(Translated to French)*
+a uniformity of pose, costume, lakshana and other characteristics. The Buddha is usually *(Translated to French)*
+depicted standing frontally with one leg bent. *(Translated to French)*
+Bodhisattva icons are another important category of sculpture found from Gandhara region. *(Translated to French)*
+These represent mahasattva bodhisattvas who embody the fulfillment of bodhisattva hood that *(Translated to French)*
+is that future Buddha hood and form one of the most important elements of Mahayana *(Translated to French)*
+Buddhism prevalent in this area. *(Translated to French)*
+Narrative panels relating to Jataka and Tushita phases of Shakyamuni’s life are also found in *(Translated to French)*
+Gandhara art. some sculptures in stucco, especially busts of Greek and Roman deities and *(Translated to French)*
+princes, are an essential part of Gandharan art. Interestingly these were painted, with red color *(Translated to French)*
+being used for the lips and black for the eyes and hair. Ivory is another medium used to carve *(Translated to French)*
+figures as is attested by large assemblage was found from Begram in Kapisa region.  *(Translated to French)*
+A few furniture pieces found in a secular palace complex demonstrate that style was not limited *(Translated to French)*
+to production of religious imagery but permeated the cultural matrix of the area. Begram ivories *(Translated to French)*
+are also interesting for the amalgamation of classical and indigenous style. The preponderance *(Translated to French)*
+of female figures in all kinds of voluptuous poses is very reminiscent of the yakshi - *(Translated to French)*
+shalabanjikas found on railing pillars at Mathura.  *(Translated to French)*
+Gandhara style continued to influence Indian art upto the early medieval period as is seen in *(Translated to French)*
+Kashmir and parts of Himachal Pradesh. *(Translated to French)*
+
+[Page 26] MURALS *(Translated to French)*
+
+[Page 26] Mural painting is a decorative art on the walls of the building to convey messages to the society. *(Translated to French)*
+The word 'mural' derived from the Latin word 'Murus' coming from the wall. The purpose of *(Translated to French)*
+this study is to emphasize the sequence of mural paintings, particularly those related to elements *(Translated to French)*
+in the design and types of murals corresponding to previous ones, and to explore the *(Translated to French)*
+background of murals based on previous mural paintings, originating with prehistoric cave *(Translated to French)*
+paintings. Thus, understanding, recognizing and learning the context of past mural paintings *(Translated to French)*
+can be as valuable as the present-day society. Moreover, the previous mural painting may be a *(Translated to French)*
+perfect example and an inspiration for local artists to improve their ideas in terms of the style of *(Translated to French)*
+application of the elements and the concept of mural painting. Thus, these mural paintings can *(Translated to French)*
+be designed in a constructive manner and may provide both the artists and the universal society *(Translated to French)*
+a strong and inspiring aesthetic value. *(Translated to French)*
+
+[Page 26] 21 *(Translated to French)*
+
+[Page 26] History of Murals [17][18][19][20] *(Translated to French)*
+
+[Page 26] The presence of murals has been documented for thousands of years, proving the ways and *(Translated to French)*
+methods used to convey messages or stories of former lifestyles or habits. Until today, history *(Translated to French)*
+and their delivery means have been used by researchers for research purposes. The history of *(Translated to French)*
+mural paintings was first using hunted animals which were shown by drawing, carving and *(Translated to French)*
+shaping the surface of walls in the cave. In the early days, mural painters were mainly pre- *(Translated to French)*
+historic cavemen who painted caves with various cave paintings. *(Translated to French)*
+Murals are one of the most famous arts during the classical period which was also used by the *(Translated to French)*
+Egyptians for their tombs, Minos (castle), old Greek (temples, houses), Etruria (funeral arts) *(Translated to French)*
+and Old Roman (public institutions, houses). Nevertheless, the typical mural paintings found in *(Translated to French)*
+Pompei, the Romans' mural painters, were much more than the interior decorators. Murals *(Translated to French)*
+were also widely known art among Christians, particularly in the graveyards outside Rome. *(Translated to French)*
+Due to the fall of Rome in the fifth century, the art of murals was also faded in Europe for *(Translated to French)*
+several decades, keeping the only Constantinople in the capital of the Eastern Roman Empire. *(Translated to French)*
+In the 11th and 12th centuries, Western Europe witnessed the re-emergence of murals through *(Translated to French)*
+Romanesque paintings in France, which possessed a national style based on the Islamic ideas of *(Translated to French)*
+Spain. *(Translated to French)*
+
+[Page 26] In the East, India was a nation that is rich with the traditions of mural paintings in the 1150 *(Translated to French)*
+century such as the Classical Indian and Post-Classical Indian paintings in the 14 century.  *(Translated to French)*
+th *(Translated to French)*
+
+[Page 26] The history of this mural painting can continue to thrive with quality when the concepts and *(Translated to French)*
+ideas applied are comparable to the thoughts of universal society in the current era of *(Translated to French)*
+circulation. Thus, the outcome of ancient mural paintings has shown their logical proofs and *(Translated to French)*
+ideas that any events that happen is a testament to the future generations. *(Translated to French)*
+
+[Page 27] Indian Murals [21][22][23] *(Translated to French)*
+
+[Page 27] Indian murals, an ancient and enduring art form, serve as vibrant narratives etched onto the *(Translated to French)*
+very fabric of the nation's architectural heritage. Far from being mere decorations, these wall *(Translated to French)*
+paintings are powerful storytellers, offering profound insights into the religious beliefs, social *(Translated to French)*
+customs, and artistic sensibilities of different eras. Spanning centuries and diverse regions, *(Translated to French)*
+Indian murals stand as a testament to the country's rich cultural tapestry and the enduring *(Translated to French)*
+human desire to communicate and commemorate through art. *(Translated to French)*
+The earliest evidence of mural painting in India can be traced back to prehistoric times, with *(Translated to French)*
+rock shelters adorned with rudimentary depictions of human figures and animals. However, the *(Translated to French)*
+golden age of Indian murals flourished during the classical period, exemplified by the *(Translated to French)*
+breathtaking frescoes of the Ajanta and Ellora caves in Maharashtra. Executed primarily in the *(Translated to French)*
+tempera technique, where pigments are mixed with a binding medium and applied to wet *(Translated to French)*
+plaster, these murals showcase an extraordinary mastery of line, form, and color. The Ajanta *(Translated to French)*
+caves, predominantly Buddhist in theme, narrate the Jataka tales – stories of the Buddha's *(Translated to French)*
+previous lives – with remarkable dynamism and emotional depth. Figures flow across the walls, *(Translated to French)*
+engaged in scenes of courtly life, processions, and mythical events, offering a vivid glimpse into *(Translated to French)*
+the socio-religious landscape of ancient India. Similarly, the murals at Ellora, encompassing *(Translated to French)*
+Buddhist, Hindu, and Jain themes, demonstrate the syncretic artistic spirit of the time.  *(Translated to French)*
+As art evolved, so did the styles and themes of Indian murals. The medieval period witnessed *(Translated to French)*
+the emergence of distinct regional styles, each reflecting local traditions and patronage. The *(Translated to French)*
+Chola dynasty in South India left behind exquisite murals in the Brihadeeswarar Temple at *(Translated to French)*
+Thanjavur, depicting Shaivite narratives with a characteristic elegance and elongated figures. In *(Translated to French)*
+Rajasthan, the Rajput courts fostered a vibrant tradition of mural painting, adorning palaces *(Translated to French)*
+and havelis with scenes of royal processions, hunting expeditions, and religious epics, often *(Translated to French)*
+characterized by bold colors and intricate detailing. The Shekhawati region of Rajasthan, in *(Translated to French)*
+particular, is renowned for its painted havelis, where entire facades are covered in colorful *(Translated to French)*
+murals depicting everything from mythological tales to contemporary life, offering a unique *(Translated to French)*
+visual record of social change. *(Translated to French)*
+The techniques employed in Indian mural painting are as diverse as their styles. While tempera *(Translated to French)*
+remained a dominant method, fresco-secco, where pigments are applied to dry plaster, also *(Translated to French)*
+gained popularity. Natural pigments derived from minerals, plants, and even soot were *(Translated to French)*
+meticulously prepared and mixed with binding agents like gum, glue, or lime water, ensuring the *(Translated to French)*
+longevity and vibrancy of the colors. The process was often laborious, requiring skilled artisans *(Translated to French)*
+who worked collaboratively to bring these grand narratives to life.  *(Translated to French)*
+Beyond their aesthetic appeal, Indian murals hold immense historical and anthropological *(Translated to French)*
+significance. They serve as invaluable visual documents, providing insights into the clothing, *(Translated to French)*
+jewelry, customs, and architectural styles of different periods. Religious murals offer a window *(Translated to French)*
+into the prevailing spiritual beliefs and practices, while secular murals shed light on the social *(Translated to French)*
+hierarchies, entertainment, and daily life of the people. They are not merely static images but *(Translated to French)*
+dynamic narratives that connect us to the past, allowing us to understand the values and *(Translated to French)*
+aspirations of those who came before us.  *(Translated to French)*
+In contemporary India, there is a renewed appreciation for this ancient art form. Efforts are *(Translated to French)*
+being made to conserve and restore existing murals, recognizing their irreplaceable cultural *(Translated to French)*
+value. *(Translated to French)*
+
+[Page 27] 22 *(Translated to French)*
+
+[Page 28] Furthermore, contemporary artists are drawing inspiration from traditional mural techniques *(Translated to French)*
+and styles, reinterpreting them in modern contexts and ensuring the continuity of this vibrant *(Translated to French)*
+artistic heritage.  *(Translated to French)*
+In conclusion, Indian murals are far more than just paintings on walls. They are living *(Translated to French)*
+chronicles, vibrant expressions of faith, culture, and history. From the serene narratives of *(Translated to French)*
+Ajanta to the colorful depictions of Rajput courts and the social commentaries on Shekhawati *(Translated to French)*
+havelis, these murals offer a captivating journey through India's rich and diverse past. Their *(Translated to French)*
+enduring presence on the architectural landscape serves as a constant reminder of the artistic *(Translated to French)*
+brilliance and storytelling traditions that have shaped the Indian identity. *(Translated to French)*
+
+[Page 28] 23 *(Translated to French)*
+
+[Page 28] Ellora & Ajanta Caves [23][24] *(Translated to French)*
+
+[Page 28] The rock-cut caves of Ellora and Ajanta in Maharashtra stand as monumental testaments to *(Translated to French)*
+India's artistic and religious fervor during the classical period. Carved meticulously out of basalt *(Translated to French)*
+cliffs, these UNESCO World Heritage sites house not only impressive sculptures but also *(Translated to French)*
+breathtaking murals that offer an unparalleled glimpse into the socio-religious landscape of *(Translated to French)*
+ancient India. While both sites showcase exceptional artistic skill, their distinct religious *(Translated to French)*
+affiliations – Ajanta primarily Buddhist and Ellora a confluence of Buddhism, Hinduism, and *(Translated to French)*
+Jainism – result in mural traditions that, while sharing technical similarities, narrate diverse *(Translated to French)*
+spiritual and secular stories with unique stylistic nuances.  *(Translated to French)*
+The murals of Ajanta, predominantly dating from the 2nd century BCE to about 480 CE, are *(Translated to French)*
+renowned for their vibrant storytelling and intricate detail. Executed primarily in the tempera *(Translated to French)*
+technique on a prepared layer of clay and lime plaster, these paintings adorn the walls and *(Translated to French)*
+ceilings of the viharas (monasteries) and chaityas (prayer halls). The central theme revolves *(Translated to French)*
+around the Jataka tales, which recount the previous lives of the Buddha, illustrating the *(Translated to French)*
+principles of karma, compassion, and the path to enlightenment. These narratives unfold across *(Translated to French)*
+the cave walls with remarkable dynamism. Figures, both divine and human, are depicted with *(Translated to French)*
+fluid lines, expressive gestures, and a sophisticated understanding of perspective and *(Translated to French)*
+foreshortening. Scenes of courtly life, bustling marketplaces, serene forests, and mythical *(Translated to French)*
+creatures intermingle seamlessly, offering a rich tapestry of ancient Indian society. The artists' *(Translated to French)*
+mastery of color is evident in the use of natural pigments to create a palette that is both vibrant *(Translated to French)*
+and harmonious, enhancing the emotional impact of the narratives. The Padmapani *(Translated to French)*
+Bodhisattva and Vajrapani Bodhisattva murals in Cave 1, with their serene expressions and *(Translated to French)*
+graceful postures, are iconic examples of Ajanta's artistic excellence, embodying compassion *(Translated to French)*
+and power respectively. *(Translated to French)*
+In contrast, the murals of Ellora, created over a longer period from the 6th to the 10th centuries *(Translated to French)*
+CE, reflect the religious syncretism that characterized the site. While some caves feature *(Translated to French)*
+Buddhist murals that share stylistic similarities with Ajanta, particularly in their use of line and *(Translated to French)*
+figural representation, the Hindu and Jain caves present distinct iconographic and narrative *(Translated to French)*
+themes. The Buddhist murals at Ellora, such as those in Caves 11 and 12, often depict Buddhas, *(Translated to French)*
+Bodhisattvas, and scenes from Buddhist mythology, albeit with a gradual stylistic evolution *(Translated to French)*
+compared to Ajanta.  *(Translated to French)*
+The Hindu murals at Ellora, notably in the Kailasa Temple (Cave 16), focus on epic narratives *(Translated to French)*
+from the Ramayana and Mahabharata, as well as depictions of various deities like Shiva, *(Translated to French)*
+Vishnu, and Durga. These murals often exhibit a more dynamic and powerful style, reflecting *(Translated to French)*
+the energetic nature of the Hindu pantheon. The depiction of Ravana shaking Mount Kailasa is *(Translated to French)*
+a prime example of the dramatic intensity found in Ellora's Hindu murals. Similarly, the Jain *(Translated to French)*
+
+[Page 29] caves feature murals that illustrate the lives of the Tirthankaras and Jain philosophical *(Translated to French)*
+concepts, often characterized by intricate detailing and a focus on spiritual austerity. The Indra *(Translated to French)*
+Sabha (Cave 32) contains notable Jain murals.  *(Translated to French)*
+Despite their differing religious focus, the murals of Ajanta and Ellora share certain technical *(Translated to French)*
+and artistic conventions. Both sites demonstrate a sophisticated understanding of preparing the *(Translated to French)*
+wall surface, applying pigments, and creating a visual narrative that integrates seamlessly with *(Translated to French)*
+the architectural space. The artists at both sites were masters of depicting the human form in *(Translated to French)*
+various poses and emotions, conveying complex narratives through gesture and expression. The *(Translated to French)*
+use of shading and highlighting, though subtle, adds depth and volume to the figures.  *(Translated to French)*
+However, distinct stylistic differences also emerge. Ajanta's murals are often characterized by a *(Translated to French)*
+lyrical flow and a focus on narrative continuity, guiding the viewer's eye through intricate *(Translated to French)*
+storylines. The figures tend to be more elongated and graceful. Ellora's murals, particularly in *(Translated to French)*
+the Hindu caves, often exhibit a more robust and dynamic style, with a greater emphasis on the *(Translated to French)*
+power and grandeur of the deities and epic events. The Jain murals at Ellora often feature a *(Translated to French)*
+more linear and detailed approach, reflecting the emphasis on precision in Jain iconography.  *(Translated to French)*
+In conclusion, the murals of Ajanta and Ellora are invaluable artistic treasures that offer *(Translated to French)*
+profound insights into the religious, social, and artistic landscape of ancient India. Ajanta's *(Translated to French)*
+Buddhist murals mesmerize with their eloquent storytelling and graceful forms, illuminating the *(Translated to French)*
+Jataka tales and the ideals of Buddhist philosophy. Ellora's diverse murals, encompassing *(Translated to French)*
+Buddhism, Hinduism, and Jainism, showcase a fascinating confluence of religious beliefs and *(Translated to French)*
+artistic expressions, with each tradition contributing its unique stylistic and narrative elements. *(Translated to French)*
+Together, these rock-cut sites and their enduring murals stand as a powerful testament to the *(Translated to French)*
+artistic genius and spiritual depth of India's past, continuing to inspire and captivate viewers *(Translated to French)*
+centuries later, whispering stories from the very heart of the rock. [23][24] *(Translated to French)*
+
+[Page 29] 24 *(Translated to French)*
+
+[Page 30] INDIAN BUILDING & MONUMENTS *(Translated to French)*
+
+[Page 30] India’s rich and diverse cultural heritage has a huge corpus of built heritage including ancient *(Translated to French)*
+and historical monuments and archaeological sites and remains. These monuments, sites and *(Translated to French)*
+remains should be preserved and valued as they represent our unique culture and history. *(Translated to French)*
+Article 49 of the Constitution enjoins the State to protect the historical and cultural heritage of *(Translated to French)*
+the country. It reads as follows:  *(Translated to French)*
+“It shall be the obligation of the State to protect every monument or place or object of artistic or *(Translated to French)*
+historic interests, declared by or under law made by Parliament to be of national importance, from *(Translated to French)*
+spoliation, disfigurement, destruction, removal, disposal or export, as the case may be.”  *(Translated to French)*
+Further, Article 51A of the Constitution stipulates that it shall be the duty of every citizen of *(Translated to French)*
+India “to value and preserve the rich heritage of our composite culture.” In accordance with *(Translated to French)*
+these constitutional provisions, the Ancient Monuments and Archaeological Sites and Remains *(Translated to French)*
+Act, 1958 (AMASR Act, 1958) was enacted to better preserve the historical and archaeological *(Translated to French)*
+wealth of the country. This Act provides for the preservation of ancient and historical *(Translated to French)*
+monuments and archaeological sites and remains which have been declared to be of ‘national *(Translated to French)*
+importance’ under the law. It has been amended once in 20102.  *(Translated to French)*
+As of August 2022, India had 3695 Monuments of National Importance3 (MNI) under the *(Translated to French)*
+AMASR Act, 19584. The list includes temples, churches, mosques, stupas, forts, caves, palaces, *(Translated to French)*
+colonial monuments/sites, water systems (tanks and baolis), pre-historic sites, archaeological *(Translated to French)*
+sites, archaeological remains among others.  *(Translated to French)*
+Prior to AMASR Act, 1958, the Ancient Monuments Preservation Act, 1904 provided for the *(Translated to French)*
+preservation of ancient monuments and of objects of archaeological, historical, or artistic *(Translated to French)*
+interest. The 1904 Act did not mention the term ‘national importance’. In 1951, the Ancient and *(Translated to French)*
+Historical Monuments and Archaeological Sites and Remains (Declaration of National *(Translated to French)*
+Importance) Act was enacted. It was in the 1951 Act that the term ‘national importance’ was *(Translated to French)*
+mentioned for the first time. However, neither the 1951 Act nor the 1958 Act defined the term *(Translated to French)*
+‘national importance’.  *(Translated to French)*
+Allocation of legislative responsibility for the protection of cultural heritage is spread across all *(Translated to French)*
+three lists of the seventh schedule of the Indian constitution. Entry No. 67 of the Union list *(Translated to French)*
+directs the Union Government to protect “Ancient and historical monuments and records, and *(Translated to French)*
+archaeological sites and remains, [declared by or under law made by Parliament] to be of *(Translated to French)*
+national importance”. Similarly, the responsibility for the protection of “ancient and historical *(Translated to French)*
+monuments and records other than those declared by or under law made by Parliament to be of *(Translated to French)*
+national importance” falls upon the state governments under Entry No. 12 of the State list. *(Translated to French)*
+Finally, “Archaeological sites and remains other than those declared by or under law made by *(Translated to French)*
+Parliament to be of national importance” is mentioned in Entry No. 40 of the Concurrent list. *(Translated to French)*
+
+[Page 30] 25 *(Translated to French)*
+
+[Page 31] At the Union level, the Ministry of Culture is responsible for the identification, preservation *(Translated to French)*
+and conservation of ancient and historical monuments and archaeological sites and remains of *(Translated to French)*
+national importance. Archaeological Survey of India (ASI), which comes under the Ministry of *(Translated to French)*
+Culture, is the nodal agency for archaeological research, excavation and maintenance of ancient *(Translated to French)*
+monuments and archaeological sites and remains of national importance. ASI implements and *(Translated to French)*
+regulates AMASR Act, 1958 and the Antiquities and Art Treasures Act, 1972. [25] *(Translated to French)*
+
+[Page 31] 26 *(Translated to French)*
+
+[Page 31] Table 1: State-wise numbers of monuments of national importance (as on August *(Translated to French)*
+2022) [26] *(Translated to French)*
+
+[Page 31] STATE/ UNION *(Translated to French)*
+TERRITORY *(Translated to French)*
+
+[Page 31] NO. OF *(Translated to French)*
+MONUMENTS *(Translated to French)*
+
+[Page 31] STATE/ UNION *(Translated to French)*
+TERRITORY *(Translated to French)*
+
+[Page 31] NO. OF *(Translated to French)*
+MONUMENTS *(Translated to French)*
+
+[Page 31] Andhra Pradesh *(Translated to French)*
+135 *(Translated to French)*
+Manipur *(Translated to French)*
+1 *(Translated to French)*
+
+[Page 31] Arunachal Pradesh *(Translated to French)*
+3 *(Translated to French)*
+Meghalaya *(Translated to French)*
+8 *(Translated to French)*
+
+[Page 31] Assam *(Translated to French)*
+55 *(Translated to French)*
+Mizoram *(Translated to French)*
+1 *(Translated to French)*
+
+[Page 31] Bihar *(Translated to French)*
+70 *(Translated to French)*
+Nagaland *(Translated to French)*
+4 *(Translated to French)*
+
+[Page 31] Chhattisgarh *(Translated to French)*
+46 *(Translated to French)*
+N.C.T. Delhi *(Translated to French)*
+173 *(Translated to French)*
+
+[Page 31] Daman & Diu (U.T) *(Translated to French)*
+11 *(Translated to French)*
+Odisha *(Translated to French)*
+80 *(Translated to French)*
+
+[Page 31] Goa *(Translated to French)*
+21 *(Translated to French)*
+Puducherry (U.T) *(Translated to French)*
+7 *(Translated to French)*
+
+[Page 31] Gujarat *(Translated to French)*
+205 *(Translated to French)*
+Punjab *(Translated to French)*
+33 *(Translated to French)*
+
+[Page 31] Haryana *(Translated to French)*
+91 *(Translated to French)*
+Rajasthan *(Translated to French)*
+163 *(Translated to French)*
+
+[Page 31] Himachal Pradesh *(Translated to French)*
+40 *(Translated to French)*
+Sikkim *(Translated to French)*
+3 *(Translated to French)*
+
+[Page 31] Jammu & Kashmir (U.T) *(Translated to French)*
+56 *(Translated to French)*
+Telangana *(Translated to French)*
+8 *(Translated to French)*
+
+[Page 32] 27 *(Translated to French)*
+
+[Page 32] Jharkhand *(Translated to French)*
+13 *(Translated to French)*
+Tamil Nadu *(Translated to French)*
+412 *(Translated to French)*
+
+[Page 32] Karnataka *(Translated to French)*
+506 *(Translated to French)*
+Tripura *(Translated to French)*
+8 *(Translated to French)*
+
+[Page 32] Kerala *(Translated to French)*
+29 *(Translated to French)*
+Uttar Pradesh *(Translated to French)*
+743 *(Translated to French)*
+
+[Page 32] Ladakh (U.T) *(Translated to French)*
+15 *(Translated to French)*
+Uttarakhand *(Translated to French)*
+43 *(Translated to French)*
+
+[Page 32] Madhya Pradesh *(Translated to French)*
+291 *(Translated to French)*
+West Bengal *(Translated to French)*
+135 *(Translated to French)*
+
+[Page 32] Maharashtra *(Translated to French)*
+286 *(Translated to French)*
+Total *(Translated to French)*
+3695 *(Translated to French)*
+
+[Page 32] Some Indian monuments are listed below: *(Translated to French)*
+
+[Page 32] Somnath Temple: *(Translated to French)*
+
+[Page 32] Somnath Temple is a Hindu temple, located in Prabhas Patan, Veraval in Gujarat, India. It is one *(Translated to French)*
+of the most sacred pilgrimage sites the Tirtha Kshetra for Hindus and is the first among the twelve *(Translated to French)*
+jyotirlinga shrines of Shiva. The temple was reconstructed several times in the past after repeated *(Translated to French)*
+destruction by multiple Muslim invaders and rulers, notably starting with an attack by Mahmud *(Translated to French)*
+Ghazni in January 1026. *(Translated to French)*
+The temple opened to the east. The stylobate of this destroyed temple had two parts: the 3 feet *(Translated to French)*
+high pitha-socle and the vedibandha-podium. The pitha had a tall bhitta, joined to the *(Translated to French)*
+jadyakumbha, ornamented with what Dhaky calls "crisp and charming foliage pattern". The *(Translated to French)*
+kumbha of the Vedibandha had a Surasenaka with a niche that contained the figure of Lakulisa – *(Translated to French)*
+this evidence affirms that the lost temple was a Shiva temple. *(Translated to French)*
+The excavations yielded pieces of one at the western end, which suggests that the kumbhas were *(Translated to French)*
+aligned to the entire wall. Above the kalaga moulding was an antarapatta, states Dhaky, but no *(Translated to French)*
+information is available to determine its design or ornamentation. The surviving fragment of the *(Translated to French)*
+kapotapali that was discovered suggests that at "intervals, it was decorated with contra-posed half *(Translated to French)*
+thakaras, with large, elegant, and carefully shaped gagarakas in suspension graced the lower edge *(Translated to French)*
+of the kapotapali", states Dhaky. The garbhagriha had a vedibandha, possibly with a two-layered *(Translated to French)*
+jangha with images on the main face showing the influence of the late Maha-Maru style. Another *(Translated to French)*
+fragment found had a "beautifully moulded rounded pillarette and a ribbed khuraccadya-awning *(Translated to French)*
+topped the khattaka". *(Translated to French)*
+The rebuilt temple as found in the ruined form in the 19th century and the current temple used *(Translated to French)*
+recovered parts of previous temple with significant artwork. An original Nataraja, albeit with *(Translated to French)*
+chopped arms and defaced, can be seen on the south side. A mutilated Nandi is to the right. To the *(Translated to French)*
+left of this are traces of Shiva-Parvati, with the goddess seated in his lap. Towards the north-east *(Translated to French)*
+corner, portions of Ramayana scenes in historic Hindu temples can be traced. Sections can be seen *(Translated to French)*
+with "beautiful vertical mouldings, on either side of the main front doorway", and this suggests *(Translated to French)*
+that the destroyed temple was "exceedingly richly carved". The temple likely had a galaxy of Vedic *(Translated to French)*
+
+[Page 33] 28 *(Translated to French)*
+
+[Page 33] and Puranic deities, as one of the partially surviving relief shows Surya's iconography – two lotuses *(Translated to French)*
+in his hand. *(Translated to French)*
+The older temple featured an open plan, with great windows that allow light into the mandapa and *(Translated to French)*
+circumambulation passage. The intricate and detailed artwork inside and on the pillars of *(Translated to French)*
+Somnath temple were quite similar to those found in the Luna Vasahi temple at Mount Abu.[27] *(Translated to French)*
+
+[Page 33] The ancient architects of Somnath Temple used a magnetic levitation system to create the levitating *(Translated to French)*
+Jyotirlinga. They used a large loadstone as the ceiling magnet, a smaller iron Jyotirlinga as the *(Translated to French)*
+lower magnet, and a layer of bismuth as the diamagnetic material between them. [28] *(Translated to French)*
+
+[Page 33] Dwarkadhish Temple & Dwarka Nagari: *(Translated to French)*
+
+[Page 33] The Dwarkadhish Temple, also known as Jagat Mandir, is a revered Hindu temple in Dwarka, *(Translated to French)*
+Gujarat, dedicated to Lord Krishna, and is one of the four sacred pilgrimage sites. The *(Translated to French)*
+Dwarkadhish Temple, is believed to have been established more than 2500 years ago by Lord *(Translated to French)*
+Krishna’s great grandson, Vajranabh. The ancient temple has been renovated several times, *(Translated to French)*
+especially leaving imprints of 16th and 19th centuries. The temple stands on a small hill accessed *(Translated to French)*
+by 50 plus steps, with heavily sculptured walls that cocoon the sanctum with the main Krishna *(Translated to French)*
+idol. Around the complex lie other smaller shrines. The walls have intricately carved mythical *(Translated to French)*
+characters and legends. The impressive 43 m high spire is topped with a flag made from 52 yards of *(Translated to French)*
+cloth that flutters in the soft breeze from the Arabian Sea behind the temple. There are two doors *(Translated to French)*
+(swarg and moksh) for the entry and exit of the temple. A bridge called Sudama Setu (7am–1pm, *(Translated to French)*
+4–7.30pm) at the base of the temple takes one across the Gomti creek towards the beach.[29] *(Translated to French)*
+
+[Page 33] Dwarka on the western tip of the Kathiawar Peninsula is clubbed with the holiest sites in India – *(Translated to French)*
+the Char Dhams that include Badrinath, Puri and Rameshwaram. It is believed that Lord Krishna *(Translated to French)*
+arrived here from Braj in Uttar Pradesh to build the city. The temple was established by his *(Translated to French)*
+grandson. It is at the cusp of the Gomti River and the Arabian Sea, providing a scenic backdrop to *(Translated to French)*
+the spiritual site. It is said that Dwarka was submerged under the sea six times and what we see *(Translated to French)*
+now is its seventh avatar. The temple itself has a fascinating legend. The original structure was *(Translated to French)*
+destroyed by Mahmud Begada in 1472, and subsequently rebuilt in the 15th-16th century. *(Translated to French)*
+Dwarka is part of the "Krishna pilgrimage circuit" which includes Vrindavan, Mathura, Barsana, *(Translated to French)*
+Gokul, Govardhan, Kurukshetra and Puri. *(Translated to French)*
+ Dwarka submerged in water, according to the *(Translated to French)*
+sacred scripture of Srimad Bhagavatam, Dwaraka was built in response to Jarasandha, the ruler of *(Translated to French)*
+Magadha, who was constantly attacking Mathura. To prevent further attacks on his clan, Lord *(Translated to French)*
+Krishna decided to establish a separate city on India’s western coast. The great architect *(Translated to French)*
+Vishwakarma gave this concept life. The submerged city of Dwarka was built by Krishna near a *(Translated to French)*
+place called Kushasthali, according to ancient texts. The city quickly rose to prominence and *(Translated to French)*
+became the unstoppable pivot of Lord Krishna’s mission. It housed thousands in approximately *(Translated to French)*
+900 palaces. The city was heavily fortified and could only be reached by ship. The Dwarka *(Translated to French)*
+underwater city quickly became a talking point around the world, inspiring awe and wonder. *(Translated to French)*
+
+[Page 33] [30] *(Translated to French)*
+
+[Page 33] The ocean’s deity reclaimed the land, sinking lost city Dwarka but sparing Lord Krishna’s palace. *(Translated to French)*
+It is also said that Dwarka underwater city was attacked by a flying machine. The description of *(Translated to French)*
+the fight piques the interest of ancient alien theories, as it appears to imply that it was fought with *(Translated to French)*
+sophisticated technology and powerful weapons, possibly even from orbit. The spacecraft *(Translated to French)*
+launched an attack on the city using energy weaponry, which resembled a lightning strike to *(Translated to French)*
+onlookers, and it was so devastating that much of the city lay in ruins following the attack. Until *(Translated to French)*
+recently, the submerged city of Dwarka history was only a matter of folklore. [31] *(Translated to French)*
+
+[Page 34] 29 *(Translated to French)*
+
+[Page 34] Amber Fort, Jaipur: *(Translated to French)*
+
+[Page 34] Amer Fort or Amber Fort is a fort located in Amer, Rajasthan, India. Amer is a town with an area *(Translated to French)*
+of 4 square kilometres (1.5 sq mi) located 11 kilometres (6.8 mi) from Jaipur, the capital of *(Translated to French)*
+Rajasthan. Amer Fort is known for its artistic style elements. With its large ramparts and series of *(Translated to French)*
+gates and cobbled paths, the fort overlooks Maota Lake, which is the main source of water for the *(Translated to French)*
+Amer Palace. *(Translated to French)*
+Amer Palace is great example of Rajput architecture. Some of its buildings and work have *(Translated to French)*
+influence of Mughal architecture. Constructed of red sandstone and marble, the attractive, opulent *(Translated to French)*
+palace is laid out on four levels, each with a courtyard. It consists of the Diwan-e-Aam, or "Hall of *(Translated to French)*
+Public Audience", the Diwan-e-Khas, or "Hall of Private Audience", the Sheesh Mahal (mirror *(Translated to French)*
+palace), or Jai Mandir, and the Sukh Niwas where a cool climate is artificially created by winds *(Translated to French)*
+that blow over a water cascade within the palace. Hence, the Amer Fort is also popularly known *(Translated to French)*
+as the Amer Palace.[31] *(Translated to French)*
+
+[Page 34] 1.First Courtyard *(Translated to French)*
+An impressive stairway from Jalebi Chowk leads into the main palace grounds. Here, at the *(Translated to French)*
+entrance to the right of the stairway steps is the Sila Devi temple.[31] *(Translated to French)*
+
+[Page 34] Ganesh Pol, or the Ganesh Gate, believed to remove all obstacles in life, is the entry into the *(Translated to French)*
+private palaces of the Maharajas. It is a three-level structure with many frescoes. Above this *(Translated to French)*
+gate is the Suhag Mandir where ladies of the royal family used to watch functions held in the *(Translated to French)*
+Diwan-i-Aam through latticed marble windows called "jâlîs".[31] *(Translated to French)*
+
+[Page 34] On the right side of the Jalebi Chowk, there is a small but an elegant temple called the Sila *(Translated to French)*
+Devi temple. The entrance to the temple is through a double door covered in silver with a *(Translated to French)*
+raised relief. The main deity inside the sanctum is flanked by two lions made of silver.[31] *(Translated to French)*
+
+[Page 34] The Raja, after he won the battle of Bengal in 1604, retrieved the idol from the sea and *(Translated to French)*
+installed it in the temple and called it Sila Devi as it was carved out of one single stone slab. *(Translated to French)*
+There is also a carving of Ganesha, which is made out of a single piece of coral.[31] *(Translated to French)*
+
+[Page 34] 2.Second Courtyard *(Translated to French)*
+The second courtyard, up the main stairway of the first level courtyard, houses the Diwan-i- *(Translated to French)*
+Aam or the Public Audience Hall. Built with a double row of columns, the Diwan-i-Aam is a *(Translated to French)*
+raised platform with 27 colonnades, each of which is mounted with an elephant-shaped *(Translated to French)*
+capital, with galleries above it. As the name suggests, the Raja (King) held audience here to *(Translated to French)*
+hear and receive petitions from the public.[31] *(Translated to French)*
+
+[Page 34] 3.Third Courtyard *(Translated to French)*
+The courtyard has two buildings, one opposite to the other, separated by a garden laid in the *(Translated to French)*
+fashion of the Mughal Gardens. The building to the left of entrance gate is called the Jai *(Translated to French)*
+Mandir, which is embellished with glass inlaid panels and multi-mirrored ceilings.[31] *(Translated to French)*
+
+[Page 34] A particular attraction here is the "magic flower" carved marble panel at the base of one of the *(Translated to French)*
+pillars around the mirror palace depicting two hovering butterflies; the flower has seven *(Translated to French)*
+unique designs including a fishtail, lotus, hooded cobra, elephant trunk, lion's tail, cob of corn, *(Translated to French)*
+and scorpion, which is visible by a special way of partially hiding the panel with the hands.[31] *(Translated to French)*
+
+[Page 34] 4.Fourth Courtyard *(Translated to French)*
+The fourth courtyard is where the Zenana (Royal family women, concubines or mistresses) *(Translated to French)*
+lived. This courtyard has many living rooms where the queens resided and who were visited by *(Translated to French)*
+the king at his choice without being found out as to which queen he was visiting, as all the *(Translated to French)*
+rooms open into a common corridor.[31] *(Translated to French)*
+
+[Page 35] INDIAN THEATRE *(Translated to French)*
+
+[Page 35] Theatre of India is one of the most ancient forms of theatre and it features a detailed textual, *(Translated to French)*
+sculptural, and dramatic effects . Like in the areas of music and dance, the Indian theatre is also *(Translated to French)*
+defined by the dramatic performance based on the concept of Nritya, which is a Sanskrit word *(Translated to French)*
+for drama but encompasses dramatic narrative, virtuosic dance, and music. Historically, Indian *(Translated to French)*
+theatre has exerted influence beyond its borders, reaching ancient China and other countries in *(Translated to French)*
+the Far East. Its evolution reflects the diverse cultural, religious, and political landscapes of the *(Translated to French)*
+subcontinent, creating a unique and enduring theatrical tradition.[33] *(Translated to French)*
+
+[Page 35] 30 *(Translated to French)*
+
+[Page 35] Ancient Roots and Classical Sanskrit Theatre *(Translated to French)*
+
+[Page 35] The earliest forms of Indian theatre are deeply intertwined with religious rituals and epic *(Translated to French)*
+narratives. The Natyashastra, a comprehensive treatise on dramaturgy attributed to Bharata *(Translated to French)*
+Muni (likely composed between the 2nd century BCE and the 2nd century CE), lays down the *(Translated to French)*
+principles of classical Sanskrit theatre. This highly stylized form emphasized elaborate *(Translated to French)*
+costumes, intricate makeup, music, dance, and codified gestures (abhinaya) to convey emotions *(Translated to French)*
+and narratives. Plays often drew inspiration from the great epics like the Ramayana and the *(Translated to French)*
+Mahabharata, as well as mythological tales and courtly life. Notable playwrights like Kalidasa, *(Translated to French)*
+Bhasa,  *(Translated to French)*
+and  *(Translated to French)*
+Sudraka  *(Translated to French)*
+produced  *(Translated to French)*
+masterpieces  *(Translated to French)*
+such  *(Translated to French)*
+as  *(Translated to French)*
+Abhijnanashakuntalam, *(Translated to French)*
+Swapnavasavadattam, and Mrichchhakatika respectively, which continue to be studied and *(Translated to French)*
+performed today. While classical Sanskrit theatre eventually declined due to various socio- *(Translated to French)*
+political shifts, its influence on later forms of Indian theatre remains undeniable.[33] *(Translated to French)*
+
+[Page 35] The Enduring Popularity of Ramleela and Krishnaleela *(Translated to French)*
+
+[Page 35] Folk theatre traditions flourished alongside and after the classical period, often centered around *(Translated to French)*
+devotional themes. Ramleela, a dramatic folk re-enactment of the life of Lord Rama based on *(Translated to French)*
+the Ramayana, remains immensely popular across North India, particularly during the *(Translated to French)*
+Dussehra festival. These performances, often lasting for several days, involve local communities *(Translated to French)*
+in all aspects of production, from acting and singing to costume and set design. Similarly, *(Translated to French)*
+Krishnaleela, depicting the life and legends of Lord Krishna, is prevalent in regions like Uttar *(Translated to French)*
+Pradesh, Maharashtra, and Gujarat. These performances, often featuring vibrant music, dance, *(Translated to French)*
+and dialogues, serve not only as entertainment but also as a crucial means of transmitting *(Translated to French)*
+religious and cultural values across generations. The participatory nature and strong *(Translated to French)*
+community involvement are hallmarks of these enduring theatrical forms. [33] *(Translated to French)*
+
+[Page 35] Nukkar Natak (Street Theatre) *(Translated to French)*
+
+[Page 35] In contrast to the often elaborate and ritualistic folk forms, Nukkar Natak, or street theatre, *(Translated to French)*
+emerged as a potent tool for social and political commentary. Gaining prominence in the post- *(Translated to French)*
+independence era, particularly in the 1970s and 80s, Nukkar Natak moved theatre out of *(Translated to French)*
+conventional auditoriums and into public spaces like streets, marketplaces, and village squares. *(Translated to French)*
+Its accessibility and directness allowed it to address pressing social issues such as poverty, *(Translated to French)*
+corruption, gender inequality, and communal harmony. Often characterized by simple staging, *(Translated to French)*
+minimal props, and powerful dialogues, Nukkar Natak aims to raise awareness, provoke *(Translated to French)*
+thought, and mobilize action among marginalized communities. Groups like Jana Natya Manch *(Translated to French)*
+
+[Page 36] 31 *(Translated to French)*
+
+[Page 36] (JANAM) played a significant role in popularizing this impactful form of theatre. [33] *(Translated to French)*
+
+[Page 36] Kathakali *(Translated to French)*
+
+[Page 36] Kathakali, meaning "story play," stands as a towering and visually spectacular form of Indian *(Translated to French)*
+theatre, hailing primarily from the state of Kerala. More than just a dance form, it is a *(Translated to French)*
+comprehensive art that seamlessly blends intricate storytelling, expressive dance, vibrant music, *(Translated to French)*
+elaborate costumes, and dramatic makeup to transport audiences into the realms of gods, *(Translated to French)*
+demons, and epic heroes. Kathakali is a unique and powerful theatrical experience that *(Translated to French)*
+embodies the rich cultural and mythological heritage of Kerala. *(Translated to French)*
+The origins of Kathakali can be traced back to the 17th century, evolving from earlier forms of *(Translated to French)*
+temple arts and ritualistic performances like Krishnanattam and Ramanattam, which narrated *(Translated to French)*
+stories of Krishna and Rama respectively. The Raja of Kottarakkara is credited with developing *(Translated to French)*
+Ramanattam, which is considered a direct precursor to Kathakali. Over time, Kathakali *(Translated to French)*
+developed its distinct identity, incorporating elements of martial arts, folk theatre, and religious *(Translated to French)*
+narratives. Patronage from royal families and temples played a crucial role in its flourishing and *(Translated to French)*
+refinement. The classical structure of Kathakali performances, with its specific rituals, character *(Translated to French)*
+types, and musical modes, solidified over centuries.  *(Translated to French)*
+The core of Kathakali lies in its powerful storytelling, primarily drawn from the great Indian *(Translated to French)*
+epics like the Ramayana, the Mahabharata, and the Bhagavata Purana. The actors, *(Translated to French)*
+traditionally all male, do not speak on stage. Instead, they communicate entirely through a *(Translated to French)*
+highly codified language of gestures (mudras), facial expressions (abhinaya), and body *(Translated to French)*
+movements. The mudras, a vocabulary of hand gestures, are incredibly detailed, capable of *(Translated to French)*
+conveying a vast range of emotions, objects, and actions. The nine principal facial expressions *(Translated to French)*
+(navarasas) – love, laughter, sorrow, anger, courage, fear, disgust, wonder, and peace – are *(Translated to French)*
+meticulously portrayed through the movement of eyebrows, eyelids, cheeks, lips, and the entire *(Translated to French)*
+face. This intricate system of communication demands years of rigorous training and allows the *(Translated to French)*
+actors to convey complex narratives with profound emotional depth. *(Translated to French)*
+The musical accompaniment in Kathakali is integral to the dramatic impact of the performance. *(Translated to French)*
+A vocal duo, the lead singer (Ponani) and the supporting singer (Singidi), narrate the story and *(Translated to French)*
+provide the emotional backdrop. The music, based on classical Carnatic ragas, is adapted to suit *(Translated to French)*
+the specific moods and situations of the play. However, it is the powerful and dynamic *(Translated to French)*
+percussion ensemble that truly drives the energy of Kathakali. The chenda (a cylindrical drum *(Translated to French)*
+played with sticks) and the maddalam (a barrel-shaped drum played with hands) create a *(Translated to French)*
+vibrant and often thunderous soundscape that underscores the dramatic action, intensifies *(Translated to French)*
+emotions, and signals changes in scene or character. The rhythmic patterns and variations in *(Translated to French)*
+tempo are crucial in heightening the theatrical experience.  *(Translated to French)*
+The visual aspect of Kathakali is nothing short of breathtaking. The costumes are voluminous *(Translated to French)*
+and layered, with distinctive headgear that often towers above the performers. The makeup is *(Translated to French)*
+particularly striking and symbolic, meticulously applied over several hours. Different character *(Translated to French)*
+types are identified by specific color combinations and patterns painted on the face. For *(Translated to French)*
+instance, virtuous and noble characters often wear green makeup, while villainous characters *(Translated to French)*
+might have red or black markings. White beards signify divine or wise characters, while black *(Translated to French)*
+beards denote forest dwellers or primitive beings. The elaborate attire and makeup not only *(Translated to French)*
+distinguish the characters but also contribute significantly to the overall grandeur and *(Translated to French)*
+otherworldly atmosphere of the performance. *(Translated to French)*
+
+[Page 37] 31 *(Translated to French)*
+
+[Page 37] A traditional Kathakali performance often begins in the late evening and continues through the *(Translated to French)*
+night. It is preceded by ritualistic elements like the Thodayam (an invocatory dance) and the *(Translated to French)*
+Purappadu (the appearance of a principal character). The main play unfolds in scenes, with *(Translated to French)*
+interludes featuring music and dance. The lighting, traditionally provided by oil lamps, casts *(Translated to French)*
+dramatic shadows and enhances the visual impact. The entire performance is steeped in tradition *(Translated to French)*
+and a sense of reverence for the stories being enacted.  *(Translated to French)*
+Kathakali, despite its classical roots and demanding training, continues to captivate audiences *(Translated to French)*
+worldwide. It is recognized as a significant contribution to the global landscape of theatre and *(Translated to French)*
+dance. While maintaining its traditional structure and artistic principles, Kathakali has also seen *(Translated to French)*
+some contemporary adaptations and collaborations. Efforts are being made to make it more *(Translated to French)*
+accessible to wider audiences without compromising its artistic integrity.  *(Translated to French)*
+In conclusion, Kathakali is a majestic and multifaceted art form that transcends mere *(Translated to French)*
+entertainment. It is a powerful synthesis of storytelling, dance, music, costume, and makeup, *(Translated to French)*
+creating a unique and unforgettable theatrical experience. Its rich history, intricate language of *(Translated to French)*
+expression, and vibrant visual spectacle solidify its position as a significant and enduring form of *(Translated to French)*
+Indian theatre, continuing to enchant and move audiences with its timeless narratives and artistic *(Translated to French)*
+brilliance. [33] *(Translated to French)*
+
+[Page 38] INDIAN FILMOGRAPHY *(Translated to French)*
+
+[Page 38] Hindi cinema, popularly known as Bollywood and formerly as Bombay cinema, is primarily *(Translated to French)*
+produced in Mumbai. The popular term Bollywood is a portmanteau of "Bombay" and *(Translated to French)*
+"Hollywood". Indian cinema, a global enterprise, encompasses various languages and genres.  *(Translated to French)*
+Major centres of film production across the country include Mumbai, Hyderabad, Chennai, *(Translated to French)*
+Kolkata, Kochi, Bengaluru, Bhubaneswar-Cuttack, and Guwahati.[details 1] For a number of *(Translated to French)*
+years, the Indian film industry has ranked first in the world in terms of annual film output. In *(Translated to French)*
+2022, Indian cinema earned ₹15,000 crore ($1.9 billion) at the box-office. Ramoji Film City
+located in Hyderabad is certified by the Guinness World Records as the largest film studio *(Translated to French)*
+complex in the world measuring over 1,666 acres (674 ha) *(Translated to French)*
+Indian cinema is composed of multilingual and multi-ethnic film art. The term 'Bollywood', *(Translated to French)*
+often mistakenly used to refer to Indian cinema as a whole, specifically denotes the Hindi- *(Translated to French)*
+language film industry. Indian cinema, however, is an umbrella term encompassing multiple *(Translated to French)*
+film industries, each producing films in its respective language and showcasing unique cultural *(Translated to French)*
+and stylistic elemenent. *(Translated to French)*
+In 2021, Telugu cinema emerged as the largest film industry in India in terms of box office, *(Translated to French)*
+although the main revenue comes from Hindi-dubbed Telugu films. In 2022, Hindi cinema *(Translated to French)*
+represented 33% of box office revenue, followed by Telugu representing 20%, Tamil *(Translated to French)*
+representing 16%, Kannada representing 8%, and Malayalam representing 6%, with Marathi, *(Translated to French)*
+Punjabi, Bengali and Gujarati being the other prominent film industries based on revenue. As of *(Translated to French)*
+2022, the combined revenue of South Indian film industries has surpassed that of the Mumbai- *(Translated to French)*
+based Hindi-language film industry (Bollywood). As of 2022, Telugu cinema leads Indian *(Translated to French)*
+cinema with 23.3 crore (233 million) tickets sold, followed by Tamil cinema with 20.5 crore (205 *(Translated to French)*
+million) and Hindi cinema with 18.9 crore (189 million). *(Translated to French)*
+Indian cinema is a global enterprise, and its films have attracted international attention and *(Translated to French)*
+acclaim throughout South Asia. Since talkies began in 1931, Hindi cinema has led in terms of *(Translated to French)*
+box office performance, but in recent years it has faced stiff competition from Telugu cinema. *(Translated to French)*
+Overseas Indians account for 12% of the industry's revenue. [34] *(Translated to French)*
+
+[Page 38] 32 *(Translated to French)*
+
+[Page 38] HISTORY *(Translated to French)*
+
+[Page 38] Silent era (1890s–1920s) *(Translated to French)*
+In 1897, a film presentation by filmmaker Professor Stevenson featured a stage show at *(Translated to French)*
+Calcutta's Star Theatre. With Stevenson's camera and encouragement, Indian photographer *(Translated to French)*
+Hiralal Sen filmed scenes from that show, exhibited as The Flower of Persia (1898). The *(Translated to French)*
+Wrestlers (1899), by H. S. Bhatavdekar, showing a wrestling match at the Hanging Gardens in *(Translated to French)*
+Bombay, was the first film to be shot by an Indian and the first Indian documentary film. *(Translated to French)*
+[citation needed] From 1913 to 1931, all the movies made in India were silent films, which had *(Translated to French)*
+no sound and had intertitles. In 1913, Dadasaheb Phalke released Raja Harishchandra (1913) in *(Translated to French)*
+Bombay, the first film made in India. It was a silent film incorporating English, Marathi, and *(Translated to French)*
+Hindi intertitles. It was premiered in Coronation cinema in Girgaon. [34] *(Translated to French)*
+
+[Page 39] 33 *(Translated to French)*
+
+[Page 39] Sound Era *(Translated to French)*
+The first Indian sound film was Alam Ara (1931) made by Ardeshir Irani. Ayodhyecha Raja *(Translated to French)*
+(1932) was the first sound film of Marathi cinema. Irani also produced South India's first sound *(Translated to French)*
+film, the Tamil–Telugu bilingual talking picture Kalidas (1931, H. M. Reddy). *(Translated to French)*
+The first colour film made in India was Kisan Kanya (1937, Moti B). Viswa Mohini (1940) was *(Translated to French)*
+the first Indian film to depict the Indian movie-making world. *(Translated to French)*
+Bombay Talkies opened in 1934 and Prabhat Studios in Pune began production of Marathi *(Translated to French)*
+films. Sant Tukaram (1936) was the first Indian film to be screened at an international film *(Translated to French)*
+festival, at the 1937 edition of the Venice Film Festival. The film was judged one of the three *(Translated to French)*
+best films of the year. However, while Indian filmmakers sought to tell important stories, the *(Translated to French)*
+British Raj banned Wrath (1930) and Raithu Bidda (1938) for broaching the subject of the *(Translated to French)*
+Indian independence movement. *(Translated to French)*
+Following independence, the 1947 partition of India divided the nation's assets and a number of *(Translated to French)*
+studios moved to Pakistan. Partition became an enduring film subject thereafter. The Indian *(Translated to French)*
+government had established a Films Division by 1948, which eventually became one of the *(Translated to French)*
+world's largest documentary film producers with an annual production of over 200 short *(Translated to French)*
+documentaries, each released in 18 languages with 9,000 prints for permanent film theatres *(Translated to French)*
+across the country. [34] *(Translated to French)*
+
+[Page 39] The Golden Age (1940s to 1960s) *(Translated to French)*
+The period from the late 1940s to the early 1960s is regarded by film historians as the Golden *(Translated to French)*
+Age of Indian cinema. This period saw the emergence of the parallel cinema movement, which *(Translated to French)*
+emphasised social realism. Mainly led by Bengalis, early examples include Dharti Ke Lal (1946, *(Translated to French)*
+Khwaja Ahmad Abbas), Neecha Nagar (1946, Chetan Anand), Nagarik (1952, Ritwik Ghatak) *(Translated to French)*
+and Do Bigha Zamin (1953, Bimal Roy), laying the foundations for Indian neorealism. *(Translated to French)*
+The Apu Trilogy (1955–1959, Satyajit Ray) won prizes at several major international film *(Translated to French)*
+festivals and firmly established the parallel cinema movement. It was influential on world *(Translated to French)*
+cinema and led to a rush of coming-of-age films in art house theatres. *(Translated to French)*
+During the 1950s, Indian cinema reportedly became the world's second largest film industry, *(Translated to French)*
+earning a gross annual income of ₹250 million (equivalent to ₹26 billion or US$310 million in
+2023) in 1953. The government created the Film Finance Corporation (FFC) in 1960 to provide *(Translated to French)*
+financial support to filmmakers. While serving as Information and Broadcasting Minister of *(Translated to French)*
+India in the 1960s, Indira Gandhi supported the production of off-beat cinema through the *(Translated to French)*
+FFC. *(Translated to French)*
+Film historian Randor Guy called Malliswari scripted by Devulapalli Krishnasastri a "poem in *(Translated to French)*
+celluloid, told with rare artistic finesse, which lingers long in the memory". *(Translated to French)*
+Epic film Mother India (1957, Mehboob Khan) was the first Indian film to be nominated for *(Translated to French)*
+the US-based Academy of Motion Picture Arts and Sciences' Academy Award for Best Foreign *(Translated to French)*
+Language Film and defined the conventions of Hindi cinema for decades. It spawned a new *(Translated to French)*
+genre of dacoit films. Gunga Jumna (1961, Dilip Kumar) was a dacoit crime drama about two *(Translated to French)*
+brothers on opposite sides of the law, a theme that became common in Indian films in the 1970s. *(Translated to French)*
+Madhumati (1958, Bimal Roy) popularised the theme of reincarnation in Western popular *(Translated to French)*
+culture. *(Translated to French)*
+Neecha Nagar (1946) won the Palme d'Or at Cannes. Ray is regarded as one of the greatest *(Translated to French)*
+auteurs of 20th century cinema. In 1992, the Sight & Sound Critics' Poll ranked Ray at No. 7 in *(Translated to French)*
+its list of Top 10 Directors of all time. [34] *(Translated to French)*
+
+[Page 40] 34 *(Translated to French)*
+
+[Page 40] Multiple films from this era are included among the greatest films of all time in various critics' *(Translated to French)*
+and directors' polls, including The Apu Trilogy, Jalsaghar, Charulata Aranyer Din Ratri, *(Translated to French)*
+Pyaasa, Kaagaz Ke Phool, Meghe Dhaka Tara, Komal Gandhar, Awaara, Baiju Bawra, *(Translated to French)*
+Mother India, Mughal-e-Azam and Subarnarekha (also tied at No. 11). *(Translated to French)*
+Sivaji Ganesan became India's first actor to receive an international award when he won the *(Translated to French)*
+Best Actor award at the Afro-Asian film festival in 1960 and was awarded the title of Chevalier *(Translated to French)*
+in the Legion of Honour by the French Government in 1995. Tamil cinema is influenced by *(Translated to French)*
+Dravidian politics, with prominent film personalities C N Annadurai, M G Ramachandran, M *(Translated to French)*
+Karunanidhi and Jayalalithaa becoming Chief Ministers of Tamil Nadu. [34] *(Translated to French)*
+
+[Page 40] The 1970s to Present *(Translated to French)*
+By 1986, India's annual film output had increased to 833 films annually, making India the *(Translated to French)*
+world's largest film producer. Hindi film production of Bombay, the largest segment of the *(Translated to French)*
+industry, became known as "Bollywood". *(Translated to French)*
+By 1996, the Indian film industry had an estimated domestic cinema viewership of 600 million *(Translated to French)*
+people, establishing India as one of the largest film markets, with the largest regional industries *(Translated to French)*
+being Hindi, Telugu, and Tamil films. In 2001, in terms of ticket sales, Indian cinema sold an *(Translated to French)*
+estimated 3.6 billion tickets annually across the globe, compared to Hollywood's 2.6 billion *(Translated to French)*
+tickets sold. [34] *(Translated to French)*
+
+[Page 40] Here's a breakdown of Indian Cinema during and after this period: [34] *(Translated to French)*
+
+[Page 40] By the early 1970s, Hindi cinema was experiencing thematic stagnation,dominated by *(Translated to French)*
+musical romance films. Screenwriter duo Salim Khan and Javed Akhtar revitalised the *(Translated to French)*
+industry. *(Translated to French)*
+This resulted in their creation of the "angry young man", personified by Amitabh Bachchan, *(Translated to French)*
+a legend of Indian Cinema. *(Translated to French)*
+The turning point came with Indian blockbuster Disco Dancer (1982) which began the era *(Translated to French)*
+of disco music in Indian cinema. Lead actor Mithun Chakraborty and music director Bappi *(Translated to French)*
+Lahiri had the highest number of mainstream Indian hit movies that decade. *(Translated to French)*
+At the end of the decade, Yash Chopra's Chandni (1989) created a new formula for *(Translated to French)*
+Bollywood musical romance films, reviving the genre and defining Hindi cinema in the years *(Translated to French)*
+that followed. *(Translated to French)*
+Then came the "Dharma Film Production" with new style of cinema fusing romance, action, *(Translated to French)*
+family, music and urban. *(Translated to French)*
+Since the 1990s, the three biggest Bollywood movie stars have been the "Three Khans": *(Translated to French)*
+Aamir Khan, Shah Rukh Khan, and Salman Khan. Combined, they starred in the top ten *(Translated to French)*
+highest-grossing Bollywood films, and have dominated the Indian box office since the *(Translated to French)*
+1990s. Shah Rukh Khan was the most successful for most of the 1990s and 2000s, while *(Translated to French)*
+Aamir Khan has been the most successful since the late 2000s, according to Forbes, Shah *(Translated to French)*
+Rukh Khan is "arguably the world's biggest movie star" as of 2017, due to his immense *(Translated to French)*
+popularity in India and China. *(Translated to French)*
+The 2000s and 2010s also saw the rise of a new generation of popular actors like Shahid *(Translated to French)*
+Kapoor, Ranbir Kapoor, Ranveer Singh, Ayushmann Khurrana, Varun Dhawan, Sidharth *(Translated to French)*
+Malhotra, Sushant Singh Rajput, Kartik Aaryan, Arjun Kapoor, Aditya Roy Kapur and *(Translated to French)*
+Tiger Shroff. *(Translated to French)*
+
+[Page 41] 35 *(Translated to French)*
+
+[Page 41] The 2000s and 2010s also saw the rise of a new generation of popular actresses like Vidya *(Translated to French)*
+Balan, Priyanka Chopra, Kareena Kapoor, Katrina Kaif, Kangana Ranaut, Deepika *(Translated to French)*
+Padukone, Sonam Kapoor, Anushka Sharma, Shraddha Kapoor, Alia Bhatt, Parineeti *(Translated to French)*
+Chopra and Kriti Sanon. *(Translated to French)*
+
+[Page 41] Indian Actors and Actresses filmography: *(Translated to French)*
+
+[Page 41] 1.Sridevi: Nagina, Chandni, Mr. India, Sadma, Himmatwala, Meri Biwi Ka Jawaab Nahin, *(Translated to French)*
+English Vinglish, Laadla, Mom. *(Translated to French)*
+2.Shahrukh Khan: Dilwale Dhulania Le Jayenge, Kabhi Khushi Kabhi Gham, Don 2, *(Translated to French)*
+Pathaan, Jawaan, Happy New Year, Om Shanti Om *(Translated to French)*
+3.Priyanka Chopra: Aitraaz, Mary Kom, Agneepath, Fashion, Krishh 2, Krishh 3, Bajirao *(Translated to French)*
+Mastani, Dil Dhadakane Do, The Sky is Pink, Barfi *(Translated to French)*
+4.Kangana Ranaut: Gangster, Fashion, Once Upon A Time In Mumbai, Queen, Tanu Weds *(Translated to French)*
+Manu Returns, Manikarnika: The Queen of Jhansi, Panga, Thallaivi, Emergency. *(Translated to French)*
+5.Shahid Kapoor: Vivaah, Jab We Met, Batti Gul Meter Chalu, Padmavati, Udta Punjab,   *(Translated to French)*
+Kabir Singh *(Translated to French)*
+6.Kajol: Dilwale Dhulania Le Jayenge, Kabhi Khushi Kabhi Gham, Kuchh Kuchh Hota Hai, *(Translated to French)*
+Tanhaji, Fanaa, Ishq *(Translated to French)*
+7.Aishwarya Rai: Devadas, Hum Dil De Chuke Sanam, Chokhar Bali, Ae Dil Hai Mushkil, *(Translated to French)*
+Sarabjit Singh, Ponniyan Selvan - 1, Ponniyan Selvan - 2 *(Translated to French)*
+8.Ranbir Kapoor: Barfi, Yeh Jawaani Hai Deewani, Animal, Sanju, Ae Dil Hai Mushkil,   *(Translated to French)*
+Jagga Jaasoos, Anjana Anjani, Brahmastra  *(Translated to French)*
+9.Deepika Padukone: Om Shanti Om, Padmavati, Bajirao Mastani, The Fighter, Yeh Jawaani *(Translated to French)*
+Hai Deewani, Ram - Leela, Anjana Anjani, Happy New Year *(Translated to French)*
+10.Salman Khan: Hum Aapke Hain Kaun, Hum Saath Saath Hain, Maine Tumse Pyaar Kiya, *(Translated to French)*
+Tiger, Tiger Abhi Zinda Hain, Sultan, Bajrangi Bhaijaan *(Translated to French)*
+11.Diljit Dosanjh: Sardar ji, Sardar Ji 2, Jatt and Juliet, Jatt and Juliet 2, Udta Punjab, *(Translated to French)*
+Chamkila, Good Newzz  *(Translated to French)*
+12.Neeru Bajwa: Channo, Shava Ni Girdhari Lal, Kali Jota, Jatt and Juliet, Jatt and Juliet 2, *(Translated to French)*
+Aate Di Chidi, R.S.V.P,  Laung Laachi *(Translated to French)*
+
+[Page 42] MODERN ART *(Translated to French)*
+
+[Page 42] The modern Indian art movement in Indian painting is considered to have begun in Calcutta in *(Translated to French)*
+the late nineteenth century. The old traditions of painting had more or less died out in Bengal *(Translated to French)*
+and new schools of art were started by the British. Initially, protagonists of Indian art such as *(Translated to French)*
+Raja Ravi Varma drew on Western traditions and techniques including oil paint and easel *(Translated to French)*
+painting. A reaction to the Western influence led to a revival in primitivism, called as the Bengal *(Translated to French)*
+school of art, which drew from the rich cultural heritage of India. It was succeeded by the *(Translated to French)*
+Santiniketan school, led by Rabindranath Tagore's harking back to idyllic rural folk and rural *(Translated to French)*
+life. Despite its country-wide influence in the early years, the importance of the school declined *(Translated to French)*
+by the 'forties' and now it is as good as dead. *(Translated to French)*
+
+[Page 42] 36 *(Translated to French)*
+
+[Page 42] British Raj School *(Translated to French)*
+
+[Page 42] Oil and easel painting In India began in the starting of eighteenth century which saw many *(Translated to French)*
+European artists, such as Zoffany, Kettle, Hodges, Thomas and William Daniell, Joshua *(Translated to French)*
+Reynolds, Emily Eden and George Chinnery coming out to India in search of fame and fortune. *(Translated to French)*
+The courts of the princely states of India were an important draw for European artists due to *(Translated to French)*
+their patronage of the visual and performing arts and also their need for European style of *(Translated to French)*
+portraits *(Translated to French)*
+The merchants of the East India Company also provided a large market for native art. A *(Translated to French)*
+distinct genre developed of watercolour painting on paper and mica in the later half of the 18th *(Translated to French)*
+century depicting scenes of everyday life, regalia of princely courts, and native festivities and *(Translated to French)*
+rituals. Referred to as the "Company style" or "Patna style", it flourished at first in *(Translated to French)*
+Murshidabad and spread to other cities of British suzerainty. The style is considered by *(Translated to French)*
+authorities to be "of hybrid style and undistinguished quality". *(Translated to French)*
+Post-1857, John Griffiths and John Lockwood Kipling (father of Rudyard Kipling) came out to *(Translated to French)*
+India together; Griffith going on to head the Sir J. J. School of Art and being considered as one *(Translated to French)*
+of the finest Victorian painters to come to India and Kipling went on to head both the J. J. *(Translated to French)*
+School of Art and the Mayo School of Arts established in Lahore in 1878. *(Translated to French)*
+The enlightened eighteenth-century attitude shown by an earlier generation of British towards *(Translated to French)*
+Indian history, monuments, literature, culture and art took a turn away in the mid-nineteenth *(Translated to French)*
+century.[5] Previous manifestations of Indian art were brushed away as being "dead" and the *(Translated to French)*
+stuff of museums; "from the official British perspective, India had no living art".[6] To *(Translated to French)*
+propagate Western values in art education and the colonial agenda, the British established art *(Translated to French)*
+schools in Calcutta and Madras in 1854 and in Bombay in 1857. [35] *(Translated to French)*
+
+[Page 42] Raja Ravi Verma *(Translated to French)*
+
+[Page 42] Raja Ravi Varma (1848–1906) was a remarkable self-taught Indian painter from the princely *(Translated to French)*
+state of Travancore. His exposure in the west came when he won the first prize in the Vienna *(Translated to French)*
+Art Exhibition in 1873. Varma's paintings were also sent to the World's Columbian Exposition *(Translated to French)*
+held in Chicago in 1893 and his work was awarded two gold medals. He is considered the first *(Translated to French)*
+of the modernists, and, along with Amrita Sher-gil (1913–1941), the main exponents of Western *(Translated to French)*
+techniques to develop a new aesthetic in the subjective interpretation of Indian culture with "the *(Translated to French)*
+promise of materiality in the medium of oils and the reality-paradigm of the mirror/window *(Translated to French)*
+
+[Page 43] format of easel painting". Some other prominent Indian painters born in the 19th century are *(Translated to French)*
+Pestonjee Bomanjee (1851–1938), Mahadev Vishwanath Dhurandhar (1867–1944), A X *(Translated to French)*
+Trindade (1870–1935), M F Pithawalla (1872–1937), Sawlaram Lakshman Haldankar (1882– *(Translated to French)*
+1968) and Hemen Majumdar (1894–1948). *(Translated to French)*
+The work of Varma was considered to be among the best examples of the fusion of Indian *(Translated to French)*
+traditions with the techniques of European academic art, in the colonial-nationalistic *(Translated to French)*
+framework of the 19th century. He is most remembered for his paintings of beautiful sari-clad *(Translated to French)*
+women, who were portrayed as shapely and graceful. Varma became the best-known allegorist *(Translated to French)*
+of Indian subjects in his depiction of scenes from the epics of the Mahabharata and Ramayana. *(Translated to French)*
+Raja Ravi Varma considered his work as "establishing a new civilisational identity within the *(Translated to French)*
+terms of 19th Century India".  He aimed to form an Indian canton of art in the manner of those *(Translated to French)*
+of the classic Greek and Roman civilisations. Varma's art came to play an important role in the *(Translated to French)*
+development of the Indian national consciousness. Varma purchased a printing press which *(Translated to French)*
+churned out oleograph copies of his paintings which graced the middle-class homes of India, *(Translated to French)*
+many decades after he died. Considered a genius in his heyday, within a few years of his passing, *(Translated to French)*
+Varma's paintings came under severe strictures for mimicking Western art. *(Translated to French)*
+Raja Ravi Varma died in 1906 at the age of 58. He is considered among the greatest painters in *(Translated to French)*
+the history of Indian art. [35] *(Translated to French)*
+
+[Page 43] 37 *(Translated to French)*
+
+[Page 43] Santiniketan *(Translated to French)*
+
+[Page 43] The mantle of the Bengal School was taken up when Rabindranath Tagore established the *(Translated to French)*
+visionary university of Santiniketan, a university focussed on the preservation and upliftment of *(Translated to French)*
+Indian culture, values and heritage. It included an art school "Kala Bhavan" founded in 1920– *(Translated to French)*
+21. Though Rabindranath himself came late to painting in his long, productive life, his ideas *(Translated to French)*
+greatly influenced Indian modernism. In private, Tagore made small drawings, coloured with *(Translated to French)*
+inks, for which he drew inspiration for his primitivism from his unconscious. In public life, *(Translated to French)*
+Rabindranath's primitivism can be directly attributed to an anti-colonial resistance, akin to that *(Translated to French)*
+of Mahatma Gandhi. *(Translated to French)*
+One of the early students of Abanindranath Tagore was Nandalal Bose, who subsequently *(Translated to French)*
+became a teacher and later the Director for art. Nandalal led the school to a position of pre- *(Translated to French)*
+eminence in the nationalistic ideology now emerging in Indian culture. The Shantiniketan *(Translated to French)*
+school of thought emphasised that "an aesthetic was also an ethos, that art’s role was more than *(Translated to French)*
+life-enhancing, it was world-shaping". It established an Indian version of naturalism distinct *(Translated to French)*
+from the oriental and western schools, one example being the eschewing of oil and easel painting *(Translated to French)*
+for work on paper drawn/coloured using watercolours, wash, tempera and ink. Rabindranath *(Translated to French)*
+Tagore's dream of veneration of old values, typified by motifs such as rural folk, especially *(Translated to French)*
+Santhal tribals, came to fruition in the art-related schools of Viswa-Bharati University at *(Translated to French)*
+Santiniketan. Some of the prominent artists of Santiniketan school are Benode Behari *(Translated to French)*
+Mukherjee, Ramkinkar Baij, Manu Parekh, Sankho Chaudhuri, Dinkar Kaushik, K. G. *(Translated to French)*
+Subramanyan, Beohar Rammanohar Sinha, Krishna Reddy, A. Ramachandran, Sobha Brahma, *(Translated to French)*
+Ramananda Bandhapadhyay, Dharma Narayan Dasgupta, Sushen Ghose, Janak Jhankar Narzary *(Translated to French)*
+
+[Page 43] [35] *(Translated to French)*
+
+[Page 44] 38 *(Translated to French)*
+
+[Page 44] Contextual Modernism *(Translated to French)*
+
+[Page 44] The idea of Contextual Modernism emerged in 1997 from R. Siva Kumar's Santiniketan: The *(Translated to French)*
+Making of a Contextual Modernism as a postcolonial critical tool in the understanding of an *(Translated to French)*
+alternative modernism in the visual arts of the erstwhile colonies like India, specifically that of *(Translated to French)*
+the Santiniketan artists. *(Translated to French)*
+Several terms including Paul Gilroy’s counter culture of modernity and Tani Barlow's Colonial *(Translated to French)*
+modernity have been used to describe the kind of alternative modernity that emerged in non- *(Translated to French)*
+European contexts. Professor Gall argues that ‘Contextual Modernism’ is a more suited term *(Translated to French)*
+because "the colonial in colonial modernity does not accommodate the refusal of many in *(Translated to French)*
+colonized situations to internalize inferiority. Santiniketan’s artist teachers’ refusal of *(Translated to French)*
+subordination incorporated a counter vision of modernity, which sought to correct the racial *(Translated to French)*
+and cultural essentialism that drove and characterized imperial Western modernity and *(Translated to French)*
+modernism. Those European modernities, projected through a triumphant British colonial *(Translated to French)*
+power, provoked nationalist responses, equally problematic when they incorporated similar *(Translated to French)*
+essentialisms." *(Translated to French)*
+According to R. Siva Kumar "The Santiniketan artists were one of the first who consciously *(Translated to French)*
+challenged this idea of modernism by opting out of both internationalist modernism and *(Translated to French)*
+historicist indigenousness and tried to create a context sensitive modernism." He had been *(Translated to French)*
+studying the work of the Santiniketan masters and thinking about their approach to art since *(Translated to French)*
+the early 80s. The practice of subsuming Nandalal Bose, Rabindranath Tagore, Ram Kinker *(Translated to French)*
+Baij and Benode Behari Mukherjee under the Bengal School of Art was, according to Siva *(Translated to French)*
+Kumar, misleading. This happened because early writers were guided by genealogies of *(Translated to French)*
+apprenticeship rather than their styles, worldviews, and perspectives on art practice. *(Translated to French)*
+Contextual Modernism in the recent past has found its usage in other related fields of studies, *(Translated to French)*
+specially in Architecture. [35] *(Translated to French)*
+
+[Page 44] Post - Independence *(Translated to French)*
+
+[Page 44] By the time of Independence in 1947, several schools of art in India provided access to modern *(Translated to French)*
+techniques and ideas. Galleries were established to showcase these artists. Modern Indian art *(Translated to French)*
+typically shows the influence of Western styles, but is often inspired by Indian themes and *(Translated to French)*
+images. Major artists are beginning to gain international recognition, initially among the Indian *(Translated to French)*
+diaspora, but also among non-Indian audiences. *(Translated to French)*
+The Progressive Artists' Group, established shortly after India became independent in 1947, was *(Translated to French)*
+intended to establish new ways of expressing India in the post-colonial era. Its founder was *(Translated to French)*
+Francis Newton Souza and S. H. Raza, M. F. Husain and Manishi Dey were early members. It *(Translated to French)*
+was profoundly influential in changing the idiom of Indian art. Almost all of the major artists of *(Translated to French)*
+India in the 1950s were associated with the group. Prominent among them were Akbar *(Translated to French)*
+Padamsee, Sadanand Bakre, Ram Kumar, Tyeb Mehta, K. H. Ara, H. A. Gade and Bal *(Translated to French)*
+Chabda.[18] In 1950, V. S. Gaitonde, Krishen Khanna and Mohan Samant joined the Group. *(Translated to French)*
+The group disbanded in 1956. *(Translated to French)*
+Other famous painters like Narayan Shridhar Bendre, K.K.Hebbar, K. C. S. Paniker, Sankho *(Translated to French)*
+Chaudhuri, Antonio Piedade da Cruz, K. G. Subramanyan, Beohar Rammanohar Sinha, Satish *(Translated to French)*
+Gujral, Bikash Bhattacharjee, Jehangir Sabavala, Sakti Burman, A. Ramachandran, Ganesh *(Translated to French)*
+Pyne, Nirode Mazumdar, Ghulam Mohammed Sheikh, Laxman Pai, A. A. Raiba, Jahar *(Translated to French)*
+
+[Page 45] 38 *(Translated to French)*
+
+[Page 45] Dasgupta, Prokash Karmakar, John Wilkins, Vivan Sundaram, Jogen Chowdhury, Jagdish *(Translated to French)*
+Swaminathan, Jyoti Bhatt, Bhupen Khakhar, Jeram Patel, Narayanan Ramachandran, *(Translated to French)*
+Paramjit Singh, Pranab Barua, Dom Martin (the Surrealistic Painter from Goa) and Bijon *(Translated to French)*
+Choudhuri enriched the art culture of India and they have become the icons of modern Indian *(Translated to French)*
+art. Women artists like B. Prabha, Shanu Lahiri, Arpita Singh, Srimati Lal, Anjolie Ela Menon *(Translated to French)*
+and Lalita Lajmi have made immense contributions to Modern Indian Art and Painting. Art *(Translated to French)*
+historians like Prof. Rai Anand Krishna have also referred to those works of modern artistes *(Translated to French)*
+that reflect Indian ethos. Some of the acclaimed contemporary Indian artists include Nagasamy *(Translated to French)*
+Ramachandran, Jitish Kallat, Atul Dodiya and Geeta Vadhera who has had acclaim in *(Translated to French)*
+translating complex, Indian spiritual themes onto canvas like Sufi thought, the Upanishads and *(Translated to French)*
+the Bhagavad Gita. *(Translated to French)*
+Indian Art got a boost with the economic liberalization of the country since early 1990s. Artists *(Translated to French)*
+from various fields now started bringing in varied styles of work. Post liberalization Indian art *(Translated to French)*
+works not only within the confines of academic traditions but also outside it. Artists have *(Translated to French)*
+introduced new concepts which have hitherto not been seen in Indian art. Devajyoti Ray has *(Translated to French)*
+introduced a new genre of art called Pseudorealism. Pseudorealist Art is an original art style *(Translated to French)*
+that has been developed entirely on the Indian soil. Pseudorealism takes into account the Indian *(Translated to French)*
+concept of abstraction and uses it to transform regular scenes of Indian life into fantastic *(Translated to French)*
+images. *(Translated to French)*
+In post-liberalization India, many artists have established themselves in the international art *(Translated to French)*
+market like the abstract painter Natvar Bhavsar, abstract Art painter Nabakishore Chanda, and *(Translated to French)*
+sculptor Anish Kapoor whose mammoth postminimalist artworks have acquired attention for *(Translated to French)*
+their sheer size. Many art houses and galleries have also opened in USA and Europe to *(Translated to French)*
+showcase Indian artworks. *(Translated to French)*
+Art scholars such as Vaibhav S. Adhav, C. Sivaramamurti, Anand Krishna, R . Siva Kumar *(Translated to French)*
+and Geeta Kapur have taken Indian Art to a global platform. [35] *(Translated to French)*
+
+[Page 46] INDIAN LITERATURE *(Translated to French)*
+
+[Page 46] Indian literature refers to the literature produced on the Indian subcontinent until 1947 and in *(Translated to French)*
+the Republic of India thereafter. The Eighth Schedule to the Constitution of India has 22 *(Translated to French)*
+officially recognised languages. Sahitya Akademi, India's highest literary body, also has 24 *(Translated to French)*
+recognised literary languages. *(Translated to French)*
+The earliest works of Indian literature were orally transmitted. Sanskrit literature begins with *(Translated to French)*
+the oral literature of the Rig Veda, a collection of literature dating to the period 1500–1200 *(Translated to French)*
+BCE. The Sanskrit epics Ramayana and Mahabharata were subsequently codified and *(Translated to French)*
+appeared towards the end of the 2nd millennium BCE. Classical Sanskrit literature developed *(Translated to French)*
+rapidly during the first few centuries of the first millennium BCE, as did the Pāli Canon and *(Translated to French)*
+Tamil Sangam literature.[citation needed] Ancient Meitei appeared in the 1st century CE with *(Translated to French)*
+sacred musical compositions like the Ougri, and heroic narratives like the Numit Kappa. In the *(Translated to French)*
+medieval period, literature in Kannada and Telugu appeared in the 9th and 10th centuries, *(Translated to French)*
+respectively. Later, literature in Marathi, Gujarati, Bengali, Assamese, Odia, and Maithili *(Translated to French)*
+appeared. Thereafter literature in various dialects of Hindi, Persian and Urdu began to appear *(Translated to French)*
+as well. In 1913, Bengali poet Rabindranath Tagore became India's first Nobel laureate in *(Translated to French)*
+literature. *(Translated to French)*
+
+[Page 46] 39 *(Translated to French)*
+
+[Page 46] Sanskrit Literature - Vedic *(Translated to French)*
+
+[Page 46] Examples of early works written in Vedic Sanskrit include, the core Vedas and Upanishads. *(Translated to French)*
+Other examples include the Sulba Sutras, which are some of the earliest texts on geometry. [36] *(Translated to French)*
+
+[Page 46] Sanskrit Literature - Epic *(Translated to French)*
+
+[Page 46] Ved Vyasa's Mahabharata and Valmiki's Ramayana, written in Epic Sanskrit, are regarded as *(Translated to French)*
+the greatest Sanskrit epics. [37] *(Translated to French)*
+
+[Page 46] Sanskrit Literature - Classical *(Translated to French)*
+
+[Page 46] The famous poet and playwright Kālidāsa wrote one epic: Raghuvamsha (Dynasty of Raghu); *(Translated to French)*
+it was written in Classical Sanskrit rather than Epic Sanskrit. Other examples of works written *(Translated to French)*
+in Classical Sanskrit include the Pāṇini's Ashtadhyayi, which standardised the grammar and *(Translated to French)*
+phonetics of Classical Sanskrit. The Laws of Manu (मनुस्मृति) is a famous text in Hinduism. *(Translated to French)*
+Kālidāsa is often considered to be the greatest playwright in Sanskrit literature and one of the *(Translated to French)*
+greatest poets in Sanskrit literature; his Recognition of Shakuntala (अभिज्ञाानशाकुन्तलम्) and *(Translated to French)*
+Meghaduuta are Kalidasa's most famous play and poem respectively. Other famous plays *(Translated to French)*
+include Mricchakatika by Shudraka, Svapna Vasavadattam by Bhasa, and Ratnavali by Sri *(Translated to French)*
+Harsha. Later poetic works include Gita Govinda by Jayadeva. Some other famous works are *(Translated to French)*
+Chanakya's Arthashastra and Vatsyayana's Kamasutra. [38] *(Translated to French)*
+
+[Page 46] Ancient Meitei Literature *(Translated to French)*
+
+[Page 46] Some of the ancient literature of Meitei language (also known as Manipuri language) include *(Translated to French)*
+the Ougri (c. 1st century CE musical composition), the Numit Kappa (c. 1st century CE *(Translated to French)*
+narrative work), the Khencho (pre-7th century CE musical composition), 6th-7th century CE *(Translated to French)*
+
+[Page 47] copper plate inscriptions of king Khongtekcha, the Panthoibi Khonggul (c. 8th century CE *(Translated to French)*
+narrative work), the Loiyumpa Silyel (c. Written Constitution drafted in 429 CE, and finalised *(Translated to French)*
+in 11th-12th century CE), etc. [39] *(Translated to French)*
+
+[Page 47] 40 *(Translated to French)*
+
+[Page 47] Prakrit literature *(Translated to French)*
+
+[Page 47] Many of Aśvaghoṣa's plays were written in Shauraseni as were a sizable number of Jain works *(Translated to French)*
+and Rajasekhara's Karpuramanjari. Canto 13 of the Bhaṭṭikāvya is written in what is called *(Translated to French)*
+"like the vernacular" (bhāṣāsama), that is, it can be read in two languages simultaneously: *(Translated to French)*
+Prakrit and Sanskrit. *(Translated to French)*
+
+[Page 47] Pali literature *(Translated to French)*
+
+[Page 47] The canonical Pali literature includes Buddhist discourses (suttas), Abhidharma works, poetry, *(Translated to French)*
+works on monastic discipline (vinaya), and the Jataka tales. [40][41] *(Translated to French)*
+
+[Page 47] Tamil literature - Sangam *(Translated to French)*
+
+[Page 47] The Sangam literature (Tamil: சங்க இலக்கியம், Sanga ilakkiyam) is the ancient Tamil *(Translated to French)*
+literature of the period in the history of south India (known as the Thamizhagam or the *(Translated to French)*
+Tamilagam) spanning from c. 300 BCE to 300 CE (Akananuru (1, 15, 31, 55, 61, 65, 91, 97, 101, *(Translated to French)*
+115, 127, 187, 197, 201, 211, 233, 251, 265, 281, 311, 325, 331, 347, 349, 359, 393, 281, 295), *(Translated to French)*
+Kurunthogai (11), Natrinai (14, 75) are dated before 300 BCE). This collection contains 2381 *(Translated to French)*
+poems in Tamil composed by 473 poets, some 102 of whom remain anonymous. *(Translated to French)*
+Most of the available Sangam literature is from the Third Sangam, this period is known as the *(Translated to French)*
+Sangam period, which refers to the prevalent Sangam legends claiming literary academies *(Translated to French)*
+lasting thousands of years, giving the name to the corpus of literature. The Only religious poems *(Translated to French)*
+among the shorter poems occur in paripaatal. The rest of the corpus of Sangam literature deals *(Translated to French)*
+with human relationship and emotions. *(Translated to French)*
+Sangam literature deals with emotional and material topics such as love, war, governance, trade *(Translated to French)*
+and bereavement. Some of the greatest Tamil scholars, like Thiruvalluvar, who wrote on ethics, *(Translated to French)*
+and on the various issues of life like virtue, wealth and love, or the Tamil poet Mamulanar, who *(Translated to French)*
+explored historical incidents that happened in India, lived during the Sangam period. [42] *(Translated to French)*
+
+[Page 47] Bhakti Literature *(Translated to French)*
+
+[Page 47] The Bhakti movement was a significant religious movement in medieval Hinduism that sought *(Translated to French)*
+to bring religious reforms to all strata of society by adopting the method of devotion to achieve *(Translated to French)*
+salvation. Originating in Tamilakam during 6th century CE, it gained prominence through the *(Translated to French)*
+poems and teachings of the Vaishnava Alvars and Shaiva Nayanars before spreading *(Translated to French)*
+northwards.  It swept over east and north India from the 15th century onwards, reaching its *(Translated to French)*
+zenith between the 15th and 17th century CE. From the 14th to the 18th centuries, India's *(Translated to French)*
+literary traditions went through a period of drastic change because of the spread of the Bhakti *(Translated to French)*
+movement in the northern parts of India, resulting in the emergence of devotional poets like *(Translated to French)*
+Kabīr, Tulsīdās, and Guru Nānak. This period was characterised by a varied and wide spectrum *(Translated to French)*
+of thought and expression; as a consequence, medieval Indian literary works differed *(Translated to French)*
+significantly from classical traditions. *(Translated to French)*
+
+[Page 48] 41 *(Translated to French)*
+
+[Page 48] Ramayana *(Translated to French)*
+
+[Page 48] The Ramayana holds an unparalleled position as a cornerstone of Indian literature and culture. *(Translated to French)*
+Revered as one of the two major Sanskrit epics of ancient India (the other being the *(Translated to French)*
+Mahabharata), it has profoundly influenced not only subsequent literary works but also the *(Translated to French)*
+religious, ethical, and social fabric of the Indian subcontinent for millennia. *(Translated to French)*
+In conclusion, the Ramayana is far more than just an ancient story. It is a foundational text of *(Translated to French)*
+Indian literature, a profound religious and ethical guide, and a continuous source of cultural *(Translated to French)*
+inspiration. Its enduring popularity and pervasive influence across languages, art forms, and *(Translated to French)*
+societal values solidify its status as one of the most important and beloved literary works in the *(Translated to French)*
+history of India. *(Translated to French)*
+Traditionally believed to have been composed by the sage Valmiki, the Ramayana is considered *(Translated to French)*
+an adi-kavya (first poem) in Sanskrit literature. The epic comprises around 24,000 verses *(Translated to French)*
+(mostly in the anushtubh meter) divided into seven books or kandas (Balakanda, *(Translated to French)*
+Ayodhyakanda,  *(Translated to French)*
+Aranyakanda,  *(Translated to French)*
+Kishkindhakanda,  *(Translated to French)*
+Sundarakanda,  *(Translated to French)*
+Yuddhakanda,  *(Translated to French)*
+and *(Translated to French)*
+Uttarakanda). This extensive narrative weaves together intricate plots, subplots, and detailed *(Translated to French)*
+character portrayals.The Ramayana belongs to the genre of Itihasa, which translates to *(Translated to French)*
+"history" or "so it was.". Ramayana was written before Lord Ram was born, and it is said that *(Translated to French)*
+eventsin Lord Ram's life took place in the same chronological order as depicted in the *(Translated to French)*
+Ramayana.[43] *(Translated to French)*
+
+[Page 48] Mahabharata *(Translated to French)*
+
+[Page 48] The Mahabharata stands alongside the Ramayana as one of the two colossal Sanskrit epics of *(Translated to French)*
+ancient India, holding an equally significant and arguably even more complex position in Indian *(Translated to French)*
+literature and culture. Attributed to the sage Vyasa, it is an encyclopedic work that encompasses *(Translated to French)*
+a vast array of narratives, philosophical discourses, ethical dilemmas, and social commentary, *(Translated to French)*
+making it a unique and profound contribution to world literature. Traditionally ascribed to the *(Translated to French)*
+sage Veda Vyasa, the Mahabharata is believed to have been compiled over a long period, with *(Translated to French)*
+additions and interpolations occurring over centuries. Its final form likely took shape around *(Translated to French)*
+the early centuries CE. *(Translated to French)*
+With over 100,000 verses divided into 18 parvas (books) and numerous sub-parvas, the *(Translated to French)*
+Mahabharata is one of the longest epic poems ever written.Its intricate narrative weaves *(Translated to French)*
+together the story of a dynastic struggle between two groups of cousins, the Pandavas and the *(Translated to French)*
+Kauravas, and their ultimate war. Despite its length and complexity, the Mahabharata exhibits *(Translated to French)*
+remarkable literary artistry. It features vivid characterizations, dramatic dialogues, powerful *(Translated to French)*
+descriptions of battles and landscapes, and profound explorations of human emotions and *(Translated to French)*
+motivations. *(Translated to French)*
+The Mahabharata is considered a repository of wisdom, offering insights into statecraft, social *(Translated to French)*
+organization, human psychology, and the cyclical nature of time. Its stories and teachings have *(Translated to French)*
+served as a guide for individuals and societies for centuries. The Mahabharata has been a *(Translated to French)*
+wellspring of inspiration for countless literary, dramatic, musical, and artistic creations across *(Translated to French)*
+India and Southeast Asia. [44] *(Translated to French)*
+
+[Page 49] 42 *(Translated to French)*
+
+[Page 49] Guru Granth Sahib *(Translated to French)*
+
+[Page 49] The Guru Granth Sahib, and the Gurbani (the sacred hymns within it), hold a unique and *(Translated to French)*
+revered position not just within Sikhism but also as a significant contribution to the vast and *(Translated to French)*
+diverse landscape of Indian literature. Viewing it through the lens of "Indian Literature" *(Translated to French)*
+Gurbani is primarily composed in poetic form, utilizing various meters and rhythmic structures *(Translated to French)*
+drawn from the prevalent North Indian classical music system of the time. The hymns are *(Translated to French)*
+organized into 31 main ragas (musical modes), with further subdivisions. This integration of *(Translated to French)*
+poetry and music elevates its literary quality and enhances its emotional and spiritual impact. *(Translated to French)*
+Unlike some earlier religious texts that were predominantly in Sanskrit, the Guru Granth Sahib *(Translated to French)*
+is written in a collection of vernacular languages spoken in North India during the medieval *(Translated to French)*
+period. These include Punjabi, Old Hindi, Braj Bhasha, and others, often infused with Persian *(Translated to French)*
+and Arabic influences. This made the spiritual wisdom accessible to a wider populace. *(Translated to French)*
+The language of Gurbani is often direct, yet deeply evocative, using metaphors, similes, and *(Translated to French)*
+imagery drawn from everyday life, nature, and the socio-cultural context of the time. This *(Translated to French)*
+creates a powerful connection with the reader/listener. *(Translated to French)*
+The Guru Granth Sahib and Gurbani are integral to Indian literature, not just as a religious *(Translated to French)*
+scripture but as a powerful and unique literary expression. Its poetic beauty, its synthesis of *(Translated to French)*
+diverse linguistic traditions, its inclusive spirit, and its profound philosophical and ethical *(Translated to French)*
+message make it a significant contribution to the literary and cultural heritage of India. It stands *(Translated to French)*
+as a testament to the rich tapestry of spiritual and literary voices that have shaped the Indian *(Translated to French)*
+subcontinent. [45] *(Translated to French)*
+
+[Page 50] INDIAN FASHION *(Translated to French)*
+
+[Page 50] Indian fashion, far beyond mere clothing, embodies a rich tapestry of artistry, heritage, and *(Translated to French)*
+cultural expression, firmly establishing itself as a significant art form. Here's a breakdown of *(Translated to French)*
+why Indian fashion deserves to be considered art: *(Translated to French)*
+
+[Page 50] 43 *(Translated to French)*
+
+[Page 50] Textiles as Canvas and Craftsmanship as Skill: *(Translated to French)*
+
+[Page 50] 1.Intricate Weaving and Dyeing:  *(Translated to French)*
+Traditional Indian textiles like silk, cotton, and various blends are not just fabrics; they are *(Translated to French)*
+meticulously crafted canvases. Techniques like Banarasi weaving, Kanjeevaram silk work, *(Translated to French)*
+Patola double ikat, and Bandhani tie-dye involve complex processes passed down through *(Translated to French)*
+generations. The skill and artistry of the weavers and dyers transform raw materials into *(Translated to French)*
+breathtaking visual narratives. *(Translated to French)*
+2.Embroidery as Ornamentation and Storytelling:  *(Translated to French)*
+Embroidery in India is an art form in itself. Different regions boast unique styles like *(Translated to French)*
+Chikankari, Phulkari, Kantha, and Zardozi, each with its own distinct stitches, motifs, and *(Translated to French)*
+historical significance. These embroideries are not just decorative; they often tell stories, *(Translated to French)*
+depict nature, or represent cultural beliefs. The precision, detail, and aesthetic sensibility *(Translated to French)*
+involved are akin to painting or sculpting. *(Translated to French)*
+3.Block Printing and Hand Painting:  *(Translated to French)*
+Techniques like Kalamkari, Bagh print, and Sanganeri printing showcase the artistic use of *(Translated to French)*
+natural dyes and hand-carved blocks or freehand painting. The patterns and motifs are *(Translated to French)*
+often inspired by nature, mythology, or local traditions, demonstrating a deep connection *(Translated to French)*
+between the craft and artistic expression. *(Translated to French)*
+
+[Page 50] Design as a Fusion of Tradition and Innovation: *(Translated to French)*
+
+[Page 50] 1.Preservation of Heritage:  *(Translated to French)*
+Many Indian designers see themselves as custodians of traditional crafts and textiles. They *(Translated to French)*
+work to preserve and promote these age-old techniques, ensuring their survival in the *(Translated to French)*
+modern world. Their designs often reinterpret traditional silhouettes and embellishments, *(Translated to French)*
+giving them contemporary relevance. *(Translated to French)*
+2.Experimentation with Form and Silhouette:  *(Translated to French)*
+While rooted in tradition, Indian fashion also embraces innovation. Designers experiment *(Translated to French)*
+with draping, layering, and unconventional silhouettes, pushing the boundaries of what *(Translated to French)*
+traditional Indian wear can be. This creative exploration of form is a hallmark of artistic *(Translated to French)*
+expression. *(Translated to French)*
+3.Color as a Language:  *(Translated to French)*
+India is renowned for its vibrant use of color. In Indian fashion, color is not merely *(Translated to French)*
+aesthetic; it carries symbolic meaning and evokes specific emotions. The skillful *(Translated to French)*
+combination and contrast of colors in textiles and ensembles demonstrate an artistic *(Translated to French)*
+understanding of visual impact. *(Translated to French)*
+
+[Page 51] 44 *(Translated to French)*
+
+[Page 51] Fashion as a Reflection of Culture and Identity: *(Translated to French)*
+
+[Page 51] 1.Regional Diversity:  *(Translated to French)*
+The vast cultural diversity of India is beautifully reflected in its regional clothing styles. *(Translated to French)*
+Each state has its unique textiles, weaves, embroideries, and ways of draping garments, *(Translated to French)*
+representing the local history, climate, and social customs. Fashion, in this sense, becomes a *(Translated to French)*
+wearable expression of regional identity and artistic tradition. *(Translated to French)*
+2. Social and Political Commentary:  *(Translated to French)*
+Like other art forms, Indian fashion can also be a medium for social and political *(Translated to French)*
+commentary. Designers may use their creations to address issues of sustainability, social *(Translated to French)*
+justice, or cultural identity, making their work more than just aesthetically pleasing. *(Translated to French)*
+3.Personal Expression:  *(Translated to French)*
+For the wearer, Indian fashion is a powerful tool for self-expression. The choice of fabric, *(Translated to French)*
+color, silhouette, and embellishment reflects individual taste, social status, and cultural *(Translated to French)*
+affiliation. It becomes a personal artistic statement. *(Translated to French)*
+
+[Page 51] The Role of Indian Designers as Artists: *(Translated to French)*
+
+[Page 51] 1.Conceptualization and Vision:  *(Translated to French)*
+Leading Indian fashion designers are not just tailors; they are artists with a distinct vision. *(Translated to French)*
+They conceptualize collections, drawing inspiration from diverse sources like history, *(Translated to French)*
+nature, art, and contemporary culture. Their creative process involves sketching, draping, *(Translated to French)*
+and experimenting with materials to bring their artistic ideas to life. *(Translated to French)*
+2. Collaboration with Artisans:  *(Translated to French)*
+Many designers actively collaborate with traditional artisans, recognizing their skill and *(Translated to French)*
+contributing to the preservation of craft. This partnership between designer and artisan *(Translated to French)*
+mirrors the relationship between an artist and their medium or collaborator. *(Translated to French)*
+3.Presentation as Performance Art:  *(Translated to French)*
+Fashion shows in India are often elaborate productions that go beyond simply displaying *(Translated to French)*
+clothes. They incorporate music, lighting, set design, and choreography to create an *(Translated to French)*
+immersive artistic experience that enhances the presentation of the garments. *(Translated to French)*
+
+[Page 51] Types of Fabrics found in India *(Translated to French)*
+
+[Page 51] India boasts a rich and diverse textile heritage, producing a wide array of silks and other fabrics *(Translated to French)*
+known for their unique characteristics, weaving techniques, and cultural significance.This list is *(Translated to French)*
+not exhaustive, as many other regional variations and specialized fabrics exist within India's *(Translated to French)*
+diverse textile landscape. The artistry and craftsmanship involved in creating these silks and *(Translated to French)*
+fabrics are integral to India's cultural identity and continue to be cherished globally. *(Translated to French)*
+
+[Page 51] Here's a list of fabrics: *(Translated to French)*
+
+[Page 51] Each region's unique climate, resources, cultural influences, and historical context have shaped *(Translated to French)*
+the development of its distinctive fabrics and weaving styles. [46] *(Translated to French)*
+
+[Page 52] 45 *(Translated to French)*
+
+[Page 52] 1.Mulberry Silk *(Translated to French)*
+2.Eri Silk (Ahimsa Silk/Endi Silk) *(Translated to French)*
+3.Tussar Silk (Tussah/Kosa Silk) *(Translated to French)*
+4.Baluchari silk *(Translated to French)*
+5.Murshidabad Silk *(Translated to French)*
+6.Dhakai Jamdani  *(Translated to French)*
+7.Muga Silk (Golden Silk) *(Translated to French)*
+8.Moirangphee *(Translated to French)*
+9.Banarasi Silk *(Translated to French)*
+10.Sambalpuri Silk *(Translated to French)*
+11.Bomkai Silk *(Translated to French)*
+12.Khandua Silk *(Translated to French)*
+13.Kanjeevaram Silk (Kanchipuram Silk) *(Translated to French)*
+14.Mysore Silk *(Translated to French)*
+15.Molakalmuru sarees  *(Translated to French)*
+16.Ilkal sarees *(Translated to French)*
+17.Chanderi Silk *(Translated to French)*
+18.Patola Silk *(Translated to French)*
+19.Raw Silk (Noil Silk) *(Translated to French)*
+20.Dupioni Silk *(Translated to French)*
+21.Bandhani *(Translated to French)*
+22.Kovilpatti Cotton *(Translated to French)*
+23.Phulkari *(Translated to French)*
+24.Cotton *(Translated to French)*
+25.Khadi *(Translated to French)*
+26.Mulmul (Muslin): *(Translated to French)*
+27.Cambric *(Translated to French)*
+28.Calico *(Translated to French)*
+29.Chintz *(Translated to French)*
+30.Katan, Organza, Georgette, and Shattir. *(Translated to French)*
+31.Chikankari *(Translated to French)*
+32.Madras Cotton *(Translated to French)*
+33.Sanganeri Cotton *(Translated to French)*
+34.Bagru Print Cotton *(Translated to French)*
+35.Paithani silk sarees *(Translated to French)*
+36.Kalamkari *(Translated to French)*
+37.Ajrakh *(Translated to French)*
+38.Pochampally Ikat silk *(Translated to French)*
+39.Uppada silk *(Translated to French)*
+40.Linen *(Translated to French)*
+41.Pashmina and Shahtoosh *(Translated to French)*
+42.Cashmere  *(Translated to French)*
+43.Jute  *(Translated to French)*
+44.Kasavu *(Translated to French)*
+
+[Page 53] INDIAN MUSIC & DANCE *(Translated to French)*
+
+[Page 53] India boasts a rich and diverse heritage of music and dance, deeply intertwined with its history, *(Translated to French)*
+culture, and spirituality. These art forms are not merely entertainment but are integral to social, *(Translated to French)*
+religious, and ceremonial life, varying significantly across the country's diverse regions. *(Translated to French)*
+
+[Page 53] Indian Music *(Translated to French)*
+
+[Page 53] Indian music can broadly be classified into classical and folk traditions, with various semi- *(Translated to French)*
+classical and popular forms also prevalent. *(Translated to French)*
+Classical Music: *(Translated to French)*
+
+[Page 53] Indian classical music has two primary traditions: *(Translated to French)*
+
+[Page 53] Hindustani Music: *(Translated to French)*
+1.Predominant in North India, it evolved with influences from Persian and Arabic music *(Translated to French)*
+during the Mughal period, blending with ancient Hindu musical traditions. Key aspects *(Translated to French)*
+include: *(Translated to French)*
+2.Raga: Melodic frameworks based on specific scales and emotional moods. *(Translated to French)*
+3.Tala: Rhythmic cycles that provide the framework for compositions and improvisations. *(Translated to French)*
+4.Improvisation: A crucial element, allowing musicians to explore and expand upon the raga *(Translated to French)*
+and tala. *(Translated to French)*
+5.Forms: Dhrupad, Khyal, Thumri, Tappa, Tarana, and Ghazal are some prominent vocal *(Translated to French)*
+and instrumental forms. *(Translated to French)*
+6.Gharana: A system of musical lineage and style passed down through generations. *(Translated to French)*
+Carnatic Music:  *(Translated to French)*
+Predominant in South India, it is considered more rooted in ancient Hindu traditions with less *(Translated to French)*
+external influence. Key aspects include: *(Translated to French)*
+
+[Page 53] 1.Raga: Similar to Hindustani music but with distinct scales and characteristics. *(Translated to French)*
+2.Tala: A complex rhythmic system. *(Translated to French)*
+3.Compositions: A significant emphasis on pre-composed forms like Kriti, Varnam, and *(Translated to French)*
+Tillana. *(Translated to French)*
+4.Improvisation: While present, it often follows structured pathways within the compositions. *(Translated to French)*
+Folk Music: *(Translated to French)*
+India's vast cultural diversity is reflected in its numerous folk music traditions, each unique to a *(Translated to French)*
+specific region, community, or social occasion. These forms often accompany dances, rituals, *(Translated to French)*
+and storytelling, using local languages and instruments. Examples include: *(Translated to French)*
+
+[Page 53] 1.Bhangra (Punjab): Energetic and celebratory music and dance form associated with the *(Translated to French)*
+harvest festival. *(Translated to French)*
+2.Garba and Dandiya (Gujarat): Rhythmic music and dance performed during the Navaratri *(Translated to French)*
+festival. *(Translated to French)*
+3.Lavani (Maharashtra): A vibrant folk genre with energetic dance and often romantic or *(Translated to French)*
+social themes. *(Translated to French)*
+4.Baul Sangeet (West Bengal): Mystical songs of wandering minstrels, blending devotional *(Translated to French)*
+and philosophical themes. *(Translated to French)*
+5.Bihu Geets (Assam): Lively songs associated with the Bihu festival. *(Translated to French)*
+
+[Page 53] 46 *(Translated to French)*
+
+[Page 54] Semi - classical music: *(Translated to French)*
+These forms bridge the gap between classical and folk music, often incorporating elements of *(Translated to French)*
+both. Examples include: *(Translated to French)*
+
+[Page 54] Thumri: A lyrical and expressive vocal genre in Hindustani music. *(Translated to French)*
+Ghazal: Poetic songs often expressing love, loss, and philosophical themes, with roots in *(Translated to French)*
+Persian and Arabic traditions. *(Translated to French)*
+Bhajan: Devotional songs. *(Translated to French)*
+Qawwali: Sufi devotional music. *(Translated to French)*
+
+[Page 54] Indian Dance: *(Translated to French)*
+
+[Page 54] Like music, Indian dance has classical and folk forms, deeply rooted in religious and cultural *(Translated to French)*
+traditions. The Sangeet Natak Academy recognizes eight classical dance forms, although other *(Translated to French)*
+sources may include more: *(Translated to French)*
+
+[Page 54] Bharatanatyam (Tamil Nadu): Known for its intricate footwork, expressive hand gestures *(Translated to French)*
+(mudras), and storytelling (abhinaya). It has roots in temple dances. *(Translated to French)*
+Kathak (Uttar Pradesh): Characterized by rapid footwork, spins (chakkars), and rhythmic *(Translated to French)*
+patterns, with influences from both Hindu and Mughal traditions. The word "Kathak" *(Translated to French)*
+comes from "katha," meaning "story." *(Translated to French)*
+Kathakali (Kerala): A dramatic dance-theatre form with elaborate costumes, makeup, and *(Translated to French)*
+powerful storytelling, primarily based on epics. *(Translated to French)*
+Kuchipudi (Andhra Pradesh & Telangana): A vibrant dance form with fast tempos, intricate *(Translated to French)*
+movements, and often includes singing by the dancers. *(Translated to French)*
+Odissi (Odisha): Graceful and lyrical, inspired by temple sculptures and devotional themes, *(Translated to French)*
+particularly the love of Radha and Krishna. *(Translated to French)*
+Manipuri (Manipur): Known for its gentle and flowing movements, graceful costumes, and *(Translated to French)*
+narrative themes often centered around Vaishnavism. Dancers often do not make direct eye *(Translated to French)*
+contact with the audience. *(Translated to French)*
+Mohiniyattam (Kerala): A lyrical and feminine dance form with swaying movements, *(Translated to French)*
+drawing its name from "Mohini," the enchantress avatar of Vishnu. *(Translated to French)*
+Sattriya (Assam): A dance form with religious and theatrical elements, traditionally *(Translated to French)*
+performed by monks in monasteries. *(Translated to French)*
+
+[Page 54] 47 *(Translated to French)*
+
+[Page 54] Folk Dance: *(Translated to French)*
+Each region in India has its own vibrant folk dance traditions, often performed during festivals, *(Translated to French)*
+harvests, weddings, and other social occasions. These dances are diverse in their movements, *(Translated to French)*
+costumes, and accompanying music. Examples include: *(Translated to French)*
+
+[Page 54] Giddha (Punjab): A lively and energetic folk dance performed by women. *(Translated to French)*
+Raas Leela (Uttar Pradesh, Gujarat): Dances depicting the stories of Krishna. *(Translated to French)*
+Bihu Dance (Assam): Energetic dances performed during the Bihu festival. *(Translated to French)*
+Garba and Dandiya Raas (Gujarat): Circular dances performed during Navaratri. *(Translated to French)*
+Yakshagana (Karnataka): A traditional theatre form with elaborate costumes, music, and *(Translated to French)*
+dance. *(Translated to French)*
+
+[Page 55] 48 *(Translated to French)*
+
+[Page 55] TABLE OF FIGURES *(Translated to French)*
+
+[Page 56] 49 *(Translated to French)*
+
+[Page 57] 50 *(Translated to French)*
+
+[Page 58] 51 *(Translated to French)*
+
+[Page 59] 52 *(Translated to French)*
+
+[Page 60] 53 *(Translated to French)*
+
+[Page 61] 54 *(Translated to French)*
+
+[Page 62] 55 *(Translated to French)*
+
+[Page 63] 56 *(Translated to French)*
+
+[Page 64] 57 *(Translated to French)*
+
+[Page 65] 58 *(Translated to French)*
+
+[Page 66] 59 *(Translated to French)*
+
+[Page 67] 60 *(Translated to French)*
+
+[Page 68] 61 *(Translated to French)*
+
+[Page 69] 62 *(Translated to French)*
+
+[Page 70] 63 *(Translated to French)*
+
+[Page 71] REFERENCES *(Translated to French)*
+
+[Page 71] [1] https://en.wikipedia.org/wiki/Indian_painting *(Translated to French)*
+[2] https://www.britannica.com/art/South-Asian-arts/Indian-sculpture#ref532999 *(Translated to French)*
+[3] https://en.wikipedia.org/wiki/Theatre_of_India *(Translated to French)*
+[4] https://en.wikipedia.org/wiki/Cinema_of_India *(Translated to French)*
+[5] https://en.wikipedia.org/wiki/Modern_Indian_painting *(Translated to French)*
+[6] Book of ‘Panoramic Indian Painting’ (Vishal Publishing Co.) *(Translated to French)*
+[7] https://en.wikipedia.org/wiki/Cave_paintings_in_India *(Translated to French)*
+[8] Book of ‘History & Civics’ - VI Edition (Rachna Sagar Publications) *(Translated to French)*
+[9] https://arsartisticadventureofmankind.wordpress.com/2019/02/26/art-of-medieval-india-painting/ *(Translated to French)*
+[10] https://incarnateword.in *(Translated to French)*
+[11] https://www.tandfonline.com/doi/full/10.1080/09548963.2024.2436569?src=exp-la *(Translated to French)*
+[12] J C Harle, The Art and Architecture of the Indian Subcontinent, Penguin Books, New York, 1990.  *(Translated to French)*
+[13] Niharranjan Ray, Maurya and Shunga Art, Indian Studies, Calcutta, 1965.  *(Translated to French)*
+[14] Susan Huntington, The Art of Ancient India: Buddhist, Hindu, Jain, Weather Hill, New York, 1985.  *(Translated to French)*
+[15] T S Maxwell, Gods of Asia: Text, Image and Meaning, Oxford University Press, New Delhi, 1996.  *(Translated to French)*
+[16] V S Agarwala, Indian Art, Prithvi Prakashan, Varanasi, 1965.  *(Translated to French)*
+[17] Cass, C. (2002). Grand Illusions, Contemporary Interior Murals, Oxford. Phaidon Press.  *(Translated to French)*
+[18] Freedberg, D., & Vries, J.V (1991). Art in history, History in Art.  *(Translated to French)*
+[19] Golan, R. (2009). MuralNomad The Paradox of Wall Painting, Europe 1927-1957.  *(Translated to French)*
+[20] Seligman, P. (1987). Painting Murals, Images, Ideas and Techniques, North America in 1988.  *(Translated to French)*
+[21] https://pwonlyias.com/ *(Translated to French)*
+[22] https://gosharpener.com/blogs/576113/Exploring-The-History-Of-Indian-Painting-From-Ancient-To- *(Translated to French)*
+Contemporary?lang=en_us *(Translated to French)*
+[23] https://en.wikipedia.org/wiki/Ajanta_Caves *(Translated to French)*
+[24] https://en.wikipedia.org/wiki/Ellora_Caves *(Translated to French)*
+[25] The Ancient Monuments and Archaeological Sites and Remains (Amendment and Validation Act), *(Translated to French)*
+2010  *(Translated to French)*
+[26] https://asi.nic.in/alphabetical-list-of-monuments/  *(Translated to French)*
+[27] https://en.wikipedia.org/wiki/Somnath_temple# *(Translated to French)*
+[28] https://timesofindia.indiatimes.com/etimes/trending/ *(Translated to French)*
+[29] https://www.gujarattourism.com/saurashtra/devbhoomi-dwarka/dwarkadhish-temple.html *(Translated to French)*
+[30] https://en.wikipedia.org/wiki/Dwarka *(Translated to French)*
+[31] https://www.savaari.com/blog/the-mystery-behind-dwarka-underwater-city/ *(Translated to French)*
+[32] https://en.wikipedia.org/wiki/Amber_Fort# *(Translated to French)*
+[33] https://en.m.wikipedia.org/wiki/Theatre_of_India *(Translated to French)*
+[34] https://en.m.wikipedia.org/wiki/Cinema_of_India *(Translated to French)*
+[35] https://en.m.wikipedia.org/wiki/Modern_Indian_painting *(Translated to French)*
+[36] https://en.m.wikipedia.org/wiki/Vedas *(Translated to French)*
+[37] https://en.m.wikipedia.org/wiki/Indian_epic_poetry *(Translated to French)*
+[38] https://en.m.wikipedia.org/wiki/Sanskrit_literature *(Translated to French)*
+[39] https://en.m.wikipedia.org/wiki/Ancient_Meitei_literature *(Translated to French)*
+
+[Page 71] 64 *(Translated to French)*
+
+[Page 72] [40] https://en.m.wikipedia.org/wiki/Pali_Canon *(Translated to French)*
+[41] https://en.m.wikipedia.org/wiki/Pali_literature *(Translated to French)*
+[42] https://en.m.wikipedia.org/wiki/Sangam_literature *(Translated to French)*
+[43] https://scoonews.com/news/ *(Translated to French)*
+[44] https://www.britannica.com/topic/Mahabharata *(Translated to French)*
+[45] https://dvnetwork.org/page/guru-granth-sahib-the-eternal-guru-of-sikhism?hl=en-GB *(Translated to French)*
+[46] Book of "Textiles of India" by Krishna Riboud *(Translated to French)*
+[47] Book of "Costumes and Textiles of India" by Jamila Brijbhushan *(Translated to French)*
+
+[Page 72] 65 *(Translated to French)*

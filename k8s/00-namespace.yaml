@@ -1,0 +1,37 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: cognidoc-prod
+  labels:
+    environment: production
+    app.kubernetes.io/name: cognidoc-enterprise
+    app.kubernetes.io/part-of: ai-research-platform
+---
+apiVersion: v1
+kind: ResourceQuota
+metadata:
+  name: cognidoc-compute-quota
+  namespace: cognidoc-prod
+spec:
+  hard:
+    requests.cpu: "32"
+    requests.memory: 64Gi
+    limits.cpu: "64"
+    limits.memory: 128Gi
+    pods: "100"
+    persistentvolumeclaims: "20"
+---
+apiVersion: v1
+kind: LimitRange
+metadata:
+  name: cognidoc-default-limits
+  namespace: cognidoc-prod
+spec:
+  limits:
+    - default:
+        cpu: "1000m"
+        memory: "2Gi"
+      defaultRequest:
+        cpu: "250m"
+        memory: "512Mi"
+      type: Container

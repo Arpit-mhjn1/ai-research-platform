@@ -1,0 +1,32 @@
+# Node/Frontend
+node_modules/
+.next/
+out/
+build/
+.env*.local
+.env
+
+# Python/Backend
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+*.sqlite3
+*.db
+backend/cognidoc_local.db
+storage/
+models--*
+
+# OS/Editor
+.DS_Store
+.vscode/
+.idea/
+Thumbs.db
+
+# Docker
+docker-compose.override.yml
