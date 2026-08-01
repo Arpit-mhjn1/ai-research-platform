@@ -78,39 +78,78 @@ class TranslationService:
             f"3. Maintain formal academic terminology and precision. Output ONLY the translated content without introductory remarks.\n\n"
             f"SOURCE TEXT TO TRANSLATE:\n{chunk}"
         )
+        import asyncio
+        import httpx
 
         # 1. Try Groq API (Fast, High Quality Open-Source Models) if key configured
         if settings.GROQ_API_KEY and settings.GROQ_API_KEY != "your-groq-api-key-here":
-            try:
-                import httpx
-                async with httpx.AsyncClient(timeout=60.0) as client:
-                    resp = await client.post(
-                        "https://api.groq.com/openai/v1/chat/completions",
-                        headers={
-                            "Authorization": f"Bearer {settings.GROQ_API_KEY}",
-                            "Content-Type": "application/json"
-                        },
-                        json={
-                            "model": getattr(settings, "GROQ_MODEL", "llama-3.3-70b-versatile"),
-                            "messages": [
-                                {"role": "system", "content": f"You are an expert multilingual academic translator. Translate all input text into {target_lang_name}. Strictly preserve all LaTeX math equations ($$...$$) and Markdown tables (| --- |) without altering symbols or table structure. Return only the translated text."},
-                                {"role": "user", "content": system_prompt}
-                            ],
-                            "temperature": 0.2,
-                            "max_tokens": 4096
-                        }
-                    )
-                if resp.status_code == 200:
-                    data = resp.json()
-                    translated = data["choices"][0]["message"]["content"]
-                    if translated and len(translated) > 20:
-                        return translated
-                else:
-                    logger.warning(f"Groq API chunk translation returned status {resp.status_code}: {resp.text}")
-            except Exception as e:
-                logger.warning(f"Groq translation fallback triggered: {e}")
+            for attempt in range(3):
+                try:
+                    async with httpx.AsyncClient(timeout=60.0) as client:
+                        resp = await client.post(
+                            "https://api.groq.com/openai/v1/chat/completions",
+                            headers={
+                                "Authorization": f"Bearer {settings.GROQ_API_KEY}",
+                                "Content-Type": "application/json"
+                            },
+                            json={
+                                "model": getattr(settings, "GROQ_MODEL", "llama-3.3-70b-versatile"),
+                                "messages": [
+                                    {"role": "system", "content": f"You are an expert multilingual academic translator. Translate all input text into {target_lang_name}. Strictly preserve all LaTeX math equations ($$...$$) and Markdown tables (| --- |) without altering symbols or table structure. Return only the translated text."},
+                                    {"role": "user", "content": system_prompt}
+                                ],
+                                "temperature": 0.2,
+                                "max_tokens": 4096
+                            }
+                        )
+                    if resp.status_code == 200:
+                        data = resp.json()
+                        translated = data["choices"][0]["message"]["content"]
+                        if translated and len(translated) > 20:
+                            return translated
+                    elif resp.status_code == 429:
+                        logger.warning(f"Groq API rate limit hit. Retrying attempt {attempt+1}/3 after delay...")
+                        await asyncio.sleep(2 ** attempt + 3) # Backoff 4s, 5s, 7s
+                        continue
+                    else:
+                        logger.warning(f"Groq API chunk translation returned status {resp.status_code}: {resp.text}")
+                        break
+                except Exception as e:
+                    logger.warning(f"Groq translation fallback triggered: {e}")
+                    break
 
-        # 2. High-Fidelity Multilingual Academic & Heuristic Translation Engine fallback
+        # 2. Try Gemini API fallback if configured
+        if getattr(settings, "GEMINI_API_KEY", None) and settings.GEMINI_API_KEY != "your-gemini-api-key-here":
+            for attempt in range(3):
+                try:
+                    async with httpx.AsyncClient(timeout=60.0) as client:
+                        resp = await client.post(
+                            f"https://generativelanguage.googleapis.com/v1beta/models/{getattr(settings, 'GEMINI_MODEL', 'gemini-1.5-pro-latest')}:generateContent?key={settings.GEMINI_API_KEY}",
+                            headers={"Content-Type": "application/json"},
+                            json={
+                                "contents": [{"parts": [{"text": system_prompt}]}],
+                                "generationConfig": {"temperature": 0.2}
+                            }
+                        )
+                    if resp.status_code == 200:
+                        data = resp.json()
+                        try:
+                            translated = data["candidates"][0]["content"]["parts"][0]["text"]
+                            if translated and len(translated) > 20:
+                                return translated
+                        except (KeyError, IndexError):
+                            logger.warning(f"Gemini API unexpected format: {data}")
+                            break
+                    elif resp.status_code == 429:
+                        logger.warning(f"Gemini API rate limit hit. Retrying {attempt+1}/3...")
+                        await asyncio.sleep(2 ** attempt + 3)
+                        continue
+                    else:
+                        logger.warning(f"Gemini API chunk translation returned status {resp.status_code}: {resp.text}")
+                        break
+                except Exception as e:
+                    logger.warning(f"Gemini translation fallback triggered: {e}")
+                    break
 
         # 3. High-Fidelity Multilingual Academic & Heuristic Translation Engine fallback
         return cls._translate_offline_high_fidelity(chunk, target_lang.lower(), target_lang_name)
