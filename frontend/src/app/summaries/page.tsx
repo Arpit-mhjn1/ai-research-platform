@@ -106,9 +106,9 @@ export default function SummariesPage() {
   return (
     <div className="space-y-8 max-w-7xl mx-auto">
       {/* Header Banner */}
-      <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-4 border-b border-white/10 pb-6">
+      <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-4 border-b border-black/10 dark:border-white/10 pb-6">
         <div>
-          <h1 className="text-2xl font-bold tracking-tight text-white flex items-center gap-2">
+          <h1 className="text-2xl font-bold tracking-tight text-slate-800 dark:text-white flex items-center gap-2">
             <Sparkles className="h-6 w-6 text-primary" /> Multi-Modal Document Summarizer
           </h1>
           <p className="text-sm text-muted-foreground mt-1">
@@ -118,9 +118,9 @@ export default function SummariesPage() {
       </div>
 
       {!activeDoc ? (
-        <div className="rounded-3xl border border-white/10 glass-panel p-16 text-center flex flex-col items-center gap-3">
+        <div className="rounded-3xl border border-black/10 dark:border-white/10 glass-panel p-16 text-center flex flex-col items-center gap-3">
           <FileText className="h-12 w-12 text-muted-foreground/40" />
-          <p className="text-base font-semibold text-white">No research document selected</p>
+          <p className="text-base font-semibold text-slate-800 dark:text-white">No research document selected</p>
           <p className="text-xs text-muted-foreground max-w-sm">
             Choose a document from the sidebar or upload a new paper inside the dashboard to unlock 8 summary modes.
           </p>
@@ -129,7 +129,7 @@ export default function SummariesPage() {
         <div className="grid grid-cols-1 lg:grid-cols-4 gap-6">
           {/* LEFT: Mode Selection Sidebar */}
           <div className="lg:col-span-1 space-y-4">
-            <div className="rounded-2xl border border-white/10 glass-card p-4 space-y-3">
+            <div className="rounded-2xl border border-black/10 dark:border-white/10 glass-card p-4 space-y-3">
               <p className="text-xs font-bold uppercase tracking-wider text-muted-foreground">Select Summary Mode</p>
               
               <div className="space-y-1.5">
@@ -144,7 +144,7 @@ export default function SummariesPage() {
                       className={`w-full flex items-center justify-between rounded-xl px-3 py-2.5 text-xs font-semibold transition ${
                         isSelected
                           ? "bg-primary text-white shadow-lg shadow-primary/20"
-                          : "text-muted-foreground hover:bg-white/5 hover:text-white"
+                          : "text-muted-foreground hover:bg-black/5 dark:hover:bg-white/5 hover:text-slate-900 dark:hover:text-white"
                       }`}
                     >
                       <div className="flex items-center gap-2.5">
@@ -154,7 +154,7 @@ export default function SummariesPage() {
                       {exists && (
                         <span
                           className={`rounded px-1.5 py-0.5 text-[9px] font-bold ${
-                            isSelected ? "bg-white/20 text-white" : "bg-emerald-500/20 text-emerald-300 border border-emerald-500/30"
+                            isSelected ? "bg-white/20 text-white" : "bg-emerald-500/20 text-emerald-600 dark:text-emerald-300 border border-emerald-500/30"
                           }`}
                         >
                           Ready
@@ -166,14 +166,14 @@ export default function SummariesPage() {
               </div>
 
               {/* Custom instructions box */}
-              <div className="pt-3 border-t border-white/10 space-y-2">
-                <label className="block text-[11px] font-semibold text-white/80">Custom Focus Prompt (Optional)</label>
+              <div className="pt-3 border-t border-black/10 dark:border-white/10 space-y-2">
+                <label className="block text-[11px] font-semibold text-slate-700 dark:text-white/80">Custom Focus Prompt (Optional)</label>
                 <textarea
                   rows={2}
                   value={customInstructions}
                   onChange={(e) => setCustomInstructions(e.target.value)}
                   placeholder="e.g., 'Emphasize mathematical proofs' or 'Focus on hardware specs'"
-                  className="w-full rounded-xl glass-input p-2.5 text-xs text-white placeholder:text-muted-foreground focus:outline-none resize-none"
+                  className="w-full rounded-xl glass-input p-2.5 text-xs text-slate-800 dark:text-white placeholder:text-muted-foreground focus:outline-none resize-none bg-transparent"
                 />
               </div>
 
@@ -197,9 +197,9 @@ export default function SummariesPage() {
 
           {/* RIGHT: Summary Display Card */}
           <div className="lg:col-span-3">
-            <div className="rounded-3xl border border-white/15 glass-panel p-6 sm:p-8 min-h-[500px] flex flex-col justify-between shadow-2xl">
+            <div className="rounded-3xl border border-black/10 dark:border-white/15 glass-panel p-6 sm:p-8 min-h-[500px] flex flex-col justify-between shadow-2xl">
               <div>
-                <div className="flex items-center justify-between border-b border-white/10 pb-4 mb-6">
+                <div className="flex items-center justify-between border-b border-black/10 dark:border-white/10 pb-4 mb-6">
                   <div>
                     <h2 className="text-lg font-bold text-slate-800 dark:text-white flex items-center gap-2">
                       {summaryTypes.find((t) => t.id === selectedType)?.label}
@@ -246,7 +246,7 @@ export default function SummariesPage() {
               </div>
 
               {currentSummary && (
-                <div className="mt-8 pt-4 border-t border-white/10 flex items-center justify-between text-[11px] text-muted-foreground">
+                <div className="mt-8 pt-4 border-t border-black/10 dark:border-white/10 flex items-center justify-between text-[11px] text-muted-foreground">
                   <span>Generated for: <strong className="text-slate-800 dark:text-white">{activeDoc.title}</strong></span>
                   <span>Synthesized at: {formatDate(currentSummary.created_at)}</span>
                 </div>
