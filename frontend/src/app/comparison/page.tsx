@@ -157,9 +157,17 @@ export default function ComparisonPage() {
             </div>
 
             <div className="flex items-center justify-center">
-              <div className="flex h-10 w-10 items-center justify-center rounded-full bg-primary/20 border border-primary/30 text-primary">
+              <button 
+                onClick={() => {
+                  const temp = docAId;
+                  setDocAId(docBId);
+                  setDocBId(temp);
+                }}
+                title="Swap Documents"
+                className="flex h-10 w-10 items-center justify-center rounded-full bg-primary/20 border border-primary/30 text-primary hover:bg-primary/30 hover:scale-105 transition-all cursor-pointer"
+              >
                 <ArrowRightLeft className="h-5 w-5" />
-              </div>
+              </button>
             </div>
 
             <div className="md:col-span-2 space-y-1.5">

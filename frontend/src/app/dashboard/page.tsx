@@ -157,7 +157,7 @@ export default function DashboardPage() {
           </p>
         </div>
 
-        <label className="cursor-pointer rounded-xl bg-gradient-to-r from-primary to-blue-600 px-6 py-2.5 text-xs font-semibold text-white shadow-lg shadow-primary/25 transition hover:opacity-90">
+        <label className="cursor-pointer rounded-xl bg-gradient-to-r from-primary to-purple-600 px-6 py-2.5 text-xs font-semibold text-white shadow-lg shadow-primary/25 transition hover:opacity-90">
           <span>Select Document to Upload</span>
           <input
             type="file"
