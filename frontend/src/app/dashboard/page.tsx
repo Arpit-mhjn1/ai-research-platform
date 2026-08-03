@@ -111,7 +111,7 @@ export default function DashboardPage() {
       {/* Header Banner */}
       <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-4 border-b border-white/10 pb-6">
         <div>
-          <h1 className="text-2xl font-bold tracking-tight text-white flex items-center gap-2">
+          <h1 className="text-2xl font-bold tracking-tight text-slate-900 dark:text-white flex items-center gap-2">
             <FolderOpen className="h-6 w-6 text-primary" /> Research Repository & Ingestion Hub
           </h1>
           <p className="text-sm text-muted-foreground mt-1">
@@ -148,7 +148,7 @@ export default function DashboardPage() {
         </div>
 
         <div className="space-y-1 max-w-md">
-          <p className="text-base font-semibold text-white">
+          <p className="text-base font-semibold text-slate-900 dark:text-white">
             {uploading ? "Ingesting & Semantic Vectorizing Document..." : "Drag & drop research paper here, or browse"}
           </p>
           <p className="text-xs text-muted-foreground">
@@ -260,7 +260,7 @@ export default function DashboardPage() {
                   </div>
 
                   {/* Quick Actions Footer */}
-                  <div className="mt-6 pt-4 border-t border-white/10 flex items-center justify-between text-xs">
+                  <div className="mt-6 pt-4 border-t border-slate-200 dark:border-white/10 flex items-center justify-between text-xs">
                     <span className="text-[11px] text-muted-foreground">{formatDate(doc.created_at)}</span>
                     
                     <div className="flex items-center gap-1.5">
