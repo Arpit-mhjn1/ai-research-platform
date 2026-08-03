@@ -9,6 +9,7 @@ interface AppState {
   targetCitationPage: number | null;
   theme: "dark" | "light";
   isMobileSidebarOpen: boolean;
+  isSidebarCollapsed: boolean;
   
   // Actions
   setAuth: (user: User | null, token: string | null) => void;
@@ -18,6 +19,7 @@ interface AppState {
   setTargetCitationPage: (page: number | null) => void;
   toggleTheme: () => void;
   setMobileSidebarOpen: (isOpen: boolean) => void;
+  setSidebarCollapsed: (isCollapsed: boolean) => void;
 }
 
 export const useAppStore = create<AppState>((set) => ({
@@ -28,6 +30,7 @@ export const useAppStore = create<AppState>((set) => ({
   targetCitationPage: null,
   theme: "light",
   isMobileSidebarOpen: false,
+  isSidebarCollapsed: false,
 
   setAuth: (user, token) => {
     if (typeof window !== "undefined") {
@@ -65,4 +68,5 @@ export const useAppStore = create<AppState>((set) => ({
     }),
 
   setMobileSidebarOpen: (isOpen) => set({ isMobileSidebarOpen: isOpen }),
+  setSidebarCollapsed: (isCollapsed) => set({ isSidebarCollapsed: isCollapsed }),
 }));
