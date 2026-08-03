@@ -73,13 +73,13 @@ export function GlobalSearchModal() {
     <>
       <button
         onClick={() => setIsOpen(true)}
-        className="flex items-center justify-between w-64 rounded-xl border border-white/15 bg-white/5 px-3 py-1.5 text-xs text-muted-foreground transition hover:bg-white/10 hover:border-white/25 focus:outline-none"
+        className="flex items-center justify-center md:justify-between w-10 md:w-64 rounded-xl border border-white/15 bg-white/5 md:px-3 py-1.5 text-xs text-muted-foreground transition hover:bg-white/10 hover:border-white/25 focus:outline-none"
       >
         <span className="flex items-center gap-2">
-          <Search className="h-3.5 w-3.5 text-primary" />
-          <span>Search documents across corpus...</span>
+          <Search className="h-4 w-4 md:h-3.5 md:w-3.5 text-primary" />
+          <span className="hidden md:inline">Search documents...</span>
         </span>
-        <kbd className="rounded bg-white/10 px-1.5 py-0.5 text-[10px] font-semibold text-white/70">Ctrl+K</kbd>
+        <kbd className="hidden md:inline rounded bg-white/10 px-1.5 py-0.5 text-[10px] font-semibold text-slate-800 dark:text-white/70">Ctrl+K</kbd>
       </button>
 
       <Modal isOpen={isOpen} onClose={() => setIsOpen(false)} title="Global Semantic Document Search" maxWidth="2xl">
