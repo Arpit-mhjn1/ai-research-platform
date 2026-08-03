@@ -23,36 +23,42 @@ export default function LandingPage() {
       title: "Split-Screen RAG & Citation Jump",
       desc: "Interactive React-PDF viewer side-by-side with SSE streaming chat. Click any citation pill ([Page 4]) to flip directly to the exact page and highlight the cited evidence.",
       badge: "Flagship Feature",
+      href: "/chat",
     },
     {
       icon: Quote,
       title: "Automated Bibliographic & DOI Engine",
       desc: "Instant SciSpacy & CrossRef API metadata verification. Export clean APA, MLA, IEEE, and BibTeX citations across multi-paper datasets.",
       badge: "CrossRef Verified",
+      href: "/citations",
     },
     {
       icon: Presentation,
       title: "AI Presentation Deck Studio",
       desc: "Convert dense academic papers into structured, high-impact slide decks. Preview live using our Reveal.js engine or download compiled .PPTX PowerPoint files.",
       badge: "PPTX Export",
+      href: "/presentations",
     },
     {
       icon: GitCompare,
       title: "Multi-Document Comparative Synthesis",
       desc: "Compare two papers side-by-side. Uncover architectural divergences, shared empirical benchmarks, and contradictory claims in structured matrix tables.",
       badge: "Side-by-Side Lab",
+      href: "/comparison",
     },
     {
       icon: ShieldCheck,
       title: "AI Content & Linguistic Verification",
       desc: "Statistical Perplexity and Burstiness dials powered by RoBERTa heuristics to distinguish human academic writing from LLM generation.",
       badge: "Linguistic Lab",
+      href: "/ai-detection",
     },
     {
       icon: Languages,
       title: "Equation-Preserving Scientific Translator",
       desc: "Translate technical papers across 10 languages without breaking LaTeX mathematical equations ($...$) or Markdown table grids.",
       badge: "10 Languages",
+      href: "/translation",
     },
   ];
 
@@ -112,8 +118,9 @@ export default function LandingPage() {
           {features.map((feat, i) => {
             const Icon = feat.icon;
             return (
-              <div
+              <Link
                 key={i}
+                href={feat.href}
                 className="group relative rounded-3xl border border-white/10 glass-card p-6 sm:p-8 transition hover:border-primary/50 flex flex-col justify-between"
               >
                 <div>
@@ -133,7 +140,7 @@ export default function LandingPage() {
                   <span>Explore in Dashboard</span>
                   <ArrowRight className="h-3.5 w-3.5 group-hover:translate-x-1 transition" />
                 </div>
-              </div>
+              </Link>
             );
           })}
         </div>
