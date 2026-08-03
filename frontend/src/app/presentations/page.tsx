@@ -252,7 +252,7 @@ export default function PresentationsPage() {
               <button
                 onClick={() => setSelectedTheme("corporate_light")}
                 className={`rounded-lg px-3 py-1.5 text-xs font-semibold transition ${
-                  selectedTheme === "corporate_light" ? "bg-transparent border border-primary text-primary shadow-sm" : "text-muted-foreground hover:text-slate-900 dark:hover:text-white"
+                  selectedTheme === "corporate_light" ? "bg-transparent border border-primary text-primary dark:text-white shadow-sm" : "text-muted-foreground hover:text-slate-900 dark:hover:text-white"
                 }`}
               >
                 Corporate Light
