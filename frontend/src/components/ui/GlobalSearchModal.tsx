@@ -91,7 +91,7 @@ export function GlobalSearchModal() {
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder="Ask natural questions across all papers (e.g., 'What methodology achieved top accuracy?')"
-              className="w-full rounded-xl glass-input pl-11 pr-4 py-3 text-sm text-white placeholder:text-muted-foreground focus:outline-none"
+              className="w-full rounded-xl glass-input pl-11 pr-4 py-3 text-sm text-foreground placeholder:text-muted-foreground focus:outline-none"
               autoFocus
             />
             {loading && <img src="/Loading.png" alt="Loading..." className="h-4 w-4 object-contain animate-heartbeat inline-block mr-1.5" />}

@@ -48,8 +48,8 @@ export function Modal({ isOpen, onClose, title, children, maxWidth = "lg" }: Mod
             transition={{ type: "spring", duration: 0.35, bounce: 0.15 }}
             className={`relative w-full ${maxWClass} glass-panel overflow-hidden rounded-2xl border border-white/15 p-6 shadow-2xl z-10`}
           >
-            <div className="flex items-center justify-between pb-4 border-b border-white/10">
-              <h3 className="text-lg font-semibold tracking-tight text-white">{title}</h3>
+            <div className="flex items-center justify-between pb-4 border-b border-border">
+              <h3 className="text-lg font-semibold tracking-tight text-foreground">{title}</h3>
               <button
                 onClick={onClose}
                 className="rounded-lg p-1.5 text-muted-foreground transition hover:bg-white/10 hover:text-white"
