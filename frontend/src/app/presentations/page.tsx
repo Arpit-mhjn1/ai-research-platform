@@ -262,7 +262,7 @@ export default function PresentationsPage() {
             <button
               onClick={handleGenerateDeck}
               disabled={generating}
-              className="flex items-center gap-2 rounded-xl bg-gradient-to-r from-primary to-blue-600 px-5 py-2.5 text-xs font-semibold text-white shadow-lg shadow-primary/25 transition hover:opacity-90 disabled:opacity-50 shrink-0"
+              className="flex items-center gap-2 rounded-xl bg-gradient-to-r from-[#300039] via-[#5d429f] to-purple-500 px-5 py-2.5 text-xs font-semibold text-white shadow-lg shadow-[#5d429f]/30 transition hover:opacity-90 disabled:opacity-50 shrink-0"
             >
               {generating ? (
                 <>
