@@ -40,7 +40,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <Navbar />
               <div className="flex flex-1">
                 <Sidebar />
-                <main className="flex-1 overflow-x-hidden p-6 sm:p-8">{children}</main>
+                <main className="flex flex-1 flex-col overflow-x-hidden p-6 sm:p-8">
+                  <div className="flex-1">{children}</div>
+                  <footer className="mt-12 border-t border-border/40 pt-6 text-center text-xs text-muted-foreground/80 font-medium">
+                    Developed By: Arpit Mahajan, Mannat Sharma, Devanshu Thakur & Dakshit Arora
+                  </footer>
+                </main>
               </div>
             </div>
           </ToastProvider>
