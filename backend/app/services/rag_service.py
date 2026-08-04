@@ -4,7 +4,7 @@ from typing import List, Dict, Any, AsyncGenerator, Optional
 from groq import Groq
 from sentence_transformers import SentenceTransformer
 from qdrant_client import QdrantClient
-from qdrant_client.models import Distance, VectorParams, PointStruct, Filter, FieldCondition, MatchValue
+from qdrant_client.models import Distance, VectorParams, PointStruct, Filter, FieldCondition, MatchValue, MatchAny
 from app.core.config import settings
 from app.core.logging import logger
 from app.core.exceptions import VectorIndexException, ExternalServiceException
@@ -207,10 +207,10 @@ class RagService:
                         must=[
                             FieldCondition(
                                 key="document_id",
-                                match=MatchValue(value=str(doc_id))
-                            ) for doc_id in document_ids
+                                match=MatchAny(any=[str(doc_id) for doc_id in document_ids])
+                            )
                         ]
-                    ) if len(document_ids) == 1 else None
+                    )
 
                 results = self.qdrant.query_points(
                     collection_name=self.collection_name,
