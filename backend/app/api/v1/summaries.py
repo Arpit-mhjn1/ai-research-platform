@@ -40,8 +40,6 @@ async def generate_summary(
         select(Summary).where(Summary.document_id == doc_uuid, Summary.summary_type == summary_in.summary_type)
     )
     existing = exist_result.scalar_one_or_none()
-    if existing:
-        return existing
 
     # Generate summary using specialized document summary synthesis engine
     rag = RagService()
@@ -52,14 +50,21 @@ async def generate_summary(
         custom_instructions=summary_in.custom_instructions or ""
     )
 
-    # Build structured format
-    summary_obj = Summary(
-        document_id=doc_uuid,
-        summary_type=summary_in.summary_type,
-        content=ai_result["answer"],
-        structured_json={"type": summary_in.summary_type.value, "citations_count": len(ai_result.get("citations", []))}
-    )
-    db.add(summary_obj)
+    if existing:
+        existing.content = ai_result["answer"]
+        existing.structured_json = {"type": summary_in.summary_type.value, "citations_count": len(ai_result.get("citations", []))}
+        db.add(existing)
+        summary_obj = existing
+    else:
+        # Build structured format
+        summary_obj = Summary(
+            document_id=doc_uuid,
+            summary_type=summary_in.summary_type,
+            content=ai_result["answer"],
+            structured_json={"type": summary_in.summary_type.value, "citations_count": len(ai_result.get("citations", []))}
+        )
+        db.add(summary_obj)
+
     await db.commit()
     await db.refresh(summary_obj)
     return summary_obj
