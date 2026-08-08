@@ -81,41 +81,29 @@ class TranslationService:
         import asyncio
         import httpx
 
+        from groq import AsyncGroq
         # 1. Try Groq API (Fast, High Quality Open-Source Models) if key configured
         if settings.GROQ_API_KEY and settings.GROQ_API_KEY != "your-groq-api-key-here":
             for attempt in range(3):
                 try:
-                    async with httpx.AsyncClient(timeout=60.0) as client:
-                        resp = await client.post(
-                            "https://api.groq.com/openai/v1/chat/completions",
-                            headers={
-                                "Authorization": f"Bearer {settings.GROQ_API_KEY}",
-                                "Content-Type": "application/json"
-                            },
-                            json={
-                                "model": getattr(settings, "GROQ_MODEL", "llama-3.3-70b-versatile"),
-                                "messages": [
-                                    {"role": "system", "content": f"You are an expert multilingual academic translator. Translate all input text into {target_lang_name}. Strictly preserve all LaTeX math equations ($$...$$) and Markdown tables (| --- |) without altering symbols or table structure. Return only the translated text."},
-                                    {"role": "user", "content": system_prompt}
-                                ],
-                                "temperature": 0.2,
-                                "max_tokens": 4096
-                            }
-                        )
-                    if resp.status_code == 200:
-                        data = resp.json()
-                        translated = data["choices"][0]["message"]["content"]
-                        if translated and len(translated) > 20:
-                            return translated
-                    elif resp.status_code == 429:
-                        logger.warning(f"Groq API rate limit hit. Retrying attempt {attempt+1}/3 after delay...")
-                        await asyncio.sleep(2 ** attempt + 3) # Backoff 4s, 5s, 7s
-                        continue
-                    else:
-                        logger.warning(f"Groq API chunk translation returned status {resp.status_code}: {resp.text}")
-                        break
+                    client = AsyncGroq(api_key=settings.GROQ_API_KEY)
+                    response = await client.chat.completions.create(
+                        model=getattr(settings, "GROQ_MODEL", "llama-3.3-70b-versatile"),
+                        messages=[
+                            {"role": "system", "content": f"You are an expert multilingual academic translator. Translate all input text into {target_lang_name}. Strictly preserve all LaTeX math equations ($$...$$) and Markdown tables (| --- |) without altering symbols or table structure. Return only the translated text."},
+                            {"role": "user", "content": system_prompt}
+                        ],
+                        temperature=0.2,
+                        max_tokens=4096
+                    )
+                    translated = response.choices[0].message.content
+                    if translated and len(translated) > 20:
+                        return translated
                 except Exception as e:
-                    logger.warning(f"Groq translation fallback triggered: {e}")
+                    logger.warning(f"Groq translation attempt {attempt+1} failed: {e}")
+                    if "rate_limit" in str(e).lower() or "429" in str(e):
+                        await asyncio.sleep(2 ** attempt + 3)
+                        continue
                     break
 
         # 2. Try Gemini API fallback if configured
