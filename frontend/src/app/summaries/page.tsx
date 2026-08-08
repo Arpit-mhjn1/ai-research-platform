@@ -147,8 +147,8 @@ export default function SummariesPage() {
                           : "text-muted-foreground hover:bg-black/5 dark:hover:bg-white/5 hover:text-slate-900 dark:hover:text-white"
                       }`}
                     >
-                      <div className="flex items-center gap-2.5">
-                        <Icon className="h-4 w-4" />
+                      <div className="flex items-center gap-2.5 text-left">
+                        <Icon className="h-4 w-4 shrink-0" />
                         <span>{t.label}</span>
                       </div>
                       {exists && (
