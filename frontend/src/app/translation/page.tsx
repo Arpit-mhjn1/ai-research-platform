@@ -7,7 +7,7 @@ import { translationsApi } from "@/lib/api";
 import { useAppStore } from "@/lib/store";
 import { TranslationRecord } from "@/lib/types";
 import { useToast } from "@/components/ui/Toast";
-import { formatDate } from "@/lib/utils";
+import { formatDate, copyToClipboard } from "@/lib/utils";
 
 const languagesList = [
   { code: "es", name: "Spanish (Español)" },
@@ -74,12 +74,16 @@ export default function TranslationPage() {
     }
   };
 
-  const handleCopy = () => {
+  const handleCopy = async () => {
     if (!currentTranslation) return;
-    navigator.clipboard.writeText(currentTranslation.translated_content);
-    setCopied(true);
-    setTimeout(() => setCopied(false), 2000);
-    addToast("Copied translated content to clipboard.", "info");
+    const success = await copyToClipboard(currentTranslation.translated_content);
+    if (success) {
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2000);
+      addToast("Copied translated content to clipboard.", "info");
+    } else {
+      addToast("Failed to copy to clipboard.", "error");
+    }
   };
 
   const handleDownload = () => {
