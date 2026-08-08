@@ -71,7 +71,11 @@ Built with **Next.js 15**, **React 19**, **FastAPI (Python 3.11+)**, **PostgreSQ
    ```bash
    docker-compose up --build -d
    ```
-3. **Access Services**:
+3. **Launch the frontend**:
+   ```bash
+   npm run dev
+   ```
+4. **Access Services**:
    - **Frontend UI**: `http://localhost:3000`
    - **Backend API & Swagger Docs**: `http://localhost:8000/docs`
    - **MinIO S3 Console**: `http://localhost:9001` (Credentials: `minioadmin` / `minioadmin123`)
