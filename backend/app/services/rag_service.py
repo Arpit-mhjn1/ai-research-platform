@@ -495,20 +495,8 @@ class RagService:
             f"USER QUERY: {query}"
         )
 
-        if self.llm_configured:
-            try:
-                response = self.groq_client.chat.completions.create(
-                    model=settings.GROQ_MODEL,
-                    messages=[{"role": "user", "content": system_prompt}],
-                    temperature=0.3
-                )
-                answer = response.choices[0].message.content
-            except Exception as e:
-                logger.error(f"Groq LLM generation error: {e}. Switching to Custom Analytical RAG Engine.")
-                answer = self._local_rag_synthesis(query, retrieved_chunks)
-        else:
-            # Run CogniDoc Custom Analytical RAG Engine
-            answer = self._local_rag_synthesis(query, retrieved_chunks)
+        # Run CogniDoc Custom Analytical RAG Engine exclusively for RAG chat
+        answer = self._local_rag_synthesis(query, retrieved_chunks)
 
         # Build citation list for front-end click-to-highlight functionality
         citations = []
