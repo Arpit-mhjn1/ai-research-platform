@@ -19,7 +19,7 @@ import { useAppStore } from "@/lib/store";
 import { SummaryItem, SummaryType, DocumentItem } from "@/lib/types";
 import { useToast } from "@/components/ui/Toast";
 import { HeartbeatLoader } from "@/components/ui/HeartbeatLoader";
-import { formatDate } from "@/lib/utils";
+import { formatDate, copyToClipboard } from "@/lib/utils";
 
 const summaryTypes: { id: SummaryType; label: string; icon: any; desc: string }[] = [
   { id: "executive", label: "Executive Summary", icon: Sparkles, desc: "High-level overview suitable for stakeholders and executives." },
@@ -85,12 +85,16 @@ export default function SummariesPage() {
     }
   };
 
-  const handleCopy = () => {
+  const handleCopy = async () => {
     if (!currentSummary) return;
-    navigator.clipboard.writeText(currentSummary.content);
-    setCopied(true);
-    setTimeout(() => setCopied(false), 2000);
-    addToast("Copied summary markdown to clipboard.", "info");
+    const success = await copyToClipboard(currentSummary.content);
+    if (success) {
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2000);
+      addToast("Copied summary markdown to clipboard.", "info");
+    } else {
+      addToast("Failed to copy to clipboard.", "error");
+    }
   };
 
   const handleDownloadMarkdown = () => {
