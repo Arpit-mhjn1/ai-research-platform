@@ -78,9 +78,17 @@ class RagService:
             self.qdrant = None
 
         # Initialize Groq LLM and SentenceTransformer
-        # Force bypass of external API for custom semantic chatbot
-        self.llm_configured = False
-        logger.info("External LLM bypassed. Using CogniDoc Custom Semantic Analytical RAG Engine.")
+        if getattr(settings, "GROQ_API_KEY", None):
+            try:
+                self.groq_client = Groq(api_key=settings.GROQ_API_KEY)
+                self.llm_configured = True
+                logger.info(f"Groq LLM initialized with model: {settings.GROQ_MODEL}")
+            except Exception as e:
+                self.llm_configured = False
+                logger.error(f"Groq initialization failed: {e}")
+        else:
+            self.llm_configured = False
+            logger.info("External LLM bypassed. Using CogniDoc Custom Semantic Analytical RAG Engine.")
             
         if RagService._embedding_model is None:
             logger.info("Loading local sentence-transformers model (all-MiniLM-L6-v2) for embeddings...")
