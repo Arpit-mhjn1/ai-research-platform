@@ -125,10 +125,15 @@ export default function SignupPage() {
           </button>
         </form>
 
-        <div className="mt-6 text-center text-xs text-muted-foreground relative z-10 border-t border-white/10 pt-6">
-          Already have an account?{" "}
-          <Link href="/auth/login" className="font-semibold text-primary hover:underline">
-            Sign In
+        <div className="mt-6 text-center text-xs text-muted-foreground relative z-10 border-t border-white/10 pt-6 flex flex-col items-center space-y-3">
+          <div>
+            Already have an account?{" "}
+            <Link href="/auth/login" className="font-semibold text-primary hover:underline">
+              Sign In
+            </Link>
+          </div>
+          <Link href="/" className="font-semibold text-slate-400 hover:text-white transition hover:underline">
+            &larr; Go Back to Home Page
           </Link>
         </div>
       </div>
