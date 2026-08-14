@@ -31,7 +31,7 @@ class TranslationService:
         logger.info(f"Translating whole document ({len(text)} chars across {len(chunks)} chunks) into {target_lang_name} ({target_lang.upper()}).")
 
         import asyncio
-        sem = asyncio.Semaphore(5)  # Limit concurrent requests to prevent rate limits
+        sem = asyncio.Semaphore(3)  # Reduce concurrency to 3 to prevent TPM rate limits
 
         async def translate_with_sem(index: int, chunk_text: str):
             async with sem:
@@ -94,7 +94,7 @@ class TranslationService:
                 try:
                     client = AsyncGroq(api_key=settings.GROQ_API_KEY)
                     response = await client.chat.completions.create(
-                        model=getattr(settings, "GROQ_MODEL", "llama-3.3-70b-versatile"),
+                        model="llama-3.1-8b-instant", # Use a lighter model for bulk translations to avoid TPM limits
                         messages=[
                             {"role": "system", "content": f"You are an expert multilingual academic translator. Translate all input text into {target_lang_name}. Strictly preserve all LaTeX math equations ($$...$$) and Markdown tables (| --- |) without altering symbols or table structure. Return only the translated text."},
                             {"role": "user", "content": system_prompt}
