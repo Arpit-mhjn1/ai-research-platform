@@ -30,14 +30,20 @@ class TranslationService:
         chunks = cls._chunk_document_text(text, max_chars=8000)
         logger.info(f"Translating whole document ({len(text)} chars across {len(chunks)} chunks) into {target_lang_name} ({target_lang.upper()}).")
 
-        translated_chunks = []
         import asyncio
+        sem = asyncio.Semaphore(5)  # Limit concurrent requests to prevent rate limits
 
-        for i, chunk in enumerate(chunks):
-            t_chunk = await cls._translate_chunk_with_fallback(chunk, target_lang, target_lang_name)
-            translated_chunks.append(t_chunk)
-            if len(chunks) > 1 and i < len(chunks) - 1:
-                await asyncio.sleep(0.3)  # Gentle pacing to prevent external API rate limits
+        async def translate_with_sem(index: int, chunk_text: str):
+            async with sem:
+                res = await cls._translate_chunk_with_fallback(chunk_text, target_lang, target_lang_name)
+                return index, res
+
+        tasks = [translate_with_sem(i, chunk) for i, chunk in enumerate(chunks)]
+        results = await asyncio.gather(*tasks)
+        
+        # Ensure chunks are ordered correctly
+        results.sort(key=lambda x: x[0])
+        translated_chunks = [r[1] for r in results]
 
         return "\n\n".join(translated_chunks)
 
