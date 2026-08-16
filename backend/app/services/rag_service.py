@@ -414,11 +414,11 @@ class RagService:
         llm = self._get_local_llm()
         if llm:
             try:
-                # Construct instruction prompt for T5
-                prompt = f"Answer the question based only on the following context. If you cannot answer based on the context, say so.\nContext: {context_str}\nQuestion: {query}\nAnswer:"
+                # Construct an open-ended instruction prompt for T5
+                prompt = f"Use the following context to complete the task.\n\nContext:\n{context_str}\n\nTask: {query}\n\nResponse:"
                 
-                # Run inference
-                output = llm(prompt, max_length=200, num_return_sequences=1, do_sample=False)
+                # Run inference with higher max_length to allow longer generations like Viva questions
+                output = llm(prompt, max_length=400, num_return_sequences=1, do_sample=True, temperature=0.7, top_p=0.9)
                 generated_answer = output[0]['generated_text']
                 
                 # Format the response with citations
@@ -426,14 +426,12 @@ class RagService:
                 pages_str = ", ".join(f"**Page {p}**" for p in pages_mentioned)
                 
                 answer_lines = [
-                    f"### Generative Analytical Synthesis (Local Offline AI)",
-                    f"Based on deep semantic analysis across your document corpus (synthesizing evidence from {pages_str}), here is the generated response to **'{query}'**:\n",
-                    f"#### Synthesized Answer",
+                    f"### Generative AI Response",
                     f"{generated_answer}\n"
                 ]
                 
                 # Add extracted evidence below
-                answer_lines.append(f"#### Supporting Evidence Extracted")
+                answer_lines.append(f"#### Referenced Context (From {pages_str})")
                 for c in top_chunks[:3]:
                     clean_quote = re.sub(r'\s+', ' ', c['content'][:250]).strip()
                     answer_lines.append(f"> *\"{clean_quote}...\"* **[Page {c.get('page_number', 1)}]**")
