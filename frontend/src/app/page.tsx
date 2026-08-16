@@ -70,9 +70,6 @@ export default function LandingPage() {
           <Sparkles className="h-3.5 w-3.5 text-[#5d429f] dark:text-white" />
           <span>Docly 2.0 • Retrieval-Augmented Document Intelligence</span>
         </div>
-        <div className="flex h-16 w-16 mx-auto items-center justify-center rounded-2xl bg-white p-1.5 shadow-xl shadow-[#5d429f]/20 border border-[#5d429f]/20">
-          <img src="/logo.png" alt="Docly Logo" className="h-full w-full object-contain" />
-        </div>
 
         <h1 className="text-4xl sm:text-6xl font-black tracking-tight text-foreground leading-tight">
           Transform Scientific Papers into Actionable Intelligence
