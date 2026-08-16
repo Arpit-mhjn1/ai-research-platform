@@ -31,6 +31,13 @@ export function Providers({ children }: { children: React.ReactNode }) {
         .catch(() => setAuth(null, null));
     }
 
+    const savedTheme = localStorage.getItem("docly_theme") || "light";
+    if (savedTheme === "dark") {
+      document.documentElement.classList.add("dark");
+    } else {
+      document.documentElement.classList.remove("dark");
+    }
+
     const handleUnauthorized = () => {
       setAuth(null, null);
       if (typeof window !== "undefined" && !window.location.pathname.startsWith("/auth") && window.location.pathname !== "/") {

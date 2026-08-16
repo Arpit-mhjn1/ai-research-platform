@@ -28,7 +28,7 @@ export const useAppStore = create<AppState>((set) => ({
   activeDoc: null,
   activeChat: null,
   targetCitationPage: null,
-  theme: "light",
+  theme: typeof window !== "undefined" ? (localStorage.getItem("docly_theme") as "light" | "dark") || "light" : "light",
   isMobileSidebarOpen: false,
   isSidebarCollapsed: false,
 
@@ -61,8 +61,12 @@ export const useAppStore = create<AppState>((set) => ({
     set((state) => {
       const newTheme = state.theme === "light" ? "dark" : "light";
       if (typeof window !== "undefined") {
-        if (newTheme === "dark") document.documentElement.classList.add("dark");
-        else document.documentElement.classList.remove("dark");
+        if (newTheme === "dark") {
+          document.documentElement.classList.add("dark");
+        } else {
+          document.documentElement.classList.remove("dark");
+        }
+        localStorage.setItem("docly_theme", newTheme);
       }
       return { theme: newTheme };
     }),
