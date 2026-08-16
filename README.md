@@ -10,7 +10,7 @@
 
 ## Overview
 
-**CogniDoc Enterprise** is a production-grade, highly scalable, and secure SaaS platform designed for AI-powered document analysis, multi-document synthesis, scientific citation generation, AI content detection, automated presentation design, and conversational RAG (Retrieval-Augmented Generation).
+**Docly** is a production-grade, highly scalable, and secure SaaS platform designed for AI-powered document analysis, multi-document synthesis, scientific citation generation, AI content detection, automated presentation design, and conversational RAG (Retrieval-Augmented Generation).
 
 Built with **Next.js 15**, **React 19**, **FastAPI (Python 3.11+)**, **PostgreSQL with `pgvector`**, **Qdrant**, **Celery + Redis**, and **Google Gemini 1.5 Pro/Flash**, the platform provides researchers, software engineers, and enterprise analysts with state-of-the-art document intelligence.
 
@@ -18,7 +18,7 @@ Built with **Next.js 15**, **React 19**, **FastAPI (Python 3.11+)**, **PostgreSQ
 
 ## Core Features
 
-1. **Conversational RAG & Interactive PDF Highlights**: Ask complex questions across PDFs, Word documents (.docx), and research papers. Answers stream in real-time with clickable page/paragraph citations that highlight directly inside the split-screen PDF viewer (`react-pdf`).
+1. **Conversational RAG & Interactive PDF Highlights**: Ask complex questions across PDFs, Word documents (.docx), and research papers. Answers stream in real-time with clickable page/paragraph citations that highlight directly inside the split-screen PDF viewer (`react-pdf`). Features a truly offline, private generative AI engine powered locally by **Qwen2.5-0.5B-Instruct**.
 2. **Multi-Document Comparison & Contradiction Analysis**: Compare two research papers or technical documents side-by-side using `Monaco Editor` and `react-diff-view`. Automatically generate comparative tables, highlight common topics, and uncover contradictory findings.
 3. **Automated Scientific Citation Generator**: Extract exact metadata (DOI, Authors, Journal, Year) using `SciSpacy` and `CrossRef API`. Export instantly in **APA, MLA, IEEE, BibTeX, and RIS** formats.
 4. **AI Presentation Generator & Preview**: Transform any document into a professional slide deck (`.pptx`) with structured agenda, key findings, charts, and tables. Preview slides dynamically using **Reveal.js**.
