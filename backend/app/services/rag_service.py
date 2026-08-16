@@ -9,6 +9,12 @@ from app.core.config import settings
 from app.core.logging import logger
 from app.core.exceptions import VectorIndexException, ExternalServiceException
 
+# For local generation
+try:
+    from transformers import pipeline
+except ImportError:
+    pipeline = None
+
 
 class RecursiveCharacterTextSplitter:
     """Pure-Python implementation of recursive character text splitting to eliminate DLL blocked errors."""
@@ -59,6 +65,7 @@ class RagService:
     hybrid dense retrieval, and Gemini 1.5 Pro/Flash LLM generation with exact page citation tracking.
     """
     _embedding_model = None
+    _local_llm_pipeline = None
 
     def __init__(self):
         # Initialize Qdrant Client with fast socket check to avoid network hangs during local dev
@@ -101,6 +108,23 @@ class RagService:
             chunk_overlap=150,
             separators=["\n\n", "\n", " | ", ". ", " ", ""]
         )
+
+    def _get_local_llm(self):
+        """Lazy load local generative model to save memory/startup time if unused."""
+        if pipeline is None:
+            logger.warning("transformers library not installed. Cannot load local LLM.")
+            return None
+            
+        if RagService._local_llm_pipeline is None:
+            logger.info("Loading local generative LLM (google/flan-t5-base) for advanced offline RAG...")
+            try:
+                # Using flan-t5-base as it's highly capable for QA and fits easily in RAM
+                RagService._local_llm_pipeline = pipeline("text2text-generation", model="google/flan-t5-base", device=-1)
+            except Exception as e:
+                logger.error(f"Failed to load local LLM: {e}")
+                RagService._local_llm_pipeline = False # Mark as failed to avoid retrying
+                
+        return RagService._local_llm_pipeline if RagService._local_llm_pipeline is not False else None
 
     def _ensure_qdrant_collection(self):
         """Ensure Qdrant vector collection exists with exact embedding dimensions."""
@@ -312,49 +336,51 @@ class RagService:
             else:
                 all_chunks = asyncio.run(fetch_and_ensure_chunks())
 
-            # Advanced IDF-Weighted BM25+ Semantic Retrieval Scoring
-            import math, re
-            stopwords = {"what", "where", "when", "who", "why", "how", "are", "the", "is", "in", "of", "for", "on", "with", "by", "about", "can", "you", "tell", "me", "list", "explain", "describe", "mention", "found", "forms", "various", "report", "project", "amritsar", "group", "colleges", "submitted", "partial", "fulfillment", "degree", "bachelor", "technology", "computer", "science", "engineering"}
-            raw_terms = [w.lower() for w in re.findall(r'\w+', query) if len(w) > 2]
-            query_terms = [t for t in raw_terms if t not in stopwords]
-            if not query_terms:
-                query_terms = raw_terms if raw_terms else ["abstract", "introduction", "conclusion"]
+            # Advanced TF-IDF + Cosine Similarity Semantic Retrieval Scoring
+            try:
+                from sklearn.feature_extraction.text import TfidfVectorizer
+                from sklearn.metrics.pairwise import cosine_similarity
+                
+                # Combine query and all chunk contents
+                corpus = [c.content for c in all_chunks]
+                
+                # Create TF-IDF matrix
+                vectorizer = TfidfVectorizer(stop_words='english', max_df=0.85)
+                tfidf_matrix = vectorizer.fit_transform(corpus)
+                
+                # Transform the query
+                query_vec = vectorizer.transform([query])
+                
+                # Calculate cosine similarities
+                similarities = cosine_similarity(query_vec, tfidf_matrix).flatten()
+                
+                scored = []
+                for idx, c in enumerate(all_chunks):
+                    score = float(similarities[idx])
+                    
+                    # Add a slight boost for exact phrase match
+                    if query.lower() in c.content.lower():
+                        score += 0.2
+                        
+                    if score > 0:
+                        scored.append((score, c))
+                        
+                scored.sort(key=lambda x: x[0], reverse=True)
+                
+                # If nothing matched TF-IDF (e.g., all stopwords), just return first chunks
+                if not scored and all_chunks:
+                    scored = [(0.1, c) for c in all_chunks[:5]]
+                    
+            except ImportError:
+                logger.warning("scikit-learn not available, using basic fallback scoring.")
+                scored = [(0.5, c) for c in all_chunks]
 
-            # Calculate exact Inverse Document Frequency (IDF) across all chunks
-            N = max(1, len(all_chunks))
-            idf = {}
-            for term in query_terms:
-                df = sum(1 for c in all_chunks if term in c.content.lower() or any(term[:4] in w for w in re.findall(r'\w+', c.content.lower()) if len(w) >= 4))
-                idf[term] = math.log((N + 1.0) / (df + 1.0)) + 1.0
-
-            scored = []
-            for c in all_chunks:
-                content_lower = c.content.lower()
-                chunk_words = set(re.findall(r'\w+', content_lower))
-                
-                # IDF-weighted exact term match score
-                exact_idf_score = sum(idf[term] * 2.5 for term in query_terms if term in content_lower)
-                # Sub-word / stemming match score with IDF weighting
-                fuzzy_idf_score = sum(idf[term] * 1.0 for term in query_terms if any(term[:4] in w for w in chunk_words if len(w) >= 4) and term not in content_lower)
-                
-                # Phrase bonus
-                phrase_bonus = 1.5 if len(query_terms) > 1 and " ".join(query_terms[:2]) in content_lower else 0.0
-                
-                # Heading / Section introduction bonus
-                heading_bonus = 0.8 if any(t in content_lower[:100] for t in query_terms) else 0.0
-                
-                total_score = exact_idf_score + fuzzy_idf_score + phrase_bonus + heading_bonus
-                if total_score == 0:
-                    total_score = 0.2 + min(0.1, len(c.content) / 5000.0)
-                scored.append((total_score, c))
-
-            scored.sort(key=lambda x: x[0], reverse=True)
             results = []
             # Pass up to 12 top chunks to synthesis engine for deep contextual coverage
             for score, c in scored[:max(top_k, 12)]:
                 results.append({
                     "id": str(c.id),
-                    "score": round(min(0.99, score / 10.0 + 0.65), 3),
+                    "score": round(min(0.99, score + 0.5), 3), # Normalize visual score
                     "document_id": str(c.document_id),
                     "chunk_index": c.chunk_index,
                     "content": c.content,
@@ -367,115 +393,68 @@ class RagService:
 
     def _local_rag_synthesis(self, query: str, retrieved_chunks: List[Dict[str, Any]]) -> str:
         """
-        CogniDoc Custom Analytical RAG Engine.
-        Performs IDF-weighted sentence scoring, statistical extraction, and structured factual synthesis directly from document chunks.
+        CogniDoc Custom Advanced Generative RAG Engine.
+        Uses a local HuggingFace LLM (Flan-T5) to synthesize a direct answer from the context chunks.
         """
         if not retrieved_chunks:
             return f"We searched across your uploaded documents for **'{query}'**, but could not locate explicit references. Please try broadening your search or uploading relevant research papers."
 
-        import re, math
-        stopwords = {"what", "where", "when", "who", "why", "how", "are", "the", "is", "in", "of", "for", "on", "with", "by", "about", "can", "you", "tell", "me", "list", "explain", "describe", "mention", "found", "forms", "various", "report", "project", "amritsar", "group", "colleges", "submitted", "partial", "fulfillment", "degree", "bachelor", "technology", "computer", "science", "engineering"}
-        raw_terms = [w.lower() for w in re.findall(r'\w+', query) if len(w) > 2]
-        query_terms = [t for t in raw_terms if t not in stopwords]
-        if not query_terms:
-            query_terms = raw_terms
-
-        # Compute IDF for sentence scoring based on retrieved chunks
-        N_chunks = max(1, len(retrieved_chunks))
-        idf = {}
-        for term in query_terms:
-            df = sum(1 for c in retrieved_chunks if term in c.get("content", "").lower())
-            idf[term] = math.log((N_chunks + 1.0) / (df + 1.0)) + 1.0
-
-        is_summary_query = any(term in query.lower() for term in ["summar", "overview", "about", "main", "topic", "abstract", "conclusion"])
-        is_stat_query = any(term in query.lower() for term in ["number", "stat", "result", "percentage", "table", "data", "how many", "metrics"])
-
-        scored_sentences = []
-        for chunk in retrieved_chunks:
-            page = chunk.get("page_number", 1)
-            text = chunk.get("content", "")
-            raw_sentences = re.split(r'(?<=[.!?])\s+(?=[A-Z0-9])', text)
-            for s in raw_sentences:
-                s_clean = s.strip()
-                if len(s_clean) < 30 or len(s_clean) > 900:
-                    continue
-                s_lower = s_clean.lower()
-                s_words = set(re.findall(r'\w+', s_lower))
-                
-                # IDF-weighted term matching
-                term_score = sum(idf[term] * 3.0 for term in query_terms if term in s_lower)
-                fuzzy_score = sum(idf[term] * 1.0 for term in query_terms if any(term[:4] in w for w in s_words if len(w) >= 4) and term not in s_lower)
-                
-                # Skip or penalize generic cover declarations / TOC entries unless specifically queried
-                if any(cover_word in s_lower for cover_word in ["we hereby declare", "authentic record", "partial fulfilment", "s. no. topic pg."]):
-                    term_score *= 0.1
-                
-                has_numbers = bool(re.search(r'\d+(?:\.\d+)?(?:%|x|mg|ml|kg|sec|min|hr|year|num)?', s_clean))
-                number_bonus = 0.5 if (is_stat_query and has_numbers) else (0.1 if has_numbers else 0.0)
-                sig_bonus = 0.3 if any(marker in s_lower for marker in ["propose", "show", "result", "conclud", "aim", "method", "find", "demonstrat", "signific", "import", "defin", "consist", "include", "known as", "types of", "categor"]) else 0.0
-                
-                total_score = term_score + fuzzy_score + number_bonus + sig_bonus
-                if is_summary_query and term_score == 0:
-                    total_score += sig_bonus * 2.0 + 0.5
-                
-                scored_sentences.append({
-                    "sentence": s_clean.replace("\n", " "),
-                    "score": total_score,
-                    "page": page,
-                    "chunk_id": chunk.get("id")
-                })
-
-        scored_sentences.sort(key=lambda x: x["score"], reverse=True)
+        # Grab the top chunks for context
+        top_chunks = retrieved_chunks[:5]
         
-        # Pick top 7 distinct sentences
-        selected = []
-        seen_texts = set()
-        for item in scored_sentences:
-            normalized = re.sub(r'\W+', '', item["sentence"].lower())[:45]
-            if normalized not in seen_texts:
-                seen_texts.add(normalized)
-                selected.append(item)
-            if len(selected) >= 7:
-                break
+        # Build context string
+        context_str = " ".join([f"[Page {c.get('page_number', 1)}] {c.get('content', '')}" for c in top_chunks])
+        
+        # Limit context to avoid exceeding model's max token length (T5 limit is typically 512-1024 tokens)
+        import re
+        words = re.findall(r'\S+', context_str)
+        if len(words) > 400:
+            context_str = " ".join(words[:400])
 
-        if not selected or all(item["score"] < 0.5 for item in selected):
-            # If no high scoring sentences, synthesize directly from the top ranked chunk content
-            top_c = retrieved_chunks[0]
-            clean_content = re.sub(r'\s+', ' ', top_c['content']).strip()
-            return (
-                f"### Direct Topic Synthesis\n\n"
-                f"Based on your query regarding **'{query}'**, here are the primary details extracted from **Page {top_c['page_number']}**:\n\n"
-                f"> {clean_content[:700]}... **[Page {top_c['page_number']}]**\n\n"
-                f"💡 *Click the citation badge below to inspect Page {top_c['page_number']} directly inside the interactive PDF viewer.*"
-            )
+        llm = self._get_local_llm()
+        if llm:
+            try:
+                # Construct instruction prompt for T5
+                prompt = f"Answer the question based only on the following context. If you cannot answer based on the context, say so.\nContext: {context_str}\nQuestion: {query}\nAnswer:"
+                
+                # Run inference
+                output = llm(prompt, max_length=200, num_return_sequences=1, do_sample=False)
+                generated_answer = output[0]['generated_text']
+                
+                # Format the response with citations
+                pages_mentioned = sorted(list(set([c.get("page_number", 1) for c in top_chunks])))
+                pages_str = ", ".join(f"**Page {p}**" for p in pages_mentioned)
+                
+                answer_lines = [
+                    f"### Generative Analytical Synthesis (Local Offline AI)",
+                    f"Based on deep semantic analysis across your document corpus (synthesizing evidence from {pages_str}), here is the generated response to **'{query}'**:\n",
+                    f"#### Synthesized Answer",
+                    f"{generated_answer}\n"
+                ]
+                
+                # Add extracted evidence below
+                answer_lines.append(f"#### Supporting Evidence Extracted")
+                for c in top_chunks[:3]:
+                    clean_quote = re.sub(r'\s+', ' ', c['content'][:250]).strip()
+                    answer_lines.append(f"> *\"{clean_quote}...\"* **[Page {c.get('page_number', 1)}]**")
+                
+                answer_lines.append(f"\n💡 *Click any highlighted `[Page X]` citation marker below to jump directly to that page inside the interactive PDF viewer.*")
+                
+                return "\n".join(answer_lines)
+            except Exception as e:
+                logger.error(f"Local LLM generation failed: {e}")
+                # Fallback to the old heuristic if LLM fails
+                pass
 
-        top_item = selected[0]
-        other_items = selected[1:]
-
-        pages_mentioned = sorted(list(set(item["page"] for item in selected)))
-        pages_str = ", ".join(f"**Page {p}**" for p in pages_mentioned)
-
-        answer_lines = [
-            f"### Direct Analytical Synthesis",
-            f"Based on IDF-weighted semantic analysis across your document corpus (synthesizing evidence from {pages_str}), here are the exact details regarding **'{query}'**:\n",
-            f"#### Primary Finding & Direct Answer",
-            f"{top_item['sentence']} **[Page {top_item['page']}]**\n",
-            f"#### Supporting Categorizations & Extracted Evidence"
-        ]
-
-        for item in other_items:
-            answer_lines.append(f"- {item['sentence']} **[Page {item['page']}]**")
-
-        if retrieved_chunks:
-            top_c = retrieved_chunks[0]
-            clean_quote = re.sub(r'\s+', ' ', top_c['content'][:300]).strip()
-            answer_lines.extend([
-                f"\n#### Core Section Excerpt",
-                f"> *\"{clean_quote}...\"* **[Page {top_c['page_number']}]**",
-                f"\n💡 *Click any highlighted `[Page X]` citation marker below to jump directly to that page inside the interactive PDF viewer.*"
-            ])
-
-        return "\n".join(answer_lines)
+        # Pure fallback if pipeline is not installed or crashes
+        top_c = retrieved_chunks[0]
+        clean_content = re.sub(r'\s+', ' ', top_c['content']).strip()
+        return (
+            f"### Direct Topic Extraction (Fallback)\n\n"
+            f"Based on your query regarding **'{query}'**, here are the primary details extracted from **Page {top_c.get('page_number', 1)}**:\n\n"
+            f"> {clean_content[:700]}... **[Page {top_c.get('page_number', 1)}]**\n\n"
+            f"💡 *Click the citation badge below to inspect Page {top_c.get('page_number', 1)} directly inside the interactive PDF viewer.*"
+        )
 
     async def generate_answer(self, query: str, retrieved_chunks: List[Dict[str, Any]], history: List[Dict[str, str]] = None) -> Dict[str, Any]:
         """

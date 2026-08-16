@@ -37,6 +37,8 @@ aiofiles>=24.1.0
 # AI / LLM & RAG Pipeline
 groq>=0.9.0
 sentence-transformers>=3.0.0
+transformers>=4.41.0
+torch>=2.0.0
 langchain>=0.2.14
 langchain-qdrant>=0.1.3
 langchain-community>=0.2.12
