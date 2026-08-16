@@ -116,10 +116,10 @@ class RagService:
             return None
             
         if RagService._local_llm_pipeline is None:
-            logger.info("Loading local generative LLM (google/flan-t5-base) for advanced offline RAG...")
+            logger.info("Loading local generative LLM (Qwen/Qwen2.5-0.5B-Instruct) for advanced offline RAG...")
             try:
-                # Using flan-t5-base as it's highly capable for QA and fits easily in RAM
-                RagService._local_llm_pipeline = pipeline("text2text-generation", model="google/flan-t5-base", device=-1)
+                # Using Qwen2.5-0.5B-Instruct as it's highly capable, fits in RAM, and uses text-generation
+                RagService._local_llm_pipeline = pipeline("text-generation", model="Qwen/Qwen2.5-0.5B-Instruct", device=-1)
             except Exception as e:
                 logger.error(f"Failed to load local LLM: {e}")
                 RagService._local_llm_pipeline = False # Mark as failed to avoid retrying
@@ -414,12 +414,12 @@ class RagService:
         llm = self._get_local_llm()
         if llm:
             try:
-                # Construct an open-ended instruction prompt for T5
-                prompt = f"Use the following context to complete the task.\n\nContext:\n{context_str}\n\nTask: {query}\n\nResponse:"
+                # Construct an open-ended instruction prompt for Qwen Instruct
+                prompt = f"<|im_start|>system\nYou are a helpful AI assistant. Use the following context to complete the user's task.\n\nContext:\n{context_str}<|im_end|>\n<|im_start|>user\nTask: {query}<|im_end|>\n<|im_start|>assistant\n"
                 
                 # Run inference with higher max_length to allow longer generations like Viva questions
-                output = llm(prompt, max_length=400, num_return_sequences=1, do_sample=True, temperature=0.7, top_p=0.9)
-                generated_answer = output[0]['generated_text']
+                output = llm(prompt, max_new_tokens=400, num_return_sequences=1, do_sample=True, temperature=0.7, top_p=0.9, return_full_text=False)
+                generated_answer = output[0]['generated_text'].strip()
                 
                 # Format the response with citations
                 pages_mentioned = sorted(list(set([c.get("page_number", 1) for c in top_chunks])))
