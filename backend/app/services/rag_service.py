@@ -281,14 +281,23 @@ class RagService:
             import concurrent.futures
 
             async def fetch_and_ensure_chunks():
-                async with async_session_factory() as session:
-                    stmt = select(DocumentChunk)
-                    if document_ids and len(document_ids) > 0:
-                        import uuid as uuid_pkg
-                        uuids = [uuid_pkg.UUID(str(d)) for d in document_ids if d]
-                        stmt = stmt.where(DocumentChunk.document_id.in_(uuids))
-                    res = await session.execute(stmt)
-                    chunks = res.scalars().all()
+                from sqlalchemy.ext.asyncio import create_async_engine, async_sessionmaker
+                from app.core.config import settings
+                from app.core.database import engine_kwargs
+                
+                # Create an isolated engine for this new event loop thread to avoid asyncio loop mismatch errors
+                local_engine = create_async_engine(settings.DATABASE_URL, **engine_kwargs)
+                local_session_factory = async_sessionmaker(bind=local_engine, expire_on_commit=False, autoflush=False)
+                
+                try:
+                    async with local_session_factory() as session:
+                        stmt = select(DocumentChunk)
+                        if document_ids and len(document_ids) > 0:
+                            import uuid as uuid_pkg
+                            uuids = [uuid_pkg.UUID(str(d)) for d in document_ids if d]
+                            stmt = stmt.where(DocumentChunk.document_id.in_(uuids))
+                        res = await session.execute(stmt)
+                        chunks = res.scalars().all()
 
                     # If no chunks exist in DB yet for requested document, parse instantly on the fly (< 100ms)
                     if not chunks and document_ids and len(document_ids) > 0:
@@ -323,7 +332,12 @@ class RagService:
                             except Exception as ex:
                                 logger.error(f"On-the-fly local chunking failed: {ex}")
 
-                    return chunks
+                        # Detach objects from session to prevent DetachedInstanceError across threads
+                        for c in chunks:
+                            session.expunge(c)
+                        return chunks
+                finally:
+                    await local_engine.dispose()
 
             try:
                 loop = asyncio.get_running_loop()

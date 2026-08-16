@@ -17,7 +17,7 @@ workers = int(os.getenv("WEB_CONCURRENCY", default_web_concurrency))
 worker_class = "uvicorn.workers.UvicornWorker"
 
 # Timeout configurations
-timeout = int(os.getenv("GUNICORN_TIMEOUT", "120"))
+timeout = int(os.getenv("GUNICORN_TIMEOUT", "600"))
 keepalive = int(os.getenv("GUNICORN_KEEPALIVE", "5"))
 graceful_timeout = int(os.getenv("GUNICORN_GRACEFUL_TIMEOUT", "30"))
 

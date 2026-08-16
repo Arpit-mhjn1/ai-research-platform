@@ -119,6 +119,7 @@ services:
       CELERY_RESULT_BACKEND: redis://redis:6379/2
       QDRANT_HOST: qdrant
       S3_ENDPOINT_URL: http://minio:9000
+      GUNICORN_TIMEOUT: "600"
     ports:
       - "8000:8000"
     depends_on:
