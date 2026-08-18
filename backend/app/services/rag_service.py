@@ -299,38 +299,38 @@ class RagService:
                         res = await session.execute(stmt)
                         chunks = res.scalars().all()
 
-                    # If no chunks exist in DB yet for requested document, parse instantly on the fly (< 100ms)
-                    if not chunks and document_ids and len(document_ids) > 0:
-                        doc_id = document_ids[0]
-                        doc = await session.get(Document, doc_id)
-                        if doc and doc.s3_key:
-                            storage = StorageService()
-                            try:
-                                file_bytes = storage.download_file(doc.s3_key)
-                                if doc.file_type == "pdf":
-                                    parsed = ParserService.parse_pdf(file_bytes)
-                                    pages = parsed.get("pages", [])
-                                    if pages:
-                                        doc.page_count = len(pages)
-                                    doc_chunks = self.chunk_text_pages(pages, str(doc.id))
-                                else:
-                                    doc_chunks = [{"id": str(uuid.uuid4()), "document_id": str(doc.id), "chunk_index": 0, "content": f"Content of {doc.title}", "page_number": 1}]
-                                
-                                for i, c in enumerate(doc_chunks):
-                                    chunk_uuid = uuid.UUID(c["id"]) if isinstance(c["id"], str) else c["id"]
-                                    db_chunk = DocumentChunk(
-                                        id=chunk_uuid,
-                                        document_id=doc.id,
-                                        chunk_index=i,
-                                        content=c["content"],
-                                        page_number=c["page_number"]
-                                    )
-                                    session.add(db_chunk)
-                                    chunks.append(db_chunk)
-                                doc.status = DocumentStatus.COMPLETED
-                                await session.commit()
-                            except Exception as ex:
-                                logger.error(f"On-the-fly local chunking failed: {ex}")
+                        # If no chunks exist in DB yet for requested document, parse instantly on the fly (< 100ms)
+                        if not chunks and document_ids and len(document_ids) > 0:
+                            doc_id = document_ids[0]
+                            doc = await session.get(Document, doc_id)
+                            if doc and doc.s3_key:
+                                storage = StorageService()
+                                try:
+                                    file_bytes = storage.download_file(doc.s3_key)
+                                    if doc.file_type == "pdf":
+                                        parsed = ParserService.parse_pdf(file_bytes)
+                                        pages = parsed.get("pages", [])
+                                        if pages:
+                                            doc.page_count = len(pages)
+                                        doc_chunks = self.chunk_text_pages(pages, str(doc.id))
+                                    else:
+                                        doc_chunks = [{"id": str(uuid.uuid4()), "document_id": str(doc.id), "chunk_index": 0, "content": f"Content of {doc.title}", "page_number": 1}]
+                                    
+                                    for i, c in enumerate(doc_chunks):
+                                        chunk_uuid = uuid.UUID(c["id"]) if isinstance(c["id"], str) else c["id"]
+                                        db_chunk = DocumentChunk(
+                                            id=chunk_uuid,
+                                            document_id=doc.id,
+                                            chunk_index=i,
+                                            content=c["content"],
+                                            page_number=c["page_number"]
+                                        )
+                                        session.add(db_chunk)
+                                        chunks.append(db_chunk)
+                                    doc.status = DocumentStatus.COMPLETED
+                                    await session.commit()
+                                except Exception as ex:
+                                    logger.error(f"On-the-fly local chunking failed: {ex}")
 
                         # Detach objects from session to prevent DetachedInstanceError across threads
                         for c in chunks:
