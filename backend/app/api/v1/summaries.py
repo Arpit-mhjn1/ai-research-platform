@@ -70,6 +70,32 @@ async def generate_summary(
     return summary_obj
 
 
+from pydantic import BaseModel
+class MindMapResponse(BaseModel):
+    mermaid_syntax: str
+
+@router.post("/mindmap/{document_id}", response_model=MindMapResponse)
+async def generate_mindmap(
+    document_id: Union[str, uuid.UUID],
+    current_user: User = Depends(get_current_active_user),
+    db: AsyncSession = Depends(get_db)
+):
+    """Generates Mermaid.js mindmap syntax for a document using local LLM."""
+    doc_uuid = uuid.UUID(str(document_id))
+    doc_result = await db.execute(
+        select(Document).where(Document.id == doc_uuid, Document.user_id == current_user.id)
+    )
+    doc = doc_result.scalar_one_or_none()
+    if not doc:
+        raise NotFoundException(resource="Document", resource_id=str(document_id))
+
+    rag = RagService()
+    # Fetch all chunks using local fallback for context
+    all_chunks = rag._local_fallback_search(query="", document_ids=[str(doc.id)], top_k=20)
+    mermaid_syntax = rag._local_mindmap_synthesis(doc_title=doc.title, all_chunks=all_chunks)
+    
+    return MindMapResponse(mermaid_syntax=mermaid_syntax)
+
 @router.get("/{document_id}", response_model=List[SummaryResponse])
 async def get_document_summaries(
     document_id: Union[str, uuid.UUID],

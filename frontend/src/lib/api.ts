@@ -129,6 +129,10 @@ export const summariesApi = {
     const { data } = await api.get(`/summaries/${documentId}`);
     return data;
   },
+  generateMindmap: async (documentId: string): Promise<{ mermaid_syntax: string }> => {
+    const { data } = await api.post(`/summaries/mindmap/${documentId}`);
+    return data;
+  },
 };
 
 // Citations Service

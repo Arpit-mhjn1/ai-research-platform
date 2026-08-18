@@ -630,6 +630,64 @@ class RagService:
 
         return {"answer": "\n".join(answer_lines), "citations": citations}
 
+    def _local_mindmap_synthesis(self, doc_title: str, all_chunks: List[Dict[str, Any]]) -> str:
+        """Generates Mermaid.js mindmap syntax representing the document structure."""
+        if not all_chunks:
+            return "mindmap\n  root((No content available))"
+
+        # Limit context to avoid context window overflow
+        context_str = " ".join([getattr(c, "content", c.get("content", "")) for c in all_chunks[:10]])[:2500]
+
+        llm = self._get_local_llm()
+        if llm:
+            try:
+                # Prompt Qwen to generate strict mermaid mindmap syntax
+                prompt = f"""<|im_start|>system
+You are a helpful AI assistant that ONLY outputs valid Mermaid.js mindmap syntax. Do not output markdown code blocks (```). Just the raw mermaid syntax starting with 'mindmap'.
+Follow this syntax strictly:
+mindmap
+  root((Document Title))
+    Topic 1
+      Subtopic 1
+      Subtopic 2
+    Topic 2
+      Subtopic A
+
+Context:
+{context_str}<|im_end|>
+<|im_start|>user
+Generate a mindmap for the document titled: {doc_title}<|im_end|>
+<|im_start|>assistant
+mindmap
+  root(("{doc_title}"))
+"""
+                output = llm(prompt, max_new_tokens=400, num_return_sequences=1, do_sample=True, temperature=0.5, top_p=0.9, return_full_text=False)
+                generated = output[0]['generated_text'].strip()
+                
+                # Re-add the mindmap header and root if the model continued from the prompt correctly
+                full_syntax = f"mindmap\n  root((\"{doc_title}\"))\n" + generated
+                
+                # Cleanup common markdown codeblock wrappers if the model hallucinates them
+                full_syntax = full_syntax.replace("```mermaid", "").replace("```", "").strip()
+                
+                return full_syntax
+            except Exception as e:
+                logger.error(f"Local mindmap generation failed: {e}")
+                pass
+                
+        # Fallback dummy mindmap
+        return f"""mindmap
+  root(("{doc_title}"))
+    Overview
+      Introduction
+      Background
+    Key Topics
+      Methodology
+      Results
+    Conclusion
+      Summary
+"""
+
     async def generate_document_summary(self, document_id: str, doc_title: str, summary_type: str, custom_instructions: str = "") -> Dict[str, Any]:
         """
         Generate structured summary for a document across all 8 summary types.

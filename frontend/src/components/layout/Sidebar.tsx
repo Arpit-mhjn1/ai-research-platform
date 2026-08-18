@@ -15,6 +15,7 @@ import {
   ShieldAlert,
   X,
   Home,
+  Share2,
   ChevronLeft,
   ChevronRight,
 } from "lucide-react";
@@ -64,6 +65,12 @@ export function Sidebar() {
       href: "/presentations",
       icon: Presentation,
       badge: "AI Deck",
+    },
+    {
+      label: "Mind Map Studio",
+      href: "/mindmap",
+      icon: Share2,
+      badge: "NEW",
     },
     {
       label: "Multi-Doc Comparison",
