@@ -14,7 +14,7 @@ import {
   Languages,
   Layers,
   CheckCircle2,
-  Share2,
+  Network,
   LayoutTemplate,
 } from "lucide-react";
 
@@ -42,7 +42,7 @@ export default function LandingPage() {
       href: "/presentations",
     },
     {
-      icon: Share2,
+      icon: Network,
       title: "Mind Map Studio",
       desc: "Visually explore the hierarchical structure and key concepts of your documents with automatically synthesized, interactive Mermaid.js diagrams.",
       badge: "NEW",

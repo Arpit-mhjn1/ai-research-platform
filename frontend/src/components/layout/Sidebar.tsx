@@ -15,7 +15,7 @@ import {
   ShieldAlert,
   X,
   Home,
-  Share2,
+  Network,
   ChevronLeft,
   ChevronRight,
   LayoutTemplate,
@@ -70,7 +70,7 @@ export function Sidebar() {
     {
       label: "Mind Map Studio",
       href: "/mindmap",
-      icon: Share2,
+      icon: Network,
       badge: "NEW",
     },
     {
