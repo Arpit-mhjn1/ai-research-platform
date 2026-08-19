@@ -778,6 +778,43 @@ Context: {context_str}<|im_end|>
             ]
         }
 
+    async def generate_groq_infographic_html(self, doc_title: str, all_chunks: List[Dict]) -> str:
+        """Uses Groq to generate a complete interactive HTML SPA infographic based on document context."""
+        context_str = "\n".join([f"- {c['content'][:300]}" for c in all_chunks[:15]])
+        
+        prompt = f"""You are CogniDoc Enterprise AI. 
+Generate a complete, interactive Single-Page Application (SPA) infographic based on the following document context.
+Document Title: {doc_title}
+
+Context: 
+{context_str}
+
+CRITICAL INSTRUCTIONS:
+1. Return ONLY the raw HTML code. Do not wrap it in markdown blockquotes like ```html. Start exactly with <!DOCTYPE html> and end with </html>.
+2. Use Tailwind CSS via CDN (<script src="https://cdn.tailwindcss.com"></script>).
+3. Use Chart.js via CDN for data visualization. Create 2-3 dynamic charts (e.g., Donut chart, Bar chart, Line chart) extracting and estimating data points from the context.
+4. Make it look stunning, professional, and dark-themed or vibrant, similar to modern SaaS reporting dashboards.
+5. Include a Hero section with the title and a brief hook.
+6. Include an Actionable Summary section.
+7. Include visual process flows using styled HTML grids or flexbox (do NOT use Mermaid or SVG).
+8. Make the charts fully responsive.
+
+Ensure your entire output is valid HTML5."""
+
+        try:
+            response = self.groq_client.chat.completions.create(
+                model="llama-3.1-70b-versatile", # Better at large code generation
+                messages=[{"role": "user", "content": prompt}],
+                temperature=0.3,
+                max_tokens=6000
+            )
+            html = response.choices[0].message.content
+            html = html.replace("```html", "").replace("```", "").strip()
+            return html
+        except Exception as e:
+            logger.error(f"Groq infographic HTML generation failed: {e}")
+            return f"<div class='p-8 text-red-500'>Failed to generate infographic HTML: {e}</div>"
+
     async def generate_document_summary(self, document_id: str, doc_title: str, summary_type: str, custom_instructions: str = "") -> Dict[str, Any]:
         """
         Generate structured summary for a document across all 8 summary types.
