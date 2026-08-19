@@ -803,7 +803,7 @@ Ensure your entire output is valid HTML5."""
 
         try:
             response = self.groq_client.chat.completions.create(
-                model="llama3-70b-8192",
+                model="mixtral-8x7b-32768",
                 messages=[{"role": "user", "content": prompt}],
                 temperature=0.3,
                 max_tokens=6000
