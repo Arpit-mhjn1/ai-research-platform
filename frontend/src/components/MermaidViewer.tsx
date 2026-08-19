@@ -2,6 +2,7 @@
 
 import React, { useEffect, useRef } from "react";
 import mermaid from "mermaid";
+import { Download } from "lucide-react";
 
 interface MermaidViewerProps {
   chart: string;
@@ -37,17 +38,49 @@ export default function MermaidViewer({ chart }: MermaidViewerProps) {
       }).catch((e) => {
         console.error("Mermaid parsing failed", e);
         if (containerRef.current) {
-          containerRef.current.innerHTML = "<p class='text-destructive'>Failed to render diagram.</p>";
+          containerRef.current.innerHTML = "<p class='text-destructive font-medium'>Failed to render diagram due to syntax error.</p>";
         }
         cleanupOrphanedSvgs();
       });
     }
   }, [chart]);
 
+  const handleDownload = () => {
+    if (!containerRef.current) return;
+    const svgElement = containerRef.current.querySelector("svg");
+    if (!svgElement) return;
+
+    // Add XML namespace if missing
+    if (!svgElement.getAttribute("xmlns")) {
+      svgElement.setAttribute("xmlns", "http://www.w3.org/2000/svg");
+    }
+
+    const svgData = new XMLSerializer().serializeToString(svgElement);
+    const blob = new Blob([svgData], { type: "image/svg+xml;charset=utf-8" });
+    const url = URL.createObjectURL(blob);
+    
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = "mindmap.svg";
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+    URL.revokeObjectURL(url);
+  };
+
   return (
-    <div 
-      ref={containerRef} 
-      className="w-full h-full overflow-auto p-8 flex items-start justify-start [&>svg]:min-w-full [&>svg]:min-h-full" 
-    />
+    <div className="relative w-full h-full flex flex-col">
+      <button
+        onClick={handleDownload}
+        className="absolute top-4 right-4 z-10 flex items-center gap-2 px-4 py-2 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 text-xs font-semibold rounded-lg shadow-md hover:bg-slate-50 dark:hover:bg-slate-700 border border-slate-200 dark:border-slate-700 transition-colors"
+      >
+        <Download className="w-4 h-4" />
+        Download SVG
+      </button>
+      <div 
+        ref={containerRef} 
+        className="w-full h-full overflow-auto p-8 flex items-start justify-start [&>svg]:min-w-full [&>svg]:min-h-full" 
+      />
+    </div>
   );
 }
