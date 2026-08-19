@@ -1,5 +1,5 @@
 import uuid
-from typing import List
+from typing import List, Dict
 from fastapi import APIRouter, Depends, HTTPException, status
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy.future import select
@@ -95,6 +95,34 @@ async def generate_mindmap(
     mermaid_syntax = rag._local_mindmap_synthesis(doc_title=doc.title, all_chunks=all_chunks)
     
     return MindMapResponse(mermaid_syntax=mermaid_syntax)
+
+class InfographicResponse(BaseModel):
+    title: str
+    subtitle: str
+    stats: List[Dict[str, str]]
+    points: List[Dict[str, str]]
+
+@router.post("/infographic/{document_id}", response_model=InfographicResponse)
+async def generate_infographic(
+    document_id: Union[str, uuid.UUID],
+    current_user: User = Depends(get_current_active_user),
+    db: AsyncSession = Depends(get_db)
+):
+    """Generates structured JSON for an infographic using local LLM."""
+    doc_uuid = uuid.UUID(str(document_id))
+    doc_result = await db.execute(
+        select(Document).where(Document.id == doc_uuid, Document.user_id == current_user.id)
+    )
+    doc = doc_result.scalar_one_or_none()
+    if not doc:
+        raise NotFoundException(resource="Document", resource_id=str(document_id))
+
+    rag = RagService()
+    # Fetch all chunks using local fallback for context
+    all_chunks = rag._local_fallback_search(query="", document_ids=[str(doc.id)], top_k=20)
+    infographic_data = rag._local_infographic_synthesis(doc_title=doc.title, all_chunks=all_chunks)
+    
+    return InfographicResponse(**infographic_data)
 
 @router.get("/{document_id}", response_model=List[SummaryResponse])
 async def get_document_summaries(

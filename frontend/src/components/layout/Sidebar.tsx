@@ -18,6 +18,7 @@ import {
   Share2,
   ChevronLeft,
   ChevronRight,
+  LayoutTemplate,
 } from "lucide-react";
 import { useAppStore } from "@/lib/store";
 
@@ -70,6 +71,12 @@ export function Sidebar() {
       label: "Mind Map Studio",
       href: "/mindmap",
       icon: Share2,
+      badge: "NEW",
+    },
+    {
+      label: "Infographic Studio",
+      href: "/infographic",
+      icon: LayoutTemplate,
       badge: "NEW",
     },
     {

@@ -129,9 +129,13 @@ export const summariesApi = {
     const { data } = await api.get(`/summaries/${documentId}`);
     return data;
   },
-  generateMindmap: async (documentId: string): Promise<{ mermaid_syntax: string }> => {
-    const { data } = await api.post(`/summaries/mindmap/${documentId}`);
-    return data;
+  generateMindmap: async (documentId: string) => {
+    const res = await api.post(`/summaries/mindmap/${documentId}`);
+    return res.data;
+  },
+  generateInfographic: async (documentId: string) => {
+    const res = await api.post(`/summaries/infographic/${documentId}`);
+    return res.data;
   },
 };
 
