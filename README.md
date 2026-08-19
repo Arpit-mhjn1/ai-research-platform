@@ -20,13 +20,14 @@ Built with **Next.js 15**, **React 19**, **FastAPI (Python 3.11+)**, **PostgreSQ
 
 1. **Conversational RAG & Interactive PDF Highlights**: Ask complex questions across PDFs, Word documents (.docx), and research papers. Answers stream in real-time with clickable page/paragraph citations that highlight directly inside the split-screen PDF viewer (`react-pdf`). Features a truly offline, private generative AI engine powered locally by **Qwen2.5-0.5B-Instruct**.
 2. **Automated Mind Map Generation**: Visually explore the hierarchical structure and key concepts of your documents. Automatically synthesizes a dynamic, interactive Mermaid.js diagram highlighting core topics and nested relationships, powered entirely by the local offline LLM for maximum privacy.
-3. **Multi-Document Comparison & Contradiction Analysis**: Compare two research papers or technical documents side-by-side using `Monaco Editor` and `react-diff-view`. Automatically generate comparative tables, highlight common topics, and uncover contradictory findings.
-4. **Automated Scientific Citation Generator**: Extract exact metadata (DOI, Authors, Journal, Year) using `SciSpacy` and `CrossRef API`. Export instantly in **APA, MLA, IEEE, BibTeX, and RIS** formats.
-5. **AI Presentation Generator & Preview**: Transform any document into a professional slide deck (`.pptx`) with structured agenda, key findings, charts, and tables. Preview slides dynamically using **Reveal.js**.
-6. **AI Content Detection & Linguistic Analysis**: Evaluate uploaded texts using HuggingFace PyTorch `RoBERTa` and `DeBERTa-v3` models. Calculate exact **Perplexity**, **Burstiness**, and **Human vs. AI Probability**.
-7. **Multi-Lingual Translation (100+ Languages)**: Translate complex research papers with **Meta NLLB-200** or **Gemini Translation**, strictly preserving technical equations, Markdown tables, and layout formatting.
-8. **Hybrid Semantic Search Engine**: Perform natural language queries (`"Find papers discussing transformers across all my uploads"`) across your entire corpus with hybrid dense/sparse vector retrieval (`pgvector` + `Qdrant`) and re-ranking.
-9. **Enterprise Dashboard & Admin Panel**: Monitor real-time system metrics, storage quota, API usage, translation logs, and user role management (`Admin`, `Researcher`, `User`).
+3. **Infographic Studio (SPA Generator)**: Transform uploaded documents into stunning, interactive Single-Page Application (SPA) HTML infographics. Powered by Groq's high-performance LLMs (e.g. `openai/gpt-oss-120b`), it dynamically builds highly stylized Tailwind CSS + Chart.js data visualizations that you can instantly download as a standalone HTML file.
+4. **Multi-Document Comparison & Contradiction Analysis**: Compare two research papers or technical documents side-by-side using `Monaco Editor` and `react-diff-view`. Automatically generate comparative tables, highlight common topics, and uncover contradictory findings.
+5. **Automated Scientific Citation Generator**: Extract exact metadata (DOI, Authors, Journal, Year) using `SciSpacy` and `CrossRef API`. Export instantly in **APA, MLA, IEEE, BibTeX, and RIS** formats.
+6. **AI Presentation Generator & Preview**: Transform any document into a professional slide deck (`.pptx`) with structured agenda, key findings, charts, and tables. Preview slides dynamically using **Reveal.js**.
+7. **AI Content Detection & Linguistic Analysis**: Evaluate uploaded texts using HuggingFace PyTorch `RoBERTa` and `DeBERTa-v3` models. Calculate exact **Perplexity**, **Burstiness**, and **Human vs. AI Probability**.
+8. **Multi-Lingual Translation (100+ Languages)**: Translate complex research papers with **Meta NLLB-200** or **Gemini Translation**, strictly preserving technical equations, Markdown tables, and layout formatting.
+9. **Hybrid Semantic Search Engine**: Perform natural language queries (`"Find papers discussing transformers across all my uploads"`) across your entire corpus with hybrid dense/sparse vector retrieval (`pgvector` + `Qdrant`) and re-ranking.
+10. **Enterprise Dashboard & Admin Panel**: Monitor real-time system metrics, storage quota, API usage, translation logs, and user role management (`Admin`, `Researcher`, `User`).
 
 ---
 
