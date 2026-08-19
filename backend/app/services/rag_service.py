@@ -663,7 +663,7 @@ Generate a mindmap for the document titled: {doc_title}<|im_end|>
 mindmap
   root(("{doc_title}"))
 """
-                output = llm(prompt, max_new_tokens=150, num_return_sequences=1, do_sample=True, temperature=0.1, top_p=0.9, return_full_text=False)
+                output = llm(prompt, max_new_tokens=400, num_return_sequences=1, do_sample=True, temperature=0.1, top_p=0.9, return_full_text=False)
                 generated = output[0]['generated_text'].strip()
                 
                 # Cleanup common markdown codeblock wrappers if the model hallucinates them

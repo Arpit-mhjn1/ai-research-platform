@@ -21,15 +21,25 @@ export default function MermaidViewer({ chart }: MermaidViewerProps) {
       }
     });
     if (containerRef.current && chart) {
-      mermaid.render("mermaid-svg-" + Math.random().toString(36).substring(7), chart).then(({ svg }) => {
+      const id = "mermaid-svg-" + Math.random().toString(36).substring(7);
+      
+      // Helper to clean up any orphaned error SVGs injected by Mermaid into the document body
+      const cleanupOrphanedSvgs = () => {
+        document.querySelectorAll('svg[id^="dmermaid-svg-"]').forEach(el => el.remove());
+        document.getElementById("d" + id)?.remove();
+      };
+
+      mermaid.render(id, chart).then(({ svg }) => {
         if (containerRef.current) {
           containerRef.current.innerHTML = svg;
         }
+        cleanupOrphanedSvgs();
       }).catch((e) => {
         console.error("Mermaid parsing failed", e);
         if (containerRef.current) {
-          containerRef.current.innerHTML = "<p class='text-red-500'>Failed to render diagram.</p>";
+          containerRef.current.innerHTML = "<p class='text-destructive'>Failed to render diagram.</p>";
         }
+        cleanupOrphanedSvgs();
       });
     }
   }, [chart]);
