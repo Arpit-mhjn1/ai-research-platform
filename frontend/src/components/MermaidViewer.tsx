@@ -3,15 +3,6 @@
 import React, { useEffect, useRef } from "react";
 import mermaid from "mermaid";
 
-mermaid.initialize({
-  startOnLoad: false,
-  theme: "dark", // We can use dark mode
-  securityLevel: "loose",
-  mindmap: {
-    padding: 20
-  }
-});
-
 interface MermaidViewerProps {
   chart: string;
 }
@@ -20,6 +11,15 @@ export default function MermaidViewer({ chart }: MermaidViewerProps) {
   const containerRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
+    const isDark = document.documentElement.classList.contains("dark");
+    mermaid.initialize({
+      startOnLoad: false,
+      theme: isDark ? "dark" : "default",
+      securityLevel: "loose",
+      mindmap: {
+        padding: 20
+      }
+    });
     if (containerRef.current && chart) {
       mermaid.render("mermaid-svg-" + Math.random().toString(36).substring(7), chart).then(({ svg }) => {
         if (containerRef.current) {
@@ -37,7 +37,7 @@ export default function MermaidViewer({ chart }: MermaidViewerProps) {
   return (
     <div 
       ref={containerRef} 
-      className="w-full h-full overflow-auto p-8 bg-gray-900 rounded-lg border border-gray-800 shadow-inner flex items-start justify-start [&>svg]:min-w-full [&>svg]:min-h-full" 
+      className="w-full h-full overflow-auto p-8 flex items-start justify-start [&>svg]:min-w-full [&>svg]:min-h-full" 
     />
   );
 }
