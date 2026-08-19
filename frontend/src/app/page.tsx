@@ -14,6 +14,8 @@ import {
   Languages,
   Layers,
   CheckCircle2,
+  Share2,
+  LayoutTemplate,
 } from "lucide-react";
 
 export default function LandingPage() {
@@ -38,6 +40,20 @@ export default function LandingPage() {
       desc: "Convert dense academic papers into structured, high-impact slide decks. Preview live using our Reveal.js engine or download compiled .PPTX PowerPoint files.",
       badge: "PPTX Export",
       href: "/presentations",
+    },
+    {
+      icon: Share2,
+      title: "Mind Map Studio",
+      desc: "Visually explore the hierarchical structure and key concepts of your documents with automatically synthesized, interactive Mermaid.js diagrams.",
+      badge: "NEW",
+      href: "/mindmap",
+    },
+    {
+      icon: LayoutTemplate,
+      title: "Infographic Studio",
+      desc: "Generate complete interactive Single-Page Application (SPA) HTML infographics with dynamic Chart.js visualizations directly from your documents.",
+      badge: "NEW",
+      href: "/infographic",
     },
     {
       icon: GitCompare,
