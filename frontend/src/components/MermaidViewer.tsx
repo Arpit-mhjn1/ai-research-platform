@@ -34,5 +34,10 @@ export default function MermaidViewer({ chart }: MermaidViewerProps) {
     }
   }, [chart]);
 
-  return <div ref={containerRef} className="w-full h-full flex items-center justify-center overflow-auto p-4 bg-gray-900 rounded-lg border border-gray-800 shadow-inner" />;
+  return (
+    <div 
+      ref={containerRef} 
+      className="w-full h-full overflow-auto p-8 bg-gray-900 rounded-lg border border-gray-800 shadow-inner flex items-start justify-start [&>svg]:min-w-full [&>svg]:min-h-full" 
+    />
+  );
 }

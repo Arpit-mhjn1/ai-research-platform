@@ -349,6 +349,8 @@ class RagService:
                     all_chunks = pool.submit(asyncio.run, fetch_and_ensure_chunks()).result(timeout=3.0)
             else:
                 all_chunks = asyncio.run(fetch_and_ensure_chunks())
+                
+            all_chunks = all_chunks or []
 
             # Advanced TF-IDF + Cosine Similarity Semantic Retrieval Scoring
             try:
@@ -373,7 +375,7 @@ class RagService:
                     score = float(similarities[idx])
                     
                     # Add a slight boost for exact phrase match
-                    if query.lower() in c.content.lower():
+                    if query and query.lower() in c.content.lower():
                         score += 0.2
                         
                     if score > 0:
@@ -385,9 +387,9 @@ class RagService:
                 if not scored and all_chunks:
                     scored = [(0.1, c) for c in all_chunks[:5]]
                     
-            except ImportError:
-                logger.warning("scikit-learn not available, using basic fallback scoring.")
-                scored = [(0.5, c) for c in all_chunks]
+            except Exception as ml_err:
+                logger.warning(f"ML scoring failed ({ml_err}), using basic fallback scoring.")
+                scored = [(0.5, c) for c in (all_chunks or [])]
 
             results = []
             # Pass up to 12 top chunks to synthesis engine for deep contextual coverage
@@ -661,14 +663,28 @@ Generate a mindmap for the document titled: {doc_title}<|im_end|>
 mindmap
   root(("{doc_title}"))
 """
-                output = llm(prompt, max_new_tokens=400, num_return_sequences=1, do_sample=True, temperature=0.5, top_p=0.9, return_full_text=False)
+                output = llm(prompt, max_new_tokens=150, num_return_sequences=1, do_sample=True, temperature=0.1, top_p=0.9, return_full_text=False)
                 generated = output[0]['generated_text'].strip()
                 
-                # Re-add the mindmap header and root if the model continued from the prompt correctly
-                full_syntax = f"mindmap\n  root((\"{doc_title}\"))\n" + generated
-                
                 # Cleanup common markdown codeblock wrappers if the model hallucinates them
-                full_syntax = full_syntax.replace("```mermaid", "").replace("```", "").strip()
+                generated = generated.replace("```mermaid", "").replace("```", "").strip()
+
+                # Force proper indentation so all generated nodes are children of the root
+                formatted_lines = []
+                for line in generated.split("\n"):
+                    if not line.strip() or line.strip().startswith("mindmap") or line.strip().startswith("root"):
+                        continue
+                    
+                    # Calculate current indentation, replace tabs with spaces
+                    leading_spaces = len(line) - len(line.lstrip())
+                    clean_text = line.lstrip()
+                    
+                    # Prepend 4 extra spaces so it nests perfectly under root
+                    formatted_lines.append("    " + (" " * leading_spaces) + clean_text)
+                    
+                # Re-add the mindmap header and root
+                clean_title = doc_title.replace('"', "'")
+                full_syntax = f"mindmap\n  root((\"{clean_title}\"))\n" + "\n".join(formatted_lines)
                 
                 return full_syntax
             except Exception as e:
