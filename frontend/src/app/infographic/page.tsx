@@ -106,16 +106,6 @@ export default function InfographicPage() {
 
       <div className="w-full min-h-[800px] flex rounded-3xl border border-black/10 dark:border-white/10 glass-panel overflow-hidden relative shadow-sm bg-slate-100 dark:bg-slate-900/50">
         
-        {htmlContent && !generating && (
-          <button
-            onClick={handleDownloadHtml}
-            className="absolute top-4 right-4 z-10 flex items-center gap-2 px-4 py-2 bg-slate-900 text-white text-xs font-semibold rounded-lg shadow-md hover:bg-slate-800 border border-slate-700 transition-colors"
-          >
-            <Download className="w-4 h-4" />
-            Download Source HTML
-          </button>
-        )}
-
         {!htmlContent && !generating && !error && (
           <div className="text-center text-muted-foreground w-full flex flex-col items-center justify-center">
             <Code className="w-16 h-16 mb-4 text-muted-foreground/40" />
@@ -152,6 +142,18 @@ export default function InfographicPage() {
           />
         )}
       </div>
+
+      {htmlContent && !generating && (
+        <div className="flex justify-center w-full mt-4">
+          <button
+            onClick={handleDownloadHtml}
+            className="flex items-center gap-2 px-6 py-3 bg-slate-900 text-white text-sm font-semibold rounded-xl shadow-lg hover:bg-slate-800 border border-slate-700 transition-colors"
+          >
+            <Download className="w-5 h-5" />
+            Download Source HTML
+          </button>
+        </div>
+      )}
     </div>
   );
 }
