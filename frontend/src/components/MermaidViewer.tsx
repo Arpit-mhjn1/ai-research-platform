@@ -46,26 +46,32 @@ export default function MermaidViewer({ chart }: MermaidViewerProps) {
   }, [chart]);
 
   const handleDownload = () => {
-    if (!containerRef.current) return;
-    const svgElement = containerRef.current.querySelector("svg");
-    if (!svgElement) return;
+    try {
+      if (!containerRef.current) return;
+      const svgElement = containerRef.current.querySelector("svg");
+      if (!svgElement) {
+        console.error("No SVG element found to download");
+        return;
+      }
 
-    // Add XML namespace if missing
-    if (!svgElement.getAttribute("xmlns")) {
-      svgElement.setAttribute("xmlns", "http://www.w3.org/2000/svg");
+      // Add XML namespace if missing
+      if (!svgElement.getAttribute("xmlns")) {
+        svgElement.setAttribute("xmlns", "http://www.w3.org/2000/svg");
+      }
+
+      const svgData = new XMLSerializer().serializeToString(svgElement);
+      const encodedData = encodeURIComponent(svgData);
+      const url = `data:image/svg+xml;charset=utf-8,${encodedData}`;
+      
+      const link = document.createElement("a");
+      link.href = url;
+      link.download = "mindmap.svg";
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+    } catch (err) {
+      console.error("Failed to download SVG:", err);
     }
-
-    const svgData = new XMLSerializer().serializeToString(svgElement);
-    const blob = new Blob([svgData], { type: "image/svg+xml;charset=utf-8" });
-    const url = URL.createObjectURL(blob);
-    
-    const link = document.createElement("a");
-    link.href = url;
-    link.download = "mindmap.svg";
-    document.body.appendChild(link);
-    link.click();
-    document.body.removeChild(link);
-    URL.revokeObjectURL(url);
   };
 
   return (
