@@ -644,14 +644,17 @@ class RagService:
             try:
                 prompt = f"""You are an expert data visualizer. Generate ONLY valid Mermaid.js mindmap syntax for the document titled '{doc_title}'.
 Do not output any markdown formatting like ```mermaid or ```. Start strictly with 'mindmap'.
-Follow this hierarchical structure:
+Your task is to extract the actual key concepts, themes, and hierarchical ideas from the context below. 
+DO NOT use placeholder text like "Topic 1" or "Subtopic A". Use the REAL information from the text.
+
+Example format:
 mindmap
-  root(("{doc_title.replace('"', "'")}"))
-    Topic 1
-      Subtopic 1
-      Subtopic 2
-    Topic 2
-      Subtopic A
+  root(("Main Document Subject"))
+    Actual Concept From Text
+      Specific Detail 1
+      Specific Detail 2
+    Another Concept
+      Related Detail
 
 Context from document:
 {context_str}
