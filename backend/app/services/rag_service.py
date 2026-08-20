@@ -1,5 +1,6 @@
 import json
 import uuid
+import re
 from typing import List, Dict, Any, AsyncGenerator, Optional
 from groq import Groq
 from sentence_transformers import SentenceTransformer
@@ -668,26 +669,15 @@ Context from document:
                 generated = response.choices[0].message.content.strip()
                 
                 # Cleanup common markdown codeblock wrappers if the model hallucinates them
-                generated = generated.replace("```mermaid", "").replace("```", "").strip()
-
-                # Force proper indentation so all generated nodes are children of the root
-                formatted_lines = []
-                for line in generated.split("\n"):
-                    if not line.strip() or line.strip().startswith("mindmap") or line.strip().startswith("root"):
-                        continue
-                    
-                    # Calculate current indentation, replace tabs with spaces
-                    leading_spaces = len(line) - len(line.lstrip())
-                    clean_text = line.lstrip()
-                    
-                    # Prepend 4 extra spaces so it nests perfectly under root
-                    formatted_lines.append("    " + (" " * leading_spaces) + clean_text)
-                    
-                # Re-add the mindmap header and root
-                clean_title = doc_title.replace('"', "'")
-                full_syntax = f"mindmap\n  root((\"{clean_title}\"))\n" + "\n".join(formatted_lines)
+                generated = re.sub(r"^```mermaid", "", generated, flags=re.MULTILINE)
+                generated = re.sub(r"^```", "", generated, flags=re.MULTILINE)
+                generated = generated.strip()
                 
-                return full_syntax
+                if not generated.startswith("mindmap"):
+                    clean_title = doc_title.replace('"', "'")
+                    generated = f"mindmap\n  root((\"{clean_title}\"))\n" + generated
+
+                return generated
             except Exception as e:
                 logger.error(f"Groq mindmap generation failed: {e}")
                 pass
