@@ -647,15 +647,16 @@ class RagService:
 Do not output any markdown formatting like ```mermaid or ```. Start strictly with 'mindmap'.
 Your task is to extract the actual key concepts, themes, and hierarchical ideas from the context below. 
 DO NOT use placeholder text like "Topic 1" or "Subtopic A". Use the REAL information from the text.
+To prevent syntax errors, wrap EVERY node text in parentheses and quotes like ("Your Text").
 
 Example format:
 mindmap
   root(("Main Document Subject"))
-    Actual Concept From Text
-      Specific Detail 1
-      Specific Detail 2
-    Another Concept
-      Related Detail
+    ("Actual Concept From Text")
+      ("Specific Detail 1")
+      ("Specific Detail 2")
+    ("Another Concept")
+      ("Related Detail")
 
 Context from document:
 {context_str}
@@ -687,8 +688,13 @@ Context from document:
                         in_mindmap = True
                     if in_mindmap:
                         # Wrap nodes with quotes if they contain special characters and aren't already wrapped
-                        # Mermaid throws syntax errors for nodes like: Topic: Data
-                        # This is a basic safety clean, but we mainly trust the model.
+                        stripped = line.strip()
+                        if stripped and not (stripped.startswith("root") or "(" in stripped or "[" in stripped or "{" in stripped):
+                            # Count leading spaces to preserve indentation
+                            leading_spaces = len(line) - len(line.lstrip())
+                            # Wrap the text in ("...")
+                            clean_stripped = stripped.replace('"', "'")
+                            line = (" " * leading_spaces) + f'("{clean_stripped}")'
                         valid_lines.append(line)
                 
                 generated = "\n".join(valid_lines)
