@@ -647,16 +647,16 @@ class RagService:
 Do not output any markdown formatting like ```mermaid or ```. Start strictly with 'mindmap'.
 Your task is to extract the actual key concepts, themes, and hierarchical ideas from the context below. 
 DO NOT use placeholder text like "Topic 1" or "Subtopic A". Use the REAL information from the text.
-To prevent syntax errors, wrap EVERY node text in parentheses and quotes like ("Your Text").
+Output standard plain text for nodes without any shape wrappers.
 
 Example format:
 mindmap
   root(("Main Document Subject"))
-    ("Actual Concept From Text")
-      ("Specific Detail 1")
-      ("Specific Detail 2")
-    ("Another Concept")
-      ("Related Detail")
+    Actual Concept From Text
+      Specific Detail 1
+      Specific Detail 2
+    Another Concept
+      Related Detail
 
 Context from document:
 {context_str}
@@ -668,6 +668,7 @@ Context from document:
                     max_tokens=600
                 )
                 generated = response.choices[0].message.content.strip()
+                logger.info(f"RAW GROQ MINDMAP OUTPUT: {repr(generated)}")
                 
                 # Extract mermaid block if model hallucinates markdown wrappers
                 match = re.search(r"```(?:mermaid)?(.*?)```", generated, flags=re.DOTALL | re.IGNORECASE)
@@ -687,14 +688,21 @@ Context from document:
                     if line.strip().lower().startswith("mindmap"):
                         in_mindmap = True
                     if in_mindmap:
-                        # Wrap nodes with quotes if they contain special characters and aren't already wrapped
                         stripped = line.strip()
-                        if stripped and not (stripped.startswith("root") or "(" in stripped or "[" in stripped or "{" in stripped):
-                            # Count leading spaces to preserve indentation
+                        if stripped and not stripped.startswith("mindmap"):
                             leading_spaces = len(line) - len(line.lstrip())
-                            # Wrap the text in ("...")
-                            clean_stripped = stripped.replace('"', "'")
-                            line = (" " * leading_spaces) + f'("{clean_stripped}")'
+                            if stripped.startswith("root"):
+                                # Ensure root node is properly formatted with double parentheses
+                                inner_text = stripped.replace("root", "").strip("()\"'[]{} ")
+                                clean_stripped = inner_text.replace('"', "'")
+                                line = (" " * leading_spaces) + f'root(("{clean_stripped}"))'
+                            else:
+                                # For all other nodes, create a valid Mermaid node ID and shape
+                                # Syntax: id["Text"]
+                                clean_stripped = stripped.strip("()\"'[]{} ")
+                                clean_stripped = clean_stripped.replace('"', "'")
+                                node_id = f"n{len(valid_lines)}"
+                                line = (" " * leading_spaces) + f'{node_id}["{clean_stripped}"]'
                         valid_lines.append(line)
                 
                 generated = "\n".join(valid_lines)
