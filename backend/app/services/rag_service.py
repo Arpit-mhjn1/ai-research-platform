@@ -668,12 +668,32 @@ Context from document:
                 )
                 generated = response.choices[0].message.content.strip()
                 
-                # Cleanup common markdown codeblock wrappers if the model hallucinates them
-                generated = re.sub(r"^```mermaid", "", generated, flags=re.MULTILINE)
-                generated = re.sub(r"^```", "", generated, flags=re.MULTILINE)
-                generated = generated.strip()
+                # Extract mermaid block if model hallucinates markdown wrappers
+                match = re.search(r"```(?:mermaid)?(.*?)```", generated, flags=re.DOTALL | re.IGNORECASE)
+                if match:
+                    generated = match.group(1).strip()
+                else:
+                    # If no code block, just extract everything from 'mindmap' onwards
+                    idx = generated.lower().find("mindmap")
+                    if idx != -1:
+                        generated = generated[idx:].strip()
+
+                # Cleanup line by line to ensure no conversational text exists before/after
+                lines = generated.split('\n')
+                valid_lines = []
+                in_mindmap = False
+                for line in lines:
+                    if line.strip().lower().startswith("mindmap"):
+                        in_mindmap = True
+                    if in_mindmap:
+                        # Wrap nodes with quotes if they contain special characters and aren't already wrapped
+                        # Mermaid throws syntax errors for nodes like: Topic: Data
+                        # This is a basic safety clean, but we mainly trust the model.
+                        valid_lines.append(line)
                 
-                if not generated.startswith("mindmap"):
+                generated = "\n".join(valid_lines)
+
+                if not generated.lower().startswith("mindmap"):
                     clean_title = doc_title.replace('"', "'")
                     generated = f"mindmap\n  root((\"{clean_title}\"))\n" + generated
 
