@@ -633,38 +633,36 @@ class RagService:
         return {"answer": "\n".join(answer_lines), "citations": citations}
 
     def _local_mindmap_synthesis(self, doc_title: str, all_chunks: List[Dict[str, Any]]) -> str:
-        """Generates Mermaid.js mindmap syntax representing the document structure."""
+        """Generates Mermaid.js mindmap syntax representing the document structure using Groq."""
         if not all_chunks:
             return "mindmap\n  root((No content available))"
 
         # Limit context to avoid context window overflow
-        context_str = " ".join([getattr(c, "content", c.get("content", "")) for c in all_chunks[:10]])[:2500]
+        context_str = " ".join([getattr(c, "content", c.get("content", "")) for c in all_chunks[:15]])[:4000]
 
-        llm = self._get_local_llm()
-        if llm:
+        if self.groq_client:
             try:
-                # Prompt Qwen to generate strict mermaid mindmap syntax
-                prompt = f"""<|im_start|>system
-You are a helpful AI assistant that ONLY outputs valid Mermaid.js mindmap syntax. Do not output markdown code blocks (```). Just the raw mermaid syntax starting with 'mindmap'.
-Follow this syntax strictly:
+                prompt = f"""You are an expert data visualizer. Generate ONLY valid Mermaid.js mindmap syntax for the document titled '{doc_title}'.
+Do not output any markdown formatting like ```mermaid or ```. Start strictly with 'mindmap'.
+Follow this hierarchical structure:
 mindmap
-  root((Document Title))
+  root(("{doc_title.replace('"', "'")}"))
     Topic 1
       Subtopic 1
       Subtopic 2
     Topic 2
       Subtopic A
 
-Context:
-{context_str}<|im_end|>
-<|im_start|>user
-Generate a mindmap for the document titled: {doc_title}<|im_end|>
-<|im_start|>assistant
-mindmap
-  root(("{doc_title}"))
+Context from document:
+{context_str}
 """
-                output = llm(prompt, max_new_tokens=400, num_return_sequences=1, do_sample=True, temperature=0.1, top_p=0.9, return_full_text=False)
-                generated = output[0]['generated_text'].strip()
+                response = self.groq_client.chat.completions.create(
+                    model="openai/gpt-oss-120b",
+                    messages=[{"role": "user", "content": prompt}],
+                    temperature=0.1,
+                    max_tokens=600
+                )
+                generated = response.choices[0].message.content.strip()
                 
                 # Cleanup common markdown codeblock wrappers if the model hallucinates them
                 generated = generated.replace("```mermaid", "").replace("```", "").strip()
@@ -688,7 +686,7 @@ mindmap
                 
                 return full_syntax
             except Exception as e:
-                logger.error(f"Local mindmap generation failed: {e}")
+                logger.error(f"Groq mindmap generation failed: {e}")
                 pass
                 
         # Fallback dummy mindmap
