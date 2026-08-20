@@ -23,6 +23,9 @@ export default function InfographicPage() {
     try {
       const res = await documentsApi.list();
       setDocuments(res.items);
+      if (!activeDoc && res.items.length > 0) {
+        setActiveDoc(res.items[0]);
+      }
     } catch (err) {
       console.error(err);
     } finally {

@@ -19,7 +19,7 @@ import {
   RefreshCw,
 } from "lucide-react";
 import { HeartbeatLoader } from "@/components/ui/HeartbeatLoader";
-import { presentationsApi } from "@/lib/api";
+import { presentationsApi, documentsApi } from "@/lib/api";
 import { useAppStore } from "@/lib/store";
 import { PresentationDeck, SlideItem } from "@/lib/types";
 import { useToast } from "@/components/ui/Toast";
@@ -38,13 +38,28 @@ export default function PresentationsPage() {
 
   useEffect(() => {
     async function loadDecks() {
-      if (!activeDoc) {
+      let currentActive = activeDoc;
+      if (!currentActive) {
+        try {
+          const docList = await documentsApi.list();
+          if (docList.items && docList.items.length > 0) {
+            currentActive = docList.items[0];
+            useAppStore.setState({ activeDoc: currentActive });
+          }
+        } catch (e) {
+          console.error(e);
+        }
+      }
+      
+      if (!currentActive) {
         setDecks([]);
+        setLoading(false);
         return;
       }
+
       setLoading(true);
       try {
-        const list = await presentationsApi.list(activeDoc.id);
+        const list = await presentationsApi.list(currentActive.id);
         setDecks(list || []);
         if (list?.length > 0) setActiveSlideIndex(0);
       } catch (err) {
