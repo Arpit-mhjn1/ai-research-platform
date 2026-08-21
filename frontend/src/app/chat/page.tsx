@@ -17,6 +17,8 @@ import {
   Plus,
   MessageSquare,
 } from "lucide-react";
+import ReactMarkdown from "react-markdown";
+import remarkGfm from "remark-gfm";
 import { documentsApi, chatsApi } from "@/lib/api";
 import { useAppStore } from "@/lib/store";
 import { DocumentItem, ChatSession, ChatMessageItem, CitationHighlight } from "@/lib/types";
@@ -493,8 +495,14 @@ export default function ChatRAGPage() {
                   }`}
                 >
                   {/* Message Content */}
-                  <div className="whitespace-pre-wrap font-sans">
-                    {msg.content || (isStreaming ? <span className="animate-pulse font-mono text-[#5d429f]">Synthesizing answer...</span> : "")}
+                  <div className="whitespace-pre-wrap font-sans prose dark:prose-invert prose-sm max-w-none">
+                    {msg.content ? (
+                      <ReactMarkdown remarkPlugins={[remarkGfm]}>
+                        {msg.content}
+                      </ReactMarkdown>
+                    ) : (
+                      isStreaming ? <span className="animate-pulse font-mono text-[#5d429f]">Synthesizing answer...</span> : ""
+                    )}
                   </div>
 
                   {/* CITATION PILLS (Click-to-Highlight in left PDF viewer) */}

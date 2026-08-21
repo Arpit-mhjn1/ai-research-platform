@@ -14,6 +14,8 @@ import {
   Lightbulb,
   Key,
 } from "lucide-react";
+import ReactMarkdown from "react-markdown";
+import remarkGfm from "remark-gfm";
 import { summariesApi, documentsApi } from "@/lib/api";
 import { useAppStore } from "@/lib/store";
 import { SummaryItem, SummaryType, DocumentItem } from "@/lib/types";
@@ -244,7 +246,9 @@ export default function SummariesPage() {
                   </div>
                 ) : (
                   <div className="prose dark:prose-invert prose-sm max-w-none font-sans leading-relaxed text-slate-800 dark:text-white/90 whitespace-pre-wrap">
-                    {currentSummary.content}
+                    <ReactMarkdown remarkPlugins={[remarkGfm]}>
+                      {currentSummary.content}
+                    </ReactMarkdown>
                   </div>
                 )}
               </div>
