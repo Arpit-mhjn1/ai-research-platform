@@ -490,27 +490,7 @@ class RagService:
         )
 
         # Run CogniDoc Custom Analytical RAG Engine exclusively for RAG chat
-        try:
-            if self.groq_client:
-                import asyncio
-                def _call_groq():
-                    response = self.groq_client.chat.completions.create(
-                        messages=[
-                            {"role": "system", "content": "You are CogniDoc AI, an expert scientific research and documental intelligence assistant. Answer the user query thoroughly and accurately based ONLY on the provided context chunks below. When referencing specific facts, cite the exact page number like (Page X) or [Page X]."},
-                            {"role": "user", "content": f"CONTEXT CHUNKS:\n{context_str}\n\nUSER QUERY: {query}"}
-                        ],
-                        model=settings.GROQ_MODEL,
-                        temperature=0.3,
-                        max_tokens=600
-                    )
-                    return response.choices[0].message.content
-                answer = await asyncio.to_thread(_call_groq)
-            else:
-                answer = await asyncio.to_thread(self._local_rag_synthesis, query, retrieved_chunks)
-        except Exception as e:
-            logger.error(f"Groq RAG generation failed: {e}")
-            import asyncio
-            answer = await asyncio.to_thread(self._local_rag_synthesis, query, retrieved_chunks)
+        answer = self._local_rag_synthesis(query, retrieved_chunks)
 
         # Build citation list for front-end click-to-highlight functionality
         citations = []
