@@ -11,6 +11,10 @@ interface AppState {
   isMobileSidebarOpen: boolean;
   isSidebarCollapsed: boolean;
   
+  // Cached Studio Outputs
+  mindMapCache: Record<string, string>;
+  infographicCache: Record<string, string>;
+
   // Actions
   setAuth: (user: User | null, token: string | null) => void;
   logout: () => void;
@@ -20,6 +24,10 @@ interface AppState {
   toggleTheme: () => void;
   setMobileSidebarOpen: (isOpen: boolean) => void;
   setSidebarCollapsed: (isCollapsed: boolean) => void;
+  
+  // Cache Actions
+  setMindMapCache: (docId: string, syntax: string) => void;
+  setInfographicCache: (docId: string, html: string) => void;
 }
 
 export const useAppStore = create<AppState>((set) => ({
@@ -31,6 +39,8 @@ export const useAppStore = create<AppState>((set) => ({
   theme: typeof window !== "undefined" ? (localStorage.getItem("docly_theme") as "light" | "dark") || "light" : "light",
   isMobileSidebarOpen: false,
   isSidebarCollapsed: false,
+  mindMapCache: {},
+  infographicCache: {},
 
   setAuth: (user, token) => {
     if (typeof window !== "undefined") {
@@ -48,7 +58,7 @@ export const useAppStore = create<AppState>((set) => ({
       localStorage.removeItem("access_token");
       localStorage.removeItem("refresh_token");
     }
-    set({ user: null, token: null, activeDoc: null, activeChat: null });
+    set({ user: null, token: null, activeDoc: null, activeChat: null, mindMapCache: {}, infographicCache: {} });
   },
 
   setActiveDoc: (doc) => set({ activeDoc: doc, targetCitationPage: 1 }),
@@ -73,4 +83,7 @@ export const useAppStore = create<AppState>((set) => ({
 
   setMobileSidebarOpen: (isOpen) => set({ isMobileSidebarOpen: isOpen }),
   setSidebarCollapsed: (isCollapsed) => set({ isSidebarCollapsed: isCollapsed }),
+  
+  setMindMapCache: (docId, syntax) => set((state) => ({ mindMapCache: { ...state.mindMapCache, [docId]: syntax } })),
+  setInfographicCache: (docId, html) => set((state) => ({ infographicCache: { ...state.infographicCache, [docId]: html } })),
 }));

@@ -7,7 +7,7 @@ import { DocumentItem } from "@/lib/types";
 import { LayoutTemplate, Download, Code } from "lucide-react";
 
 export default function InfographicPage() {
-  const { activeDoc, setActiveDoc } = useAppStore();
+  const { activeDoc, setActiveDoc, infographicCache, setInfographicCache } = useAppStore();
   const [documents, setDocuments] = useState<DocumentItem[]>([]);
   const [loadingDocs, setLoadingDocs] = useState(true);
   
@@ -18,6 +18,15 @@ export default function InfographicPage() {
   useEffect(() => {
     fetchDocs();
   }, []);
+
+  // Restore from cache when active doc changes
+  useEffect(() => {
+    if (activeDoc && infographicCache[activeDoc.id]) {
+      setHtmlContent(infographicCache[activeDoc.id]);
+    } else {
+      setHtmlContent(null);
+    }
+  }, [activeDoc, infographicCache]);
 
   const fetchDocs = async () => {
     try {
@@ -41,6 +50,7 @@ export default function InfographicPage() {
     try {
       const res = await summariesApi.generateInfographic(activeDoc.id);
       setHtmlContent(res.html_content);
+      setInfographicCache(activeDoc.id, res.html_content);
     } catch (err: any) {
       console.error(err);
       setError(err.response?.data?.detail || "Failed to generate infographic.");

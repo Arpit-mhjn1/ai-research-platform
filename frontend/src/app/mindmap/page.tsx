@@ -8,7 +8,7 @@ import MermaidViewer from "@/components/MermaidViewer";
 import { Network } from "lucide-react";
 
 export default function MindMapPage() {
-  const { activeDoc, setActiveDoc } = useAppStore();
+  const { activeDoc, setActiveDoc, mindMapCache, setMindMapCache } = useAppStore();
   const [documents, setDocuments] = useState<DocumentItem[]>([]);
   const [loadingDocs, setLoadingDocs] = useState(true);
   
@@ -19,6 +19,15 @@ export default function MindMapPage() {
   useEffect(() => {
     fetchDocs();
   }, []);
+
+  // Restore from cache when active doc changes
+  useEffect(() => {
+    if (activeDoc && mindMapCache[activeDoc.id]) {
+      setMermaidSyntax(mindMapCache[activeDoc.id]);
+    } else {
+      setMermaidSyntax(null);
+    }
+  }, [activeDoc, mindMapCache]);
 
   const fetchDocs = async () => {
     try {
@@ -42,6 +51,7 @@ export default function MindMapPage() {
     try {
       const res = await summariesApi.generateMindmap(activeDoc.id);
       setMermaidSyntax(res.mermaid_syntax);
+      setMindMapCache(activeDoc.id, res.mermaid_syntax);
     } catch (err: any) {
       console.error(err);
       setError(err.response?.data?.detail || "Failed to generate mind map.");
