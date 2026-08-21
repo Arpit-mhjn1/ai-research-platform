@@ -583,11 +583,19 @@ class RagService:
             except StopIteration:
                 return None
 
+        line_buffer = ""
         while True:
             token = await loop.run_in_executor(None, get_next)
             if token is None:
+                if line_buffer:
+                    yield f"data: {json.dumps({'type': 'token', 'content': line_buffer})}\n\n"
                 break
-            yield f"data: {json.dumps({'type': 'token', 'content': token})}\n\n"
+            
+            line_buffer += token
+            # Yield when a newline or sentence boundary is reached
+            if any(char in token for char in ["\n", ".", "!", "?"]):
+                yield f"data: {json.dumps({'type': 'token', 'content': line_buffer})}\n\n"
+                line_buffer = ""
 
         # Stream footer
         pages_mentioned = sorted(list(set([c.get("page_number", 1) for c in top_chunks])))
