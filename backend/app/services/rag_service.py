@@ -511,23 +511,95 @@ class RagService:
 
     async def stream_answer(self, query: str, retrieved_chunks: List[Dict[str, Any]]) -> AsyncGenerator[str, None]:
         """
-        Stream response via Server-Sent Events (SSE) for real-time chat feel.
+        Stream response via Server-Sent Events (SSE) for real-time chat feel using actual LLM token streaming.
         """
-        result = await self.generate_answer(query, retrieved_chunks)
-        answer = result["answer"]
-        citations = result["citations"]
+        import asyncio
+        import json
+        import re
 
-        # Stream words smoothly
-        words = answer.split(" ")
-        for i, word in enumerate(words):
-            chunk_data = json.dumps({"type": "token", "content": word + (" " if i < len(words) - 1 else "")})
-            yield f"data: {chunk_data}\n\n"
-            import asyncio
-            await asyncio.sleep(0.015)
+        citations = []
+        for c in retrieved_chunks:
+            citations.append({
+                "chunk_id": str(c["id"]),
+                "document_id": str(c["document_id"]),
+                "page_number": c["page_number"],
+                "quote": c["content"][:150] + "..." if len(c["content"]) > 150 else c["content"],
+                "score": round(c.get("score", 0.95), 3)
+            })
 
-        # Send final citations packet
-        citations_data = json.dumps({"type": "citations", "citations": citations})
-        yield f"data: {citations_data}\n\n"
+        if not retrieved_chunks:
+            msg = f"We searched across your uploaded documents for **'{query}'**, but could not locate explicit references."
+            yield f"data: {json.dumps({'type': 'token', 'content': msg})}\n\n"
+            yield f"data: {json.dumps({'type': 'citations', 'citations': citations})}\n\n"
+            yield "data: [DONE]\n\n"
+            return
+
+        # Setup true streaming
+        llm = self._get_local_llm()
+        if not llm:
+            # Fallback if no LLM installed
+            result = await asyncio.to_thread(self.generate_answer, query, retrieved_chunks)
+            words = result["answer"].split(" ")
+            for i, word in enumerate(words):
+                chunk_data = json.dumps({"type": "token", "content": word + (" " if i < len(words) - 1 else "")})
+                yield f"data: {chunk_data}\n\n"
+                await asyncio.sleep(0.015)
+            yield f"data: {json.dumps({'type': 'citations', 'citations': citations})}\n\n"
+            yield "data: [DONE]\n\n"
+            return
+
+        top_chunks = retrieved_chunks
+        context_str = " ".join([f"[Page {c.get('page_number', 1)}] {c.get('content', '')}" for c in top_chunks])
+        words = re.findall(r'\S+', context_str)
+        if len(words) > 2000:
+            context_str = " ".join(words[:2000])
+
+        prompt = f"<|im_start|>system\nYou are a helpful AI assistant. Use the following context to complete the user's task.\n\nContext:\n{context_str}<|im_end|>\n<|im_start|>user\nTask: {query}<|im_end|>\n<|im_start|>assistant\n"
+
+        from transformers import TextIteratorStreamer
+        import threading
+        streamer = TextIteratorStreamer(llm.tokenizer, skip_prompt=True, skip_special_tokens=True)
+        generation_kwargs = dict(
+            text_inputs=prompt,
+            max_new_tokens=400,
+            streamer=streamer,
+            do_sample=True,
+            temperature=0.7,
+            top_p=0.9,
+            return_full_text=False
+        )
+        
+        thread = threading.Thread(target=llm, kwargs=generation_kwargs)
+        thread.start()
+
+        # Stream header
+        header = "### Generative AI Response\n"
+        yield f"data: {json.dumps({'type': 'token', 'content': header})}\n\n"
+
+        loop = asyncio.get_event_loop()
+        def get_next():
+            try:
+                return next(streamer)
+            except StopIteration:
+                return None
+
+        while True:
+            token = await loop.run_in_executor(None, get_next)
+            if token is None:
+                break
+            yield f"data: {json.dumps({'type': 'token', 'content': token})}\n\n"
+
+        # Stream footer
+        pages_mentioned = sorted(list(set([c.get("page_number", 1) for c in top_chunks])))
+        pages_str = ", ".join(f"**Page {p}**" for p in pages_mentioned)
+        footer = f"\n\n#### Referenced Context (From {pages_str})\n"
+        for c in top_chunks[:3]:
+            clean_quote = re.sub(r'\s+', ' ', c['content'][:250]).strip()
+            footer += f"> *\"{clean_quote}...\"* **[Page {c.get('page_number', 1)}]**\n"
+        footer += "\n💡 *Click any highlighted `[Page X]` citation marker below to jump directly to that page inside the interactive PDF viewer.*"
+        
+        yield f"data: {json.dumps({'type': 'token', 'content': footer})}\n\n"
+        yield f"data: {json.dumps({'type': 'citations', 'citations': citations})}\n\n"
         yield "data: [DONE]\n\n"
 
     def _local_summary_synthesis(self, doc_title: str, summary_type: str, all_chunks: List[Dict[str, Any]], custom_instructions: str = "") -> Dict[str, Any]:
