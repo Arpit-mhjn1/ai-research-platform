@@ -416,17 +416,17 @@ class RagService:
         if not retrieved_chunks:
             return f"We searched across your uploaded documents for **'{query}'**, but could not locate explicit references. Please try broadening your search or uploading relevant research papers."
 
-        # Grab the top chunks for context
-        top_chunks = retrieved_chunks[:5]
+        # Grab the chunks for context
+        top_chunks = retrieved_chunks
         
         # Build context string
         context_str = " ".join([f"[Page {c.get('page_number', 1)}] {c.get('content', '')}" for c in top_chunks])
         
-        # Limit context to avoid exceeding model's max token length (T5 limit is typically 512-1024 tokens)
+        # Limit context to avoid exceeding reasonable CPU inference time, but allow enough for full RAG
         import re
         words = re.findall(r'\S+', context_str)
-        if len(words) > 400:
-            context_str = " ".join(words[:400])
+        if len(words) > 2000:
+            context_str = " ".join(words[:2000])
 
         llm = self._get_local_llm()
         if llm:
