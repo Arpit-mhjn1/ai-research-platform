@@ -1,6 +1,6 @@
-# CogniDoc Enterprise — Production Kubernetes (`k8s/`) Manifests
+# Docly Enterprise — Production Kubernetes (`k8s/`) Manifests
 
-This directory contains production-ready Kubernetes manifests for deploying the **CogniDoc Enterprise AI Research & Documental Intelligence Platform** to any compliant cluster (AWS EKS, GCP GKE, Azure AKS, or bare-metal K3s/RKE2).
+This directory contains production-ready Kubernetes manifests for deploying the **Docly AI Research and Documental Intelligence Research & Documental Intelligence Platform** to any compliant cluster (AWS EKS, GCP GKE, Azure AKS, or bare-metal K3s/RKE2).
 
 ---
 

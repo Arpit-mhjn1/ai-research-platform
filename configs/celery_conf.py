@@ -1,7 +1,7 @@
 import os
 
 # ==============================================================================
-# CELERY ASYNC WORKER & BEAT CONFIGURATION FOR COGNIDOC ENTERPRISE
+# CELERY ASYNC WORKER & BEAT CONFIGURATION FOR DOCLY ENTERPRISE
 # ==============================================================================
 
 # Broker and Result Backend

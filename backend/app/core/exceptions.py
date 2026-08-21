@@ -2,8 +2,8 @@ from fastapi import HTTPException, status
 from typing import Any, Dict, Optional
 
 
-class CogniDocException(Exception):
-    """Base class for all custom enterprise exceptions in CogniDoc platform."""
+class DoclyException(Exception):
+    """Base class for all custom enterprise exceptions in Docly platform."""
     def __init__(self, message: str, details: Optional[Dict[str, Any]] = None):
         self.message = message
         self.details = details or {}
@@ -35,16 +35,16 @@ class ForbiddenException(HTTPException):
         )
 
 
-class DocumentParsingException(CogniDocException):
+class DocumentParsingException(DoclyException):
     """Raised when PyMuPDF or Unstructured.io fails to extract content."""
     pass
 
 
-class VectorIndexException(CogniDocException):
+class VectorIndexException(DoclyException):
     """Raised during Qdrant or pgvector insertion/retrieval failures."""
     pass
 
 
-class ExternalServiceException(CogniDocException):
+class ExternalServiceException(DoclyException):
     """Raised when an external API (Gemini, CrossRef, SciSpacy) fails or rate-limits."""
     pass

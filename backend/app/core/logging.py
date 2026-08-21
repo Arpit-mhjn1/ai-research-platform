@@ -7,7 +7,7 @@ from pathlib import Path
 # Setup central logger setup helper
 def setup_logging(config_path: str = "configs/logging_config.yaml") -> logging.Logger:
     """
-    Load structured YAML/JSON logging configuration for CogniDoc Enterprise.
+    Load structured YAML/JSON logging configuration for Docly Enterprise.
     Falls back to console stream logger if configuration file is not found.
     """
     # Ensure log directory exists if file logging is enabled
@@ -30,7 +30,7 @@ def setup_logging(config_path: str = "configs/logging_config.yaml") -> logging.L
         )
 
     logger = logging.getLogger("cognidoc")
-    logger.info("CogniDoc structured logging setup initialized.")
+    logger.info("Docly structured logging setup initialized.")
     return logger
 
 

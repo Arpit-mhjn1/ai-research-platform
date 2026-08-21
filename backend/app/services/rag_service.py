@@ -61,7 +61,7 @@ class RecursiveCharacterTextSplitter:
 
 class RagService:
     """
-    CogniDoc Enterprise RAG Engine.
+    Docly Enterprise RAG Engine.
     Handles semantic chunking, vector embedding, Qdrant / pgvector indexing,
     hybrid dense retrieval, and Gemini 1.5 Pro/Flash LLM generation with exact page citation tracking.
     """
@@ -96,7 +96,7 @@ class RagService:
                 logger.error(f"Groq initialization failed: {e}")
         else:
             self.llm_configured = False
-            logger.info("External LLM bypassed. Using CogniDoc Custom Semantic Analytical RAG Engine.")
+            logger.info("External LLM bypassed. Using Docly Custom Semantic Analytical RAG Engine.")
             
         if RagService._embedding_model is None:
             logger.info("Loading local sentence-transformers model (all-MiniLM-L6-v2) for embeddings...")
@@ -410,7 +410,7 @@ class RagService:
 
     def _local_rag_synthesis(self, query: str, retrieved_chunks: List[Dict[str, Any]]) -> str:
         """
-        CogniDoc Custom Advanced Generative RAG Engine.
+        Docly Custom Advanced Generative RAG Engine.
         Uses a local HuggingFace LLM (Flan-T5) to synthesize a direct answer from the context chunks.
         """
         if not retrieved_chunks:
@@ -473,7 +473,7 @@ class RagService:
 
     async def generate_answer(self, query: str, retrieved_chunks: List[Dict[str, Any]], history: List[Dict[str, str]] = None) -> Dict[str, Any]:
         """
-        Generate answer with exact page citations using Gemini 1.5 Pro/Flash or CogniDoc Custom Analytical RAG Engine.
+        Generate answer with exact page citations using Gemini 1.5 Pro/Flash or Docly Custom Analytical RAG Engine.
         Returns both the answer text and a structured list of citation markers for the PDF viewer.
         """
         context_str = "\n\n".join([
@@ -482,14 +482,14 @@ class RagService:
         ])
 
         system_prompt = (
-            "You are CogniDoc AI, an expert scientific research and documental intelligence assistant. "
+            "You are Docly AI, an expert scientific research and documental intelligence assistant. "
             "Answer the user query thoroughly and accurately based ONLY on the provided context chunks below. "
             "When referencing specific facts, cite the exact page number like (Page X) or [Page X].\n\n"
             f"CONTEXT CHUNKS:\n{context_str}\n\n"
             f"USER QUERY: {query}"
         )
 
-        # Run CogniDoc Custom Analytical RAG Engine exclusively for RAG chat
+        # Run Docly Custom Analytical RAG Engine exclusively for RAG chat
         answer = self._local_rag_synthesis(query, retrieved_chunks)
 
         # Build citation list for front-end click-to-highlight functionality
@@ -887,7 +887,7 @@ Context: {context_str}<|im_end|>
         """Uses Groq to generate a complete interactive HTML SPA infographic based on document context."""
         context_str = "\n".join([f"- {c['content'][:300]}" for c in all_chunks[:15]])
         
-        prompt = f"""You are CogniDoc Enterprise AI. 
+        prompt = f"""You are Docly AI Research and Documental Intelligence. 
 Generate a complete, interactive Single-Page Application (SPA) infographic based on the following document context.
 Document Title: {doc_title}
 
@@ -930,7 +930,7 @@ Ensure your entire output is valid HTML5."""
             try:
                 context_str = "\n\n".join([f"[Page {c['page_number']}] {c['content']}" for c in all_chunks[:25]])
                 prompt = (
-                    f"You are CogniDoc Enterprise AI. Generate a structured, professional '{summary_type}' for the document titled '{doc_title}'.\n"
+                    f"You are Docly AI Research and Documental Intelligence. Generate a structured, professional '{summary_type}' for the document titled '{doc_title}'.\n"
                     f"Custom Instructions: {custom_instructions}\n\n"
                     f"DOCUMENT EXCERPTS (across chapters and pages):\n{context_str}\n\n"
                     f"Format the output in clean Markdown with clear section headers (###) and exact citations like [Page X]."

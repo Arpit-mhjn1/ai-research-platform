@@ -50,7 +50,7 @@ class CitationService:
 
         # Check for institution / journal / publisher
         journal = "Academic Research & Documental Corpus"
-        publisher = "CogniDoc Academic Press"
+        publisher = "Docly Academic Press"
         if "AMRITSAR GROUP OF COLLEGES" in header_text.upper():
             journal = "Essence of Indian Knowledge Tradition Project Report (B.Tech CoE)"
             publisher = "Department of Computer Science & Engineering, Amritsar Group of Colleges"
@@ -79,7 +79,7 @@ class CitationService:
             try:
                 if doi:
                     url = f"https://api.crossref.org/works/{doi}"
-                    headers = {"User-Agent": f"CogniDoc/{settings.VERSION} (mailto:{settings.CROSSREF_MAILTO})"}
+                    headers = {"User-Agent": f"Docly/{settings.VERSION} (mailto:{settings.CROSSREF_MAILTO})"}
                     resp = await client.get(url, headers=headers)
                     if resp.status_code == 200:
                         item = resp.json().get("message", {})
@@ -105,7 +105,7 @@ class CitationService:
                     # Query CrossRef using clean title, but strictly verify semantic/string overlap
                     search_query = clean_title if len(clean_title) > 6 else document_title
                     url = f"https://api.crossref.org/works?query.title={search_query}&rows=1"
-                    headers = {"User-Agent": f"CogniDoc/{settings.VERSION} (mailto:{settings.CROSSREF_MAILTO})"}
+                    headers = {"User-Agent": f"Docly/{settings.VERSION} (mailto:{settings.CROSSREF_MAILTO})"}
                     resp = await client.get(url, headers=headers)
                     if resp.status_code == 200:
                         items = resp.json().get("message", {}).get("items", [])

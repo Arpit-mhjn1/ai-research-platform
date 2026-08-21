@@ -123,7 +123,7 @@ async def get_presentation_file_content(
         file_bytes = PptService.generate_pptx_bytes(title=ppt.title, slides=slides, theme=ppt.theme)
         storage.upload_file(io.BytesIO(file_bytes), ppt.s3_key, content_type="application/vnd.openxmlformats-officedocument.presentationml.presentation")
 
-    clean_filename = "".join(c for c in ppt.title if c.isalnum() or c in (" ", "-", "_")).strip() or "CogniDoc_Presentation"
+    clean_filename = "".join(c for c in ppt.title if c.isalnum() or c in (" ", "-", "_")).strip() or "Docly_Presentation"
     return Response(
         content=file_bytes,
         media_type="application/vnd.openxmlformats-officedocument.presentationml.presentation",

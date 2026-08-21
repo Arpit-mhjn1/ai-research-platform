@@ -37,7 +37,7 @@ preload_app = True
 
 def on_starting(server):
     """Event hook called before the master process is initialized."""
-    server.log.info("CogniDoc Enterprise FastAPI server starting via Gunicorn...")
+    server.log.info("Docly Enterprise FastAPI server starting via Gunicorn...")
 
 def post_fork(server, worker):
     """Event hook called right after a worker has been forked."""

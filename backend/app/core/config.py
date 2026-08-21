@@ -71,7 +71,7 @@ class Settings(BaseSettings):
     LOCAL_LLM_MODEL: str = "llama3.1"
 
     # Scientific API
-    CROSSREF_MAILTO: str = "research@cognidoc.ai"
+    CROSSREF_MAILTO: str = "research@docly.ai"
 
     # Security & Limits
     RATE_LIMIT_DEFAULT: str = "100/minute"

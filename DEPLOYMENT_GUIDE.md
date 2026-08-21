@@ -1,6 +1,6 @@
-# CogniDoc Enterprise — Comprehensive Production Deployment & DevOps Guide
+# Docly Enterprise — Comprehensive Production Deployment & DevOps Guide
 
-Welcome to the official deployment and operations manual for **CogniDoc Enterprise (AI Research & Documental Intelligence Platform)**. This document provides step-by-step instructions for multi-stage Docker builds, local Docker Compose orchestration, AWS EKS / Kubernetes production rollouts, horizontal autoscaling, and disaster recovery.
+Welcome to the official deployment and operations manual for **Docly Enterprise (AI Research & Documental Intelligence Platform)**. This document provides step-by-step instructions for multi-stage Docker builds, local Docker Compose orchestration, AWS EKS / Kubernetes production rollouts, horizontal autoscaling, and disaster recovery.
 
 ---
 

@@ -21,7 +21,7 @@ class ComparisonService:
         Synthesize side-by-side comparative metrics across two research documents.
         """
         system_prompt = (
-            f"You are CogniDoc AI, an expert comparative literature and architectural synthesis engine. "
+            f"You are Docly AI, an expert comparative literature and architectural synthesis engine. "
             f"Compare the two research documents below side-by-side.\n\n"
             f"=== DOCUMENT A: {doc_a_title} ===\n{doc_a_text[:6000]}\n\n"
             f"=== DOCUMENT B: {doc_b_title} ===\n{doc_b_text[:6000]}\n\n"

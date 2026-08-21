@@ -11,7 +11,7 @@ from slowapi.middleware import SlowAPIMiddleware
 from app.core.config import settings
 from app.core.logging import logger
 from app.core.exceptions import (
-    CogniDocException,
+    DoclyException,
     NotFoundException,
     UnauthorizedException,
     ForbiddenException,
@@ -73,9 +73,9 @@ app.add_middleware(
 # ==============================================================================
 # ENTERPRISE EXCEPTION HANDLERS
 # ==============================================================================
-@app.exception_handler(CogniDocException)
-async def cognidoc_exception_handler(request: Request, exc: CogniDocException):
-    logger.error(f"CogniDocException ({exc.__class__.__name__}): {exc.message}")
+@app.exception_handler(DoclyException)
+async def cognidoc_exception_handler(request: Request, exc: DoclyException):
+    logger.error(f"DoclyException ({exc.__class__.__name__}): {exc.message}")
     return JSONResponse(
         status_code=status.HTTP_400_BAD_REQUEST,
         content={"error": exc.__class__.__name__, "message": exc.message, "details": exc.details},

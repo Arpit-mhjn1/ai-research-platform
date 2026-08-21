@@ -83,7 +83,7 @@ export function Navbar() {
             <button
               onClick={handleLogout}
               className="rounded-xl border border-white/10 bg-white/5 p-2 text-muted-foreground transition hover:border-rose-500/40 hover:bg-rose-500/10 hover:text-rose-400"
-              title="Logout from CogniDoc"
+              title="Logout from Docly"
             >
               <LogOut className="h-4 w-4" />
             </button>
