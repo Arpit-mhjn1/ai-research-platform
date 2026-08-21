@@ -443,7 +443,7 @@ class RagService:
                 pages_str = ", ".join(f"**Page {p}**" for p in pages_mentioned)
                 
                 answer_lines = [
-                    f"### Generative AI Response",
+                    f"### Docly AI Response",
                     f"{generated_answer}\n"
                 ]
                 
@@ -573,7 +573,7 @@ class RagService:
         thread.start()
 
         # Stream header
-        header = "### Generative AI Response\n"
+        header = "### Docly AI Response\n"
         yield f"data: {json.dumps({'type': 'token', 'content': header})}\n\n"
 
         loop = asyncio.get_event_loop()
