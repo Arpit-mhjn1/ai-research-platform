@@ -742,7 +742,7 @@ Context from document:
 {context_str}
 """
                 response = self.groq_client.chat.completions.create(
-                    model="openai/gpt-oss-120b",
+                    model=settings.GROQ_MODEL,
                     messages=[{"role": "user", "content": prompt}],
                     temperature=0.1,
                     max_tokens=600
@@ -908,7 +908,7 @@ Ensure your entire output is valid HTML5."""
 
         try:
             response = self.groq_client.chat.completions.create(
-                model="openai/gpt-oss-120b",
+                model=settings.GROQ_MODEL,
                 messages=[{"role": "user", "content": prompt}],
                 temperature=0.3,
                 max_tokens=6000
