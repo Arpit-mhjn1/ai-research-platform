@@ -425,8 +425,8 @@ class RagService:
         # Limit context to avoid exceeding reasonable CPU inference time, but allow enough for full RAG
         import re
         words = re.findall(r'\S+', context_str)
-        if len(words) > 2000:
-            context_str = " ".join(words[:2000])
+        if len(words) > 1000:
+            context_str = " ".join(words[:1000])
 
         llm = self._get_local_llm()
         if llm:
@@ -435,7 +435,7 @@ class RagService:
                 prompt = f"<|im_start|>system\nYou are a helpful AI assistant. Use the following context to complete the user's task.\n\nContext:\n{context_str}<|im_end|>\n<|im_start|>user\nTask: {query}<|im_end|>\n<|im_start|>assistant\n"
                 
                 # Run inference with higher max_length to allow longer generations like Viva questions
-                output = llm(prompt, max_new_tokens=400, num_return_sequences=1, do_sample=True, temperature=0.7, top_p=0.9, return_full_text=False)
+                output = llm(prompt, max_new_tokens=400, num_return_sequences=1, do_sample=False, temperature=0.7, top_p=0.9, return_full_text=False)
                 generated_answer = output[0]['generated_text'].strip()
                 
                 # Format the response with citations
@@ -551,8 +551,8 @@ class RagService:
         top_chunks = retrieved_chunks
         context_str = " ".join([f"[Page {c.get('page_number', 1)}] {c.get('content', '')}" for c in top_chunks])
         words = re.findall(r'\S+', context_str)
-        if len(words) > 2000:
-            context_str = " ".join(words[:2000])
+        if len(words) > 1000:
+            context_str = " ".join(words[:1000])
 
         prompt = f"<|im_start|>system\nYou are a helpful AI assistant. Use the following context to complete the user's task.\n\nContext:\n{context_str}<|im_end|>\n<|im_start|>user\nTask: {query}<|im_end|>\n<|im_start|>assistant\n"
 
@@ -563,7 +563,7 @@ class RagService:
             text_inputs=prompt,
             max_new_tokens=400,
             streamer=streamer,
-            do_sample=True,
+            do_sample=False,
             temperature=0.7,
             top_p=0.9,
             return_full_text=False
@@ -847,7 +847,7 @@ Context: {context_str}<|im_end|>
 {{
   "title": "{doc_title}",
 """
-                output = llm(prompt, max_new_tokens=400, num_return_sequences=1, do_sample=True, temperature=0.1, top_p=0.9, return_full_text=False)
+                output = llm(prompt, max_new_tokens=400, num_return_sequences=1, do_sample=False, temperature=0.1, top_p=0.9, return_full_text=False)
                 generated = output[0]['generated_text'].strip()
                 
                 # Cleanup common markdown codeblock wrappers if the model hallucinates them

@@ -150,7 +150,7 @@ async def stream_chat(
 
     rag = RagService()
     doc_ids = chat.document_ids_json if chat.document_ids_json else None
-    retrieved = rag.search_documents(query=query, document_ids=doc_ids, top_k=15)
+    retrieved = rag.search_documents(query=query, document_ids=doc_ids, top_k=8)
 
     async def event_generator():
         full_text = []
