@@ -734,14 +734,18 @@ mindmap
 Context from document:
 {context_str}
 """
-                response = self.groq_client.chat.completions.create(
-                    model=settings.GROQ_MODEL,
-                    messages=[{"role": "user", "content": prompt}],
-                    temperature=0.1,
-                    max_tokens=600
-                )
-                generated = response.choices[0].message.content.strip()
-                logger.info(f"RAW GROQ MINDMAP OUTPUT: {repr(generated)}")
+                generated = ""
+                for attempt in range(4):
+                    response = self.groq_client.chat.completions.create(
+                        model=settings.GROQ_MODEL,
+                        messages=[{"role": "user", "content": prompt}],
+                        temperature=0.1 + (attempt * 0.2),
+                        max_tokens=600
+                    )
+                    generated = response.choices[0].message.content.strip()
+                    logger.info(f"RAW GROQ MINDMAP OUTPUT (Attempt {attempt+1}): {repr(generated)}")
+                    if len(generated) > 20:
+                        break
                 
                 # Extract mermaid block if model hallucinates markdown wrappers
                 match = re.search(r"```(?:mermaid)?(.*?)```", generated, flags=re.DOTALL | re.IGNORECASE)
