@@ -15,9 +15,9 @@ import {
   ShieldAlert,
   X,
   Home,
-  Network,
   ChevronLeft,
   ChevronRight,
+  Network,
   LayoutTemplate,
 } from "lucide-react";
 import { useAppStore } from "@/lib/store";
