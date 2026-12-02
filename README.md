@@ -75,6 +75,8 @@ Built with **Next.js 15**, **React 19**, **FastAPI (Python 3.11+)**, **PostgreSQ
    ```
 3. **Launch the frontend**:
    ```bash
+   cd frontend
+   npm install
    npm run dev
    ```
 4. **Access Services**:
