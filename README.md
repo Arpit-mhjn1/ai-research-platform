@@ -157,3 +157,9 @@ Compares any two uploaded documents side by side to produce an executive compara
 Analyzes documents with RoBERTa-Base / DeBERTa-v3 alongside Statistical Perplexity, Sentence Burstiness, and segment-level authorship scores.
 
 ![AI Content Detection and Linguistic Verification Lab](docs/screenshots/09-ai-detection-lab.png)
+
+### 10. Enterprise Admin Analytics & RBAC Center
+
+Real-time observability dashboard tracking total users, RBAC state, indexed Qdrant vector chunks, token burn telemetry, and entity distribution.
+
+![Enterprise Admin Analytics and RBAC Center](docs/screenshots/10-admin-analytics-rbac.png)
