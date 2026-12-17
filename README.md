@@ -133,3 +133,9 @@ Automated bibliographic extraction and source derivation engine supporting Cross
 Synthesizes research papers into structured multi-layout slide decks (`TITLE_BULLET`, `COMPARISON`, `CHART`) complete with presenter transcripts and binary `.pptx` export.
 
 ![AI Presentation Deck Studio](docs/screenshots/05-presentation-deck-studio.png)
+
+### 6. Automated Mind Map Studio
+
+Generates hierarchical concept maps rendered via Mermaid.js with interactive visual exploration and one-click `.svg` download.
+
+![Automated Mind Map Studio](docs/screenshots/06-mind-map-studio.png)
