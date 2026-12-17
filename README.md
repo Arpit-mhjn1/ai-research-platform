@@ -151,3 +151,9 @@ Transforms research papers into standalone, interactive single-page HTML dashboa
 Compares any two uploaded documents side by side to produce an executive comparative synthesis across architectures, baselines, and contradictions.
 
 ![Side-by-Side Multi-Document Comparative Lab](docs/screenshots/08-multi-doc-comparison.png)
+
+### 9. AI Content Detection & Linguistic Verification Lab
+
+Analyzes documents with RoBERTa-Base / DeBERTa-v3 alongside Statistical Perplexity, Sentence Burstiness, and segment-level authorship scores.
+
+![AI Content Detection and Linguistic Verification Lab](docs/screenshots/09-ai-detection-lab.png)
