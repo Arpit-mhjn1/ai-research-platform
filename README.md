@@ -115,3 +115,9 @@ Hero portal highlighting Docly 2.0's Retrieval-Augmented Document Intelligence w
 Drag-and-drop PDF/DOCX ingestion pipeline (up to 50 MB per file) with live Qdrant vector indexing status and active document switching.
 
 ![Research Repository & Ingestion Hub](docs/screenshots/02-document-ingestion-hub.png)
+
+### 3. Docly RAG Hub & Interactive PDF Viewer
+
+Split-screen conversational RAG assistant with real-time streaming answers and clickable `[Page N]` source markers synchronized to the embedded PDF viewer.
+
+![Docly RAG Hub and PDF Viewer](docs/screenshots/03-rag-assistant-pdf-viewer.png)
