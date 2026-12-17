@@ -121,3 +121,9 @@ Drag-and-drop PDF/DOCX ingestion pipeline (up to 50 MB per file) with live Qdran
 Split-screen conversational RAG assistant with real-time streaming answers and clickable `[Page N]` source markers synchronized to the embedded PDF viewer.
 
 ![Docly RAG Hub and PDF Viewer](docs/screenshots/03-rag-assistant-pdf-viewer.png)
+
+### 4. Document Source Derivation & Citation Hub
+
+Automated bibliographic extraction and source derivation engine supporting CrossRef DOI resolution and self-citation exports in APA, MLA, and BibTeX formats.
+
+![Document Source Derivation and Citation Hub](docs/screenshots/04-citation-doi-hub.png)
