@@ -109,3 +109,9 @@ ai-research-platform/
 Hero portal highlighting Docly 2.0's Retrieval-Augmented Document Intelligence workspace, FastAPI async pipelines, Qdrant search, and quick navigation.
 
 ![Docly Landing Page](docs/screenshots/01-landing-page.png)
+
+### 2. Research Repository & Ingestion Hub
+
+Drag-and-drop PDF/DOCX ingestion pipeline (up to 50 MB per file) with live Qdrant vector indexing status and active document switching.
+
+![Research Repository & Ingestion Hub](docs/screenshots/02-document-ingestion-hub.png)
