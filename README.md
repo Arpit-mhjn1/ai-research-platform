@@ -127,3 +127,9 @@ Split-screen conversational RAG assistant with real-time streaming answers and c
 Automated bibliographic extraction and source derivation engine supporting CrossRef DOI resolution and self-citation exports in APA, MLA, and BibTeX formats.
 
 ![Document Source Derivation and Citation Hub](docs/screenshots/04-citation-doi-hub.png)
+
+### 5. AI Presentation Deck Studio
+
+Synthesizes research papers into structured multi-layout slide decks (`TITLE_BULLET`, `COMPARISON`, `CHART`) complete with presenter transcripts and binary `.pptx` export.
+
+![AI Presentation Deck Studio](docs/screenshots/05-presentation-deck-studio.png)
