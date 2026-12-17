@@ -139,3 +139,9 @@ Synthesizes research papers into structured multi-layout slide decks (`TITLE_BUL
 Generates hierarchical concept maps rendered via Mermaid.js with interactive visual exploration and one-click `.svg` download.
 
 ![Automated Mind Map Studio](docs/screenshots/06-mind-map-studio.png)
+
+### 7. Infographic Studio (SPA Generator)
+
+Transforms research papers into standalone, interactive single-page HTML dashboards built dynamically with Tailwind CSS and Chart.js.
+
+![Infographic Studio](docs/screenshots/07-infographic-studio.png)
