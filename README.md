@@ -99,3 +99,13 @@ ai-research-platform/
 ├── k8s/              # Kubernetes production manifests (Deployment, Service, HPA, Ingress)
 └── tests/            # Unit, integration, and e2e test suites
 ```
+
+---
+
+## Screenshots & Platform Walkthrough
+
+### 1. Landing Page & Architecture Overview
+
+Hero portal highlighting Docly 2.0's Retrieval-Augmented Document Intelligence workspace, FastAPI async pipelines, Qdrant search, and quick navigation.
+
+![Docly Landing Page](docs/screenshots/01-landing-page.png)
