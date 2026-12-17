@@ -145,3 +145,9 @@ Generates hierarchical concept maps rendered via Mermaid.js with interactive vis
 Transforms research papers into standalone, interactive single-page HTML dashboards built dynamically with Tailwind CSS and Chart.js.
 
 ![Infographic Studio](docs/screenshots/07-infographic-studio.png)
+
+### 8. Side-by-Side Multi-Document Comparative Lab
+
+Compares any two uploaded documents side by side to produce an executive comparative synthesis across architectures, baselines, and contradictions.
+
+![Side-by-Side Multi-Document Comparative Lab](docs/screenshots/08-multi-doc-comparison.png)
