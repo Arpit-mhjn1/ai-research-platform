@@ -62,6 +62,7 @@ Built with **Next.js 15**, **React 19**, **FastAPI (Python 3.11+)**, **PostgreSQ
 ```
 
 ---
+[![Architecture diagram of arpit-mhjn1/ai-research-platform](https://gitdiagram.com/arpit-mhjn1/ai-research-platform/diagram.png)](https://gitdiagram.com/arpit-mhjn1/ai-research-platform?utm_source=readme&utm_medium=picture)
 
 ## Quickstart & Local Development (Docker Compose)
 
