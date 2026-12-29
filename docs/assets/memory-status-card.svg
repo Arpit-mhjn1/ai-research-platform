@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 220" width="880" height="220" role="img" aria-label="Docly Living Session Memory Card">
+  <defs>
+    <linearGradient id="bg9" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#140d29" />
+      <stop offset="100%" stop-color="#270a3b" />
+    </linearGradient>
+  </defs>
+
+  <rect width="880" height="220" rx="16" fill="url(#bg9)" stroke="#5d429f" stroke-opacity="0.55" stroke-width="1.5" />
+  <text x="28" y="34" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="700" letter-spacing="1.4" fill="#38bdf8">LIVING PROJECT MEMORY &amp; HANDOFF SNAPSHOT</text>
+
+  <rect x="28" y="54" width="194" height="138" rx="12" fill="#2b2249" stroke="#38bdf8" stroke-opacity="0.5" />
+  <text x="44" y="80" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#38bdf8">CURRENT PHASE</text>
+  <text x="44" y="114" font-family="Inter, Segoe UI, sans-serif" font-size="22" font-weight="800" fill="#f9f9fb">Phase 1</text>
+  <text x="44" y="140" font-family="Inter, Segoe UI, sans-serif" font-size="12" fill="#c7c0dc">Project Setup</text>
+  <text x="44" y="168" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#b8b0d0">Baseline docs initialized</text>
+
+  <rect x="238" y="54" width="194" height="138" rx="12" fill="#2b2249" stroke="#5d429f" stroke-opacity="0.6" />
+  <text x="254" y="80" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#a78bfa">OVERALL PROGRESS</text>
+  <text x="254" y="114" font-family="Inter, Segoe UI, sans-serif" font-size="28" font-weight="800" fill="#f9f9fb">0%</text>
+  <text x="254" y="140" font-family="Inter, Segoe UI, sans-serif" font-size="12" fill="#c7c0dc">0 / 54 tasks completed</text>
+  <text x="254" y="168" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#b8b0d0">Synced with docs/TASKS.md</text>
+
+  <rect x="448" y="54" width="194" height="138" rx="12" fill="#2b2249" stroke="#10b981" stroke-opacity="0.5" />
+  <text x="464" y="80" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#34d399">PROJECT STATUS</text>
+  <text x="464" y="114" font-family="Inter, Segoe UI, sans-serif" font-size="20" font-weight="800" fill="#f9f9fb">Initialized</text>
+  <text x="464" y="140" font-family="Inter, Segoe UI, sans-serif" font-size="12" fill="#c7c0dc">Single Source of Truth</text>
+  <text x="464" y="168" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#34d399">Ready for Sprint Execution</text>
+
+  <rect x="658" y="54" width="194" height="138" rx="12" fill="#2b2249" stroke="#f59e0b" stroke-opacity="0.5" />
+  <text x="674" y="80" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#fbbf24">KNOWN ISSUES</text>
+  <text x="674" y="114" font-family="Inter, Segoe UI, sans-serif" font-size="24" font-weight="800" fill="#f9f9fb">2 Tracked</text>
+  <text x="674" y="140" font-family="Inter, Segoe UI, sans-serif" font-size="12" fill="#c7c0dc">Vector dim 384 vs 1536</text>
+  <text x="674" y="168" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#fbbf24">No live RAGAS scorer yet</text>
+</svg>
