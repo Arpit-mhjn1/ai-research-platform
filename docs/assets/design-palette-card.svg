@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 340" width="880" height="340" role="img" aria-label="Docly Color Palette and Theme Tokens Card">
+  <defs>
+    <linearGradient id="bg5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#130d27" />
+      <stop offset="100%" stop-color="#240c38" />
+    </linearGradient>
+  </defs>
+
+  <rect width="880" height="340" rx="16" fill="url(#bg5)" stroke="#5d429f" stroke-opacity="0.55" stroke-width="1.5" />
+  <text x="28" y="34" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="700" letter-spacing="1.4" fill="#38bdf8">DOCLY COLOR SYSTEM — GLASSMORPHIC DARK &amp; LIGHT TOKENS</text>
+
+  <!-- Row 1 Swatches (y=52, w=194, h=124) -->
+  <rect x="28" y="52" width="194" height="124" rx="12" fill="#2b2249" stroke="#5d429f" stroke-opacity="0.6" />
+  <rect x="42" y="64" width="166" height="50" rx="8" fill="#5d429f" />
+  <text x="42" y="136" font-family="Inter, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#f9f9fb">Primary Brand</text>
+  <text x="42" y="158" font-family="JetBrains Mono, Consolas, monospace" font-size="12" fill="#38bdf8">#5D429F (257 41% 44%)</text>
+
+  <rect x="238" y="52" width="194" height="124" rx="12" fill="#2b2249" stroke="#5d429f" stroke-opacity="0.6" />
+  <rect x="252" y="64" width="166" height="50" rx="8" fill="#300039" stroke="#ffffff" stroke-opacity="0.18" />
+  <text x="252" y="136" font-family="Inter, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#f9f9fb">Dark Background</text>
+  <text x="252" y="158" font-family="JetBrains Mono, Consolas, monospace" font-size="12" fill="#38bdf8">#300039 (291 100% 11%)</text>
+
+  <rect x="448" y="52" width="194" height="124" rx="12" fill="#2b2249" stroke="#5d429f" stroke-opacity="0.6" />
+  <rect x="462" y="64" width="166" height="50" rx="8" fill="#2b2249" stroke="#ffffff" stroke-opacity="0.22" />
+  <text x="462" y="136" font-family="Inter, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#f9f9fb">Dark Glass Surface</text>
+  <text x="462" y="158" font-family="JetBrains Mono, Consolas, monospace" font-size="12" fill="#38bdf8">#2B2249 (254 36% 21%)</text>
+
+  <rect x="658" y="52" width="194" height="124" rx="12" fill="#2b2249" stroke="#5d429f" stroke-opacity="0.6" />
+  <rect x="672" y="64" width="166" height="50" rx="8" fill="#f9f9fb" />
+  <text x="672" y="136" font-family="Inter, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#f9f9fb">Light Canvas / Text</text>
+  <text x="672" y="158" font-family="JetBrains Mono, Consolas, monospace" font-size="12" fill="#38bdf8">#F9F9FB (240 14% 98%)</text>
+
+  <!-- Row 2 Swatches (y=194) -->
+  <rect x="28" y="194" width="194" height="124" rx="12" fill="#2b2249" stroke="#5d429f" stroke-opacity="0.6" />
+  <rect x="42" y="206" width="166" height="50" rx="8" fill="#38bdf8" />
+  <text x="42" y="278" font-family="Inter, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#f9f9fb">Secondary Accent</text>
+  <text x="42" y="300" font-family="JetBrains Mono, Consolas, monospace" font-size="12" fill="#c7c0dc">#38BDF8 / #E7E3F3</text>
+
+  <rect x="238" y="194" width="194" height="124" rx="12" fill="#2b2249" stroke="#5d429f" stroke-opacity="0.6" />
+  <rect x="252" y="206" width="166" height="50" rx="8" fill="#10b981" />
+  <text x="252" y="278" font-family="Inter, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#f9f9fb">Success State</text>
+  <text x="252" y="300" font-family="JetBrains Mono, Consolas, monospace" font-size="12" fill="#34d399">#10B981 (Vector Ready)</text>
+
+  <rect x="448" y="194" width="194" height="124" rx="12" fill="#2b2249" stroke="#5d429f" stroke-opacity="0.6" />
+  <rect x="462" y="206" width="166" height="50" rx="8" fill="#f59e0b" />
+  <text x="462" y="278" font-family="Inter, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#f9f9fb">Warning / Pending</text>
+  <text x="462" y="300" font-family="JetBrains Mono, Consolas, monospace" font-size="12" fill="#fbbf24">#F59E0B (Queue / Token)</text>
+
+  <rect x="658" y="194" width="194" height="124" rx="12" fill="#2b2249" stroke="#5d429f" stroke-opacity="0.6" />
+  <rect x="672" y="206" width="166" height="50" rx="8" fill="#ef4444" />
+  <text x="672" y="278" font-family="Inter, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#f9f9fb">Error / Destructive</text>
+  <text x="672" y="300" font-family="JetBrains Mono, Consolas, monospace" font-size="12" fill="#fca5a5">#EF4444 / #7F1D1D</text>
+</svg>
