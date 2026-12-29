@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 340" width="880" height="340" role="img" aria-label="Docly Six Core MVP Feature Cards">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#130c26" />
+      <stop offset="100%" stop-color="#22123a" />
+    </linearGradient>
+  </defs>
+
+  <rect width="880" height="340" rx="16" fill="url(#bg2)" stroke="#5d429f" stroke-opacity="0.5" stroke-width="1.5" />
+  <text x="28" y="34" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="700" letter-spacing="1.4" fill="#38bdf8">CORE MVP CAPABILITY MATRIX</text>
+
+  <!-- Row 1 Cards (y=52, h=126, w=264, gap=16) -->
+  <rect x="28" y="52" width="264" height="126" rx="12" fill="#2b2249" stroke="#5d429f" stroke-opacity="0.65" />
+  <rect x="44" y="66" width="54" height="20" rx="10" fill="#5d429f" />
+  <text x="71" y="80" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="10" font-weight="700" fill="#f9f9fb">MVP 01</text>
+  <text x="44" y="108" font-family="Inter, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#f9f9fb">Ingestion &amp; Vector Index</text>
+  <text x="44" y="130" font-family="Inter, Segoe UI, sans-serif" font-size="12" fill="#c7c0dc">PyMuPDF parsing, MinIO S3</text>
+  <text x="44" y="148" font-family="Inter, Segoe UI, sans-serif" font-size="12" fill="#c7c0dc">1000-char chunking, Celery</text>
+  <text x="44" y="166" font-family="Inter, Segoe UI, sans-serif" font-size="12" fill="#38bdf8">Qdrant + pgvector</text>
+
+  <rect x="308" y="52" width="264" height="126" rx="12" fill="#2b2249" stroke="#5d429f" stroke-opacity="0.65" />
+  <rect x="324" y="66" width="54" height="20" rx="10" fill="#5d429f" />
+  <text x="351" y="80" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="10" font-weight="700" fill="#f9f9fb">MVP 02</text>
+  <text x="324" y="108" font-family="Inter, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#f9f9fb">Split-Screen RAG Chat</text>
+  <text x="324" y="130" font-family="Inter, Segoe UI, sans-serif" font-size="12" fill="#c7c0dc">SSE streaming + react-pdf</text>
+  <text x="324" y="148" font-family="Inter, Segoe UI, sans-serif" font-size="12" fill="#c7c0dc">Clickable [Page N] markers</text>
+  <text x="324" y="166" font-family="Inter, Segoe UI, sans-serif" font-size="12" fill="#38bdf8">PDF Highlights &amp; Notes</text>
+
+  <rect x="588" y="52" width="264" height="126" rx="12" fill="#2b2249" stroke="#5d429f" stroke-opacity="0.65" />
+  <rect x="604" y="66" width="54" height="20" rx="10" fill="#5d429f" />
+  <text x="631" y="80" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="10" font-weight="700" fill="#f9f9fb">MVP 03</text>
+  <text x="604" y="108" font-family="Inter, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#f9f9fb">Summaries &amp; Citations</text>
+  <text x="604" y="130" font-family="Inter, Segoe UI, sans-serif" font-size="12" fill="#c7c0dc">8 structured summary modes</text>
+  <text x="604" y="148" font-family="Inter, Segoe UI, sans-serif" font-size="12" fill="#c7c0dc">CrossRef DOI auto-lookup</text>
+  <text x="604" y="166" font-family="Inter, Segoe UI, sans-serif" font-size="12" fill="#38bdf8">APA, MLA, IEEE, BibTeX, RIS</text>
+
+  <!-- Row 2 Cards (y=194) -->
+  <rect x="28" y="194" width="264" height="126" rx="12" fill="#2b2249" stroke="#5d429f" stroke-opacity="0.65" />
+  <rect x="44" y="208" width="54" height="20" rx="10" fill="#10b981" fill-opacity="0.22" stroke="#10b981" stroke-opacity="0.6" />
+  <text x="71" y="222" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="10" font-weight="700" fill="#34d399">MVP 04</text>
+  <text x="44" y="250" font-family="Inter, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#f9f9fb">AI Detection &amp; Compare</text>
+  <text x="44" y="272" font-family="Inter, Segoe UI, sans-serif" font-size="12" fill="#c7c0dc">Perplexity &amp; Burstiness Lab</text>
+  <text x="44" y="290" font-family="Inter, Segoe UI, sans-serif" font-size="12" fill="#c7c0dc">RoBERTa / DeBERTa scoring</text>
+  <text x="44" y="308" font-family="Inter, Segoe UI, sans-serif" font-size="12" fill="#34d399">Diff matrix &amp; contradictions</text>
+
+  <rect x="308" y="194" width="264" height="126" rx="12" fill="#2b2249" stroke="#5d429f" stroke-opacity="0.65" />
+  <rect x="324" y="208" width="54" height="20" rx="10" fill="#10b981" fill-opacity="0.22" stroke="#10b981" stroke-opacity="0.6" />
+  <text x="351" y="222" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="10" font-weight="700" fill="#34d399">MVP 05</text>
+  <text x="324" y="250" font-family="Inter, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#f9f9fb">Studios &amp; Translator</text>
+  <text x="324" y="272" font-family="Inter, Segoe UI, sans-serif" font-size="12" fill="#c7c0dc">PPTX + Reveal.js decks</text>
+  <text x="324" y="290" font-family="Inter, Segoe UI, sans-serif" font-size="12" fill="#c7c0dc">Mermaid SVGs + SPA HTML</text>
+  <text x="324" y="308" font-family="Inter, Segoe UI, sans-serif" font-size="12" fill="#34d399">LaTeX-safe 10+ lang sync</text>
+
+  <rect x="588" y="194" width="264" height="126" rx="12" fill="#2b2249" stroke="#5d429f" stroke-opacity="0.65" />
+  <rect x="604" y="208" width="54" height="20" rx="10" fill="#10b981" fill-opacity="0.22" stroke="#10b981" stroke-opacity="0.6" />
+  <text x="631" y="222" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="10" font-weight="700" fill="#34d399">MVP 06</text>
+  <text x="604" y="250" font-family="Inter, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#f9f9fb">Search &amp; Admin RBAC</text>
+  <text x="604" y="272" font-family="Inter, Segoe UI, sans-serif" font-size="12" fill="#c7c0dc">Global Ctrl+K corpus search</text>
+  <text x="604" y="290" font-family="Inter, Segoe UI, sans-serif" font-size="12" fill="#c7c0dc">Admin, Researcher, User roles</text>
+  <text x="604" y="308" font-family="Inter, Segoe UI, sans-serif" font-size="12" fill="#34d399">Rate limits &amp; audit telemetry</text>
+</svg>
