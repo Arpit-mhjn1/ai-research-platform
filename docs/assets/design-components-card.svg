@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" width="880" height="300" role="img" aria-label="Docly UI Components and Typography Specimen Card">
+  <defs>
+    <linearGradient id="bg6" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#140d29" />
+      <stop offset="100%" stop-color="#22113a" />
+    </linearGradient>
+    <linearGradient id="btnPrimary" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6d4fc2" />
+      <stop offset="100%" stop-color="#5d429f" />
+    </linearGradient>
+  </defs>
+
+  <rect width="880" height="300" rx="16" fill="url(#bg6)" stroke="#5d429f" stroke-opacity="0.55" stroke-width="1.5" />
+  <text x="28" y="34" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="700" letter-spacing="1.4" fill="#38bdf8">TYPOGRAPHY SCALE &amp; GLASSMORPHIC COMPONENT SPECIMENS</text>
+
+  <!-- Left Card: Typography -->
+  <rect x="28" y="52" width="380" height="224" rx="12" fill="#2b2249" stroke="#5d429f" stroke-opacity="0.6" />
+  <text x="48" y="80" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="700" letter-spacing="1" fill="#38bdf8">INTER FONT SPECIMEN (RADIUS: 12PX)</text>
+  <text x="48" y="118" font-family="Inter, Segoe UI, sans-serif" font-size="26" font-weight="800" fill="#f9f9fb">H1 · 36px Bold</text>
+  <text x="48" y="152" font-family="Inter, Segoe UI, sans-serif" font-size="20" font-weight="700" fill="#e9e4f5">H2 · 24px SemiBold Header</text>
+  <text x="48" y="182" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="600" fill="#d4cde8">H3 · 18px Medium Subheading</text>
+  <text x="48" y="210" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#c7c0dc">Body · 14px / 1.5 Research Paragraph Copy</text>
+  <text x="48" y="236" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="500" fill="#a89ec9">Caption · 12px · [Page 8] Badge · Ctrl+K</text>
+  <text x="48" y="260" font-family="JetBrains Mono, Consolas, monospace" font-size="11" fill="#38bdf8">.glass-card { blur(16px); border-radius: 0.75rem }</text>
+
+  <!-- Right Card: Live UI Specimens -->
+  <rect x="424" y="52" width="428" height="224" rx="12" fill="#2b2249" stroke="#5d429f" stroke-opacity="0.6" />
+  <text x="444" y="80" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="700" letter-spacing="1" fill="#38bdf8">COMPONENT STATES &amp; TOKENS</text>
+
+  <!-- Buttons -->
+  <rect x="444" y="98" width="184" height="38" rx="10" fill="url(#btnPrimary)" />
+  <text x="536" y="122" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="13" font-weight="600" fill="#f9f9fb">Launch Workspace →</text>
+
+  <rect x="642" y="98" width="186" height="38" rx="10" fill="#382e61" stroke="#7c63c9" stroke-opacity="0.6" />
+  <text x="735" y="122" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="13" font-weight="600" fill="#e9e4f5">Export .PPTX Deck</text>
+
+  <!-- Glass Input -->
+  <rect x="444" y="152" width="384" height="40" rx="10" fill="#1e1636" stroke="#5d429f" stroke-width="1.5" />
+  <text x="462" y="177" font-family="Inter, Segoe UI, sans-serif" font-size="13" fill="#a89ec9">Ask about "IEEE Attention Paper"...   [Ctrl+K]</text>
+
+  <!-- Status & Citation Badges -->
+  <rect x="444" y="210" width="118" height="26" rx="13" fill="#10b981" fill-opacity="0.2" stroke="#10b981" stroke-opacity="0.7" />
+  <text x="503" y="227" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#34d399">Vector Indexed</text>
+
+  <rect x="572" y="210" width="94" height="26" rx="13" fill="#5d429f" fill-opacity="0.45" stroke="#a78bfa" stroke-opacity="0.7" />
+  <text x="619" y="227" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#e9e4f5">[Page 4]</text>
+
+  <rect x="676" y="210" width="76" height="26" rx="13" fill="#f59e0b" fill-opacity="0.2" stroke="#f59e0b" stroke-opacity="0.7" />
+  <text x="714" y="227" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#fbbf24">Parsing</text>
+
+  <rect x="762" y="210" width="66" height="26" rx="13" fill="#ef4444" fill-opacity="0.2" stroke="#ef4444" stroke-opacity="0.7" />
+  <text x="795" y="227" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#fca5a5">Error</text>
+
+  <text x="444" y="260" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#b8b0d0">Icons: lucide-react · Motion: Framer Motion · Loader: Heartbeat</text>
+</svg>
