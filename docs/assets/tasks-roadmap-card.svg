@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 280" width="880" height="280" role="img" aria-label="Docly Phased Development Plan Overview Card">
+  <defs>
+    <linearGradient id="bg8" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#130d27" />
+      <stop offset="100%" stop-color="#250b3a" />
+    </linearGradient>
+  </defs>
+
+  <rect width="880" height="280" rx="16" fill="url(#bg8)" stroke="#5d429f" stroke-opacity="0.55" stroke-width="1.5" />
+  <text x="28" y="34" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="700" letter-spacing="1.4" fill="#38bdf8">PHASED DELIVERY ROADMAP (INITIALIZED AT 0%)</text>
+
+  <!-- Progress Bar Track -->
+  <rect x="28" y="50" width="824" height="24" rx="12" fill="#2b2249" stroke="#5d429f" stroke-opacity="0.5" />
+  <rect x="30" y="52" width="12" height="20" rx="10" fill="#38bdf8" fill-opacity="0.4" />
+  <text x="440" y="66" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#e9e4f5">Overall Progress: 0 / 54 Tasks Completed (0%)</text>
+
+  <!-- Phase Pills Grid (4x3 grid of cards) -->
+  <!-- Row 1 -->
+  <rect x="28" y="92" width="194" height="50" rx="10" fill="#2b2249" stroke="#5d429f" stroke-opacity="0.6" />
+  <text x="42" y="114" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#38bdf8">Phase 1 · Setup</text>
+  <text x="42" y="132" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#c7c0dc">Repo, Docker, Env · 0%</text>
+
+  <rect x="238" y="92" width="194" height="50" rx="10" fill="#2b2249" stroke="#5d429f" stroke-opacity="0.6" />
+  <text x="252" y="114" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#38bdf8">Phase 2 · Auth &amp; RBAC</text>
+  <text x="252" y="132" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#c7c0dc">JWT, bcrypt, roles · 0%</text>
+
+  <rect x="448" y="92" width="194" height="50" rx="10" fill="#2b2249" stroke="#5d429f" stroke-opacity="0.6" />
+  <text x="462" y="114" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#38bdf8">Phase 3 · Ingestion</text>
+  <text x="462" y="132" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#c7c0dc">PyMuPDF, S3, Qdrant · 0%</text>
+
+  <rect x="658" y="92" width="194" height="50" rx="10" fill="#2b2249" stroke="#5d429f" stroke-opacity="0.6" />
+  <text x="672" y="114" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#38bdf8">Phase 4 · RAG &amp; PDF</text>
+  <text x="672" y="132" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#c7c0dc">SSE chat &amp; [Page N] · 0%</text>
+
+  <!-- Row 2 -->
+  <rect x="28" y="154" width="194" height="50" rx="10" fill="#2b2249" stroke="#5d429f" stroke-opacity="0.6" />
+  <text x="42" y="176" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#a78bfa">Phase 5 · Summaries</text>
+  <text x="42" y="194" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#c7c0dc">8 modes + CrossRef · 0%</text>
+
+  <rect x="238" y="154" width="194" height="50" rx="10" fill="#2b2249" stroke="#5d429f" stroke-opacity="0.6" />
+  <text x="252" y="176" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#a78bfa">Phase 6 · Detect/Diff</text>
+  <text x="252" y="194" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#c7c0dc">RoBERTa + Compare · 0%</text>
+
+  <rect x="448" y="154" width="194" height="50" rx="10" fill="#2b2249" stroke="#5d429f" stroke-opacity="0.6" />
+  <text x="462" y="176" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#a78bfa">Phase 7 · Studios</text>
+  <text x="462" y="194" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#c7c0dc">PPTX, SVG, SPA, Translate · 0%</text>
+
+  <rect x="658" y="154" width="194" height="50" rx="10" fill="#2b2249" stroke="#5d429f" stroke-opacity="0.6" />
+  <text x="672" y="176" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#a78bfa">Phase 8 · Search/Admin</text>
+  <text x="672" y="194" font-family="Inter, Segoe UI, sans-serif" font-size="11" fill="#c7c0dc">Global search &amp; RBAC · 0%</text>
+
+  <!-- Row 3 -->
+  <rect x="28" y="216" width="264" height="46" rx="10" fill="#2b2249" stroke="#10b981" stroke-opacity="0.5" />
+  <text x="44" y="244" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#34d399">Phase 9 · UI/UX Glass Polish · 0%</text>
+
+  <rect x="308" y="216" width="264" height="46" rx="10" fill="#2b2249" stroke="#f59e0b" stroke-opacity="0.5" />
+  <text x="324" y="244" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#fbbf24">Phase 10 · Testing &amp; QA · 0%</text>
+
+  <rect x="588" y="216" width="264" height="46" rx="10" fill="#2b2249" stroke="#38bdf8" stroke-opacity="0.5" />
+  <text x="604" y="244" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#38bdf8">Phase 11–12 · Deploy &amp; v2 · 0%</text>
+</svg>
