@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 270" width="880" height="270" role="img" aria-label="Docly Product Overview Hero Card">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#140d29" />
+      <stop offset="55%" stop-color="#280a3d" />
+      <stop offset="100%" stop-color="#16102e" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5d429f" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+  </defs>
+
+  <rect width="880" height="270" rx="18" fill="url(#bg)" stroke="#5d429f" stroke-opacity="0.55" stroke-width="1.5" />
+  <rect x="0" y="0" width="880" height="4" rx="2" fill="url(#accent)" />
+
+  <circle cx="810" cy="40" r="110" fill="#5d429f" fill-opacity="0.14" />
+  <circle cx="80" cy="240" r="85" fill="#38bdf8" fill-opacity="0.08" />
+
+  <rect x="32" y="26" width="218" height="24" rx="12" fill="#2b2249" stroke="#38bdf8" stroke-opacity="0.5" />
+  <text x="141" y="42" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="700" letter-spacing="1.2" fill="#38bdf8">PRODUCT REQUIREMENTS DOC</text>
+
+  <text x="32" y="84" font-family="Inter, Segoe UI, sans-serif" font-size="28" font-weight="800" fill="#f9f9fb">Docly — AI Research &amp; Documental Intelligence</text>
+  <text x="32" y="110" font-family="Inter, Segoe UI, sans-serif" font-size="14" fill="#c7c0dc">Privacy-first SaaS workspace turning PDF &amp; DOCX papers into page-cited RAG answers, briefs, and slide decks.</text>
+
+  <!-- KPI Card 1 -->
+  <rect x="32" y="140" width="194" height="102" rx="12" fill="#2b2249" fill-opacity="0.9" stroke="#6c52b5" stroke-opacity="0.45" />
+  <text x="48" y="166" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="700" letter-spacing="1" fill="#38bdf8">MVP SCOPE</text>
+  <text x="48" y="198" font-family="Inter, Segoe UI, sans-serif" font-size="26" font-weight="800" fill="#f9f9fb">6 Pillars</text>
+  <text x="48" y="222" font-family="Inter, Segoe UI, sans-serif" font-size="12" fill="#b8b0d0">RAG to Studios &amp; RBAC</text>
+
+  <!-- KPI Card 2 -->
+  <rect x="240" y="140" width="194" height="102" rx="12" fill="#2b2249" fill-opacity="0.9" stroke="#6c52b5" stroke-opacity="0.45" />
+  <text x="256" y="166" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="700" letter-spacing="1" fill="#38bdf8">GROUNDING</text>
+  <text x="256" y="198" font-family="Inter, Segoe UI, sans-serif" font-size="26" font-weight="800" fill="#f9f9fb">[Page N]</text>
+  <text x="256" y="222" font-family="Inter, Segoe UI, sans-serif" font-size="12" fill="#b8b0d0">Click-to-jump PDF citations</text>
+
+  <!-- KPI Card 3 -->
+  <rect x="448" y="140" width="194" height="102" rx="12" fill="#2b2249" fill-opacity="0.9" stroke="#6c52b5" stroke-opacity="0.45" />
+  <text x="464" y="166" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="700" letter-spacing="1" fill="#38bdf8">AI MODES</text>
+  <text x="464" y="198" font-family="Inter, Segoe UI, sans-serif" font-size="26" font-weight="800" fill="#f9f9fb">Hybrid</text>
+  <text x="464" y="222" font-family="Inter, Segoe UI, sans-serif" font-size="12" fill="#b8b0d0">Local Qwen2.5 + Groq/Gemini</text>
+
+  <!-- KPI Card 4 -->
+  <rect x="656" y="140" width="192" height="102" rx="12" fill="#2b2249" fill-opacity="0.9" stroke="#6c52b5" stroke-opacity="0.45" />
+  <text x="672" y="166" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="700" letter-spacing="1" fill="#10b981">UPLOAD LIMIT</text>
+  <text x="672" y="198" font-family="Inter, Segoe UI, sans-serif" font-size="26" font-weight="800" fill="#f9f9fb">50 MB</text>
+  <text x="672" y="222" font-family="Inter, Segoe UI, sans-serif" font-size="12" fill="#b8b0d0">PDF, DOCX, TXT ingestion</text>
+</svg>
